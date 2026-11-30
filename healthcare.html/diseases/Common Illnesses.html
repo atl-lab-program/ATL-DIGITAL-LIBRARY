@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comprehensive Guide to Diabetes &amp; Complications</title>
+  <title>Acute &amp; Chronic Illnesses Overview</title>
 
-   <!-- Favicon links -->
-    <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <!-- Favicon links -->
+  <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <style>
     body {
@@ -35,12 +35,12 @@
       align-items: center;
       gap: 10px;
       margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
       z-index: 100;
     }
     .audio-bar button {
       background-color: #b71c1c;
-      color: white;
+      color: #fff;
       border: none;
       padding: 8px 14px;
       border-radius: 5px;
@@ -61,8 +61,14 @@
       padding: 7px;
       border-radius: 5px;
       border: 1px solid #ccc;
-      max-width: 200px;
+      max-width: 220px;
     }
+    .audio-status {
+      font-size: 13px;
+      color: #444;
+      margin-left: auto;
+    }
+
     /* Highlight Styling for Active Word */
     .spoken-word {
       border-radius: 3px;
@@ -73,6 +79,7 @@
       color: #000;
       box-shadow: 0 0 0 2px #ffeb3b;
     }
+
     table {
       width: 100%;
       border-collapse: collapse;
@@ -88,8 +95,17 @@
       background-color: #f4f4f4;
     }
     ul {
-      margin: 0;
-      padding-left: 20px;
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: #b71c1c;
+    }
+    a:hover {
+      text-decoration: none;
     }
     .note {
       background-color: #fff3cd;
@@ -102,12 +118,12 @@
 <body>
 
   <!-- Audio Reader Control Bar -->
-  <div class="audio-bar">
+  <div class="audio-bar" role="region" aria-label="Page audio reader controls">
     <span><strong>Listen to Page:</strong></span>
-    <button onclick="playAudio()">▶ Read Aloud</button>
-    <button class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button class="secondary" onclick="stopAudio()">⏹ Stop</button>
-    
+    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
+    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+
     <label for="voiceSelect">Voice:</label>
     <select id="voiceSelect"></select>
 
@@ -118,12 +134,14 @@
       <option value="1.25">1.25x</option>
       <option value="1.5">1.5x</option>
     </select>
+
+    <span id="audioStatus" class="audio-status" aria-live="polite">Ready</span>
   </div>
 
   <main id="readable-content">
-    <p>Common illnesses span acute infections that occur across the lifespan and chronic conditions whose onset clusters around specific developmental or aging milestones. </p>
+    <p>Common illnesses span acute infections that occur across the lifespan and chronic conditions whose onset clusters around specific developmental or aging milestones.</p>
 
-    <h1><strong>Acute & Infectious Illnesses</strong></h1>
+    <h1>Acute &amp; Infectious Illnesses</h1>
     <table>
       <thead>
         <tr>
@@ -146,15 +164,13 @@
           <td>Sudden high fever (38.8°C–40°C / 102°F–104°F), chills, severe body aches, dry cough, profound fatigue</td>
           <td>WHO; CDC</td>
         </tr>
-
-
         <tr>
           <td><strong>Acute Otitis Media (Middle Ear Infection)</strong></td>
           <td>6 months to 2 years (most common in early childhood)</td>
           <td>Ear pain (tugging at ears in infants), fussiness, trouble sleeping, fever, fluid drainage, muffled hearing</td>
           <td>AAP (American Academy of Pediatrics)</td>
         </tr>
-         <tr>
+        <tr>
           <td><strong>Streptococcal Pharyngitis (Strep Throat)</strong></td>
           <td>5 to 15 years</td>
           <td>Sudden severe sore throat, pain when swallowing, fever over 38.3°C (101°F), red/swollen tonsils with white patches, swollen neck lymph nodes (typically no cough)</td>
@@ -166,81 +182,121 @@
           <td>Fever, sore throat, painful mouth sores, non-itchy red spots or blisters on palms and soles</td>
           <td>CDC; Raising Children Network</td>
         </tr>
-              </tbody>
+      </tbody>
     </table>
+
     <hr>
-<h2>Chronic & Non-Communicable Illnesses</h2>
-<p>Chronic conditions follow more predictable epidemiological patterns driven by genetics, hormonal shifts, and cumulative metabolic or mechanical wear.</p>
-  
-<hr>
-<table>
-<thead>
-  <tr>
-    <th>Illness</th> 
-<th>Typical Age of Onset</th> 
-    <th>Primary Symptoms</th> 
-    <th>Clinical References</th>
-    </tr>
-    <tr> 
-    
-<td><strong>Asthma</strong></td>
-<td>Childhood (often before age 5); secondary adult-onset peak</td>
-<td>Episodic wheezing, shortness of breath, chest tightness, persistent cough (often worse at night or with exercise)</td>
-<td>GINA (Global Initiative for Asthma); WHO</td>
-</tr>    
-<tr> 
-    <td><strong>Allergic Rhinitis (Hay Fever)</strong></td>
-<td>Childhood to early adulthood (typically before age 20)</td>
-<td>Sneezing, clear runny nose, nasal congestion, itchy/watery eyes, itchy throat</td>
-<td>AAAAI; NHS Inform</td>
-</tr>    
-<tr> 
-    <td><strong>Type 1 Diabetes</strong></td>
-<td>Bimodal peak: ages 4–7 and 10–14 (puberty)</td>
-<td>Excessive thirst, frequent urination, unexplained weight loss, extreme fatigue, blurred vision</td>
-<td>ADA (American Diabetes Association); MoHFW India</td>
-</tr>    
-<tr> 
-    <td><strong>Major Depressive Disorder</strong></td>
-<td>Late adolescence to mid-20s (median onset ~25 years)</td>
-<td>Persistent low mood, loss of interest/pleasure, sleep and appetite changes, fatigue, difficulty concentrating</td>
-<td>NIMH; DSM-5-TR</td>
-</tr>    
-<tr> 
-    <td><strong>Hypertension (High Blood Pressure)</strong></td>
-<td>Mid-adulthood (typically 40–50 years)</td>
-<td>Usually asymptomatic ("silent"); severe elevations may cause headaches, shortness of breath, or nosebleeds</td>
-<td>WHO; AHA</td>
-</tr>    
-<tr> 
-    <td><strong>Type 2 Diabetes</strong></td>
 
-<td>Middle adulthood (45+ years globally; ~35–45 years in South Asian populations)</td>
-<td>Gradual onset of increased thirst, frequent urination, fatigue, slow-healing sores, numbness/tingling in extremities</td>
-<td>WHO; IDF; MoHFW India</td>
-</tr>  
-  <tr> 
-    <td><strong>Osteoarthritis</strong></td>
+    <h2>Chronic &amp; Non-Communicable Illnesses</h2>
+    <p>Chronic conditions follow more predictable epidemiological patterns driven by genetics, hormonal shifts, and cumulative metabolic or mechanical wear.</p>
 
-<td>50+ years (risk rises sharply after age 45)</td>
-<td>Joint pain that worsens with activity, brief morning stiffness (less than 30 minutes), reduced range of motion, joint swelling</td>
-<td>ACR (American College of Rheumatology); CDC</td>
-</tr>    
-<tr> 
-    <td><strong>Coronary Artery Disease</strong></td>
-<td>55+ years in men; 65+ years in women</td>
-<td>Chest pain or pressure (angina), shortness of breath on exertion, fatigue; may present acutely as a heart attack</td>
-<td>AHA; ESC</td>
-</tr>    
+    <table>
+      <thead>
+        <tr>
+          <th>Illness</th>
+          <th>Typical Age of Onset</th>
+          <th>Primary Symptoms</th>
+          <th>Clinical References</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Asthma</strong></td>
+          <td>Childhood (often before age 5); secondary adult-onset peak</td>
+          <td>Episodic wheezing, shortness of breath, chest tightness, persistent cough (often worse at night or with exercise)</td>
+          <td>GINA (Global Initiative for Asthma); WHO</td>
+        </tr>
+        <tr>
+          <td><strong>Allergic Rhinitis (Hay Fever)</strong></td>
+          <td>Childhood to early adulthood (typically before age 20)</td>
+          <td>Sneezing, clear runny nose, nasal congestion, itchy/watery eyes, itchy throat</td>
+          <td>AAAAI; NHS Inform</td>
+        </tr>
+        <tr>
+          <td><strong>Type 1 Diabetes</strong></td>
+          <td>Bimodal peak: ages 4–7 and 10–14 (puberty)</td>
+          <td>Excessive thirst, frequent urination, unexplained weight loss, extreme fatigue, blurred vision</td>
+          <td>ADA (American Diabetes Association); MoHFW India</td>
+        </tr>
+        <tr>
+          <td><strong>Major Depressive Disorder</strong></td>
+          <td>Late adolescence to mid-20s (median onset ~25 years)</td>
+          <td>Persistent low mood, loss of interest/pleasure, sleep and appetite changes, fatigue, difficulty concentrating</td>
+          <td>NIMH; DSM-5-TR</td>
+        </tr>
+        <tr>
+          <td><strong>Hypertension (High Blood Pressure)</strong></td>
+          <td>Mid-adulthood (typically 40–50 years)</td>
+          <td>Usually asymptomatic ("silent"); severe elevations may cause headaches, shortness of breath, or nosebleeds</td>
+          <td>WHO; AHA</td>
+        </tr>
+        <tr>
+          <td><strong>Type 2 Diabetes</strong></td>
+          <td>Middle adulthood (45+ years globally; ~35–45 years in South Asian populations)</td>
+          <td>Gradual onset of increased thirst, frequent urination, fatigue, slow-healing sores, numbness/tingling in extremities</td>
+          <td>WHO; IDF; MoHFW India</td>
+        </tr>
+        <tr>
+          <td><strong>Osteoarthritis</strong></td>
+          <td>50+ years (risk rises sharply after age 45)</td>
+          <td>Joint pain that worsens with activity, brief morning stiffness (less than 30 minutes), reduced range of motion, joint swelling</td>
+          <td>ACR (American College of Rheumatology); CDC</td>
+        </tr>
+        <tr>
+          <td><strong>Coronary Artery Disease</strong></td>
+          <td>55+ years in men; 65+ years in women</td>
+          <td>Chest pain or pressure (angina), shortness of breath on exertion, fatigue; may present acutely as a heart attack</td>
+          <td>AHA; ESC</td>
+        </tr>
+      </tbody>
+    </table>
 
+    <hr>
+
+    <h2>Primary Reference Sources</h2>
+    <ul>
+      <li>
+        <strong>World Health Organization (WHO):</strong>
+        <ul>
+          <li><em>Global Health Observatory (GHO):</em> <a href="https://www.who.int/data/gho" target="_blank" rel="noopener noreferrer">Visit WHO GHO</a></li>
+          <li><em>Noncommunicable Diseases Fact Sheet:</em> <a href="https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases" target="_blank" rel="noopener noreferrer">Visit WHO NCD Fact Sheet</a></li>
+        </ul>
+      </li>
+      <li>
+        <strong>Centers for Disease Control and Prevention (CDC):</strong>
+        <ul>
+          <li><em>Diseases &amp; Conditions A–Z Index:</em> <a href="https://www.cdc.gov/index.html" target="_blank" rel="noopener noreferrer">Visit CDC A–Z Index</a></li>
+          <li><em>Chronic Disease Indicators (CDI):</em> <a href="https://www.cdc.gov/cdi/index.html" target="_blank" rel="noopener noreferrer">Visit CDC CDI</a></li>
+        </ul>
+      </li>
+      <li>
+        <strong>National Health Service (NHS Inform):</strong>
+        <ul>
+          <li><em>A–Z Health Conditions Database:</em> <a href="https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/" target="_blank" rel="noopener noreferrer">Visit NHS Inform A–Z</a></li>
+        </ul>
+      </li>
+      <li>
+        <strong>Ministry of Health &amp; Family Welfare (MoHFW), India:</strong>
+        <ul>
+          <li><em>Standard Treatment Guidelines (Clinical Establishments):</em> <a href="https://clinicalestablishments.mohfw.gov.in/en/standard-treatment-guidelines" target="_blank" rel="noopener noreferrer">Visit MoHFW STG</a></li>
+          <li><em>Standard Treatment Guidelines / Technical Guidelines (DGHS):</em> <a href="https://dghs.mohfw.gov.in/technical-guidelines.php" target="_blank" rel="noopener noreferrer">Visit DGHS Guidelines</a></li>
+        </ul>
+      </li>
+    </ul>
+  </main>
 
   <script>
-    const synth = window.speechSynthesis;
-    let utterance;
+    const synth = window.speechSynthesis || null;
+    let utterance = null;
     let wordMap = [];
     let fullTextToSpeak = "";
     let currentHighlight = null;
     let voices = [];
+
+    function setStatus(message) {
+      const statusEl = document.getElementById('audioStatus');
+      if (statusEl) statusEl.textContent = message;
+    }
 
     function populateVoices() {
       if (!synth) return;
@@ -248,27 +304,25 @@
       const voiceSelect = document.getElementById('voiceSelect');
       voiceSelect.innerHTML = '';
 
-      const englishVoices = voices.filter(v => v.lang.startsWith('en'));
+      const englishVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
       const voicesToList = englishVoices.length > 0 ? englishVoices : voices;
+
+      const preferredNames = [
+        'female', 'woman', 'samantha', 'victoria', 'aria',
+        'jenny', 'zira', 'karen', 'tessa'
+      ];
+
+      let selectedDefault = false;
 
       voicesToList.forEach((voice) => {
         const option = document.createElement('option');
-        option.value = voices.indexOf(voice);
+        option.value = String(voices.indexOf(voice));
         option.textContent = `${voice.name} (${voice.lang})`;
 
         const nameLower = voice.name.toLowerCase();
-        if (
-          nameLower.includes('female') || 
-          nameLower.includes('woman') || 
-          nameLower.includes('samantha') || 
-          nameLower.includes('victoria') || 
-          nameLower.includes('aria') || 
-          nameLower.includes('jenny') || 
-          nameLower.includes('zira') ||
-          nameLower.includes('karen') ||
-          nameLower.includes('tessa')
-        ) {
+        if (!selectedDefault && preferredNames.some(token => nameLower.includes(token))) {
           option.selected = true;
+          selectedDefault = true;
         }
 
         voiceSelect.appendChild(option);
@@ -277,7 +331,7 @@
 
     if (synth) {
       populateVoices();
-      if (synth.onvoiceschanged !== undefined) {
+      if (typeof synth.onvoiceschanged !== 'undefined') {
         synth.onvoiceschanged = populateVoices;
       }
     }
@@ -285,8 +339,11 @@
     function prepareWordsForHighlighting() {
       const container = document.getElementById('readable-content');
       if (!container) return;
-      
-      const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
+
+      wordMap = [];
+      fullTextToSpeak = "";
+
+      const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
       const textNodes = [];
       let node;
 
@@ -298,11 +355,13 @@
 
       let charIndex = 0;
 
-      textNodes.forEach((textNode) => {
+      textNodes.forEach((textNode, nodeIdx) => {
         const fragment = document.createDocumentFragment();
         const tokens = textNode.nodeValue.split(/(\s+)/);
 
         tokens.forEach((token) => {
+          if (!token) return;
+
           if (token.trim().length > 0) {
             const span = document.createElement('span');
             span.textContent = token;
@@ -317,21 +376,24 @@
 
             fullTextToSpeak += token;
             charIndex += token.length;
-          } else if (token.length > 0) {
+          } else {
+            // Preserve exact whitespace length so speech boundary charIndex matches wordMap
+            const spacer = " ".repeat(token.length);
             fragment.appendChild(document.createTextNode(token));
-            fullTextToSpeak += " ";
-            charIndex += 1;
+            fullTextToSpeak += spacer;
+            charIndex += spacer.length;
           }
         });
 
-        fullTextToSpeak += " ";
-        charIndex += 1;
+        // Separate distinct text nodes with a single space when not already ending in whitespace
+        if (nodeIdx < textNodes.length - 1 && !/\s$/.test(fullTextToSpeak)) {
+          fullTextToSpeak += " ";
+          charIndex += 1;
+        }
 
         textNode.parentNode.replaceChild(fragment, textNode);
       });
     }
-
-    window.addEventListener('DOMContentLoaded', prepareWordsForHighlighting);
 
     function clearHighlight() {
       if (currentHighlight) {
@@ -340,101 +402,51 @@
       }
     }
 
+    function findWordAtIndex(idx) {
+      let low = 0;
+      let high = wordMap.length - 1;
+
+      while (low <= high) {
+        const mid = Math.floor((low + high) / 2);
+        const item = wordMap[mid];
+        if (idx < item.start) {
+          high = mid - 1;
+        } else if (idx >= item.end) {
+          low = mid + 1;
+        } else {
+          return item;
+        }
+      }
+
+      // Fallback to nearest upcoming word if boundary lands in whitespace
+      return wordMap.find(w => w.start >= idx) || null;
+    }
+
     function playAudio() {
       if (!synth) {
-        alert("Text-to-speech is not supported in your browser.");
+        setStatus("Text-to-speech is not supported in this browser.");
         return;
       }
 
       if (synth.paused) {
         synth.resume();
+        setStatus("Speaking...");
         return;
       }
 
       synth.cancel();
       clearHighlight();
 
-      if (!fullTextToSpeak) {
-        alert("No text found to read.");
+      if (!fullTextToSpeak.trim()) {
+        setStatus("No readable text found.");
         return;
       }
 
       utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
       utterance.rate = parseFloat(document.getElementById('rate').value) || 1;
-      utterance.lang = 'en-US';
 
       const voiceSelect = document.getElementById('voiceSelect');
-      const selectedVoiceIndex = voiceSelect.value;
-      if (selectedVoiceIndex !== "" && voices[selectedVoiceIndex]) {
+      const selectedVoiceIndex = parseInt(voiceSelect.value, 10);
+      if (!Number.isNaN(selectedVoiceIndex) && voices[selectedVoiceIndex]) 
         utterance.voice = voices[selectedVoiceIndex];
-      }
-
-      utterance.onboundary = function(event) {
-        if (event.name === 'word') {
-          const idx = event.charIndex;
-          const match = wordMap.find(w => idx >= w.start && idx < w.end);
-
-          if (match && match.element !== currentHighlight) {
-            clearHighlight();
-            currentHighlight = match.element;
-            currentHighlight.classList.add('active-highlight');
-
-            currentHighlight.scrollIntoView({
-              behavior: 'smooth',
-              block: 'center'
-            });
-          }
-        }
-      };
-
-      utterance.onend = clearHighlight;
-      utterance.onerror = function(event) {
-        console.error("Speech synthesis error:", event);
-        clearHighlight();
-      };
-
-      setTimeout(() => {
-        synth.speak(utterance);
-      }, 50);
-    }
-
-    function pauseAudio() {
-      if (synth && synth.speaking && !synth.paused) {
-        synth.pause();
-      }
-    }
-
-    function stopAudio() {
-      if (synth) {
-        synth.cancel();
-        clearHighlight();
-      }
-    }
-
-    function changeSpeed() {
-      if (synth && synth.speaking) {
-        stopAudio();
-        playAudio();
-      }
-    }
-
-    window.onbeforeunload = function() {
-      if (synth) synth.cancel();
-    };
-  </script>
-<h2>Primary Reference Sources</h2>
-<p><strong>•	World Health Organization (WHO):</strong>
-  <i> Global Health Observatory (GHO): </i><a href="https://www.who.int/data/gho">Visit Mayo clinic</a><br>
-<i>	Noncommunicable Diseases Fact Sheet: </i><a href=": https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases">Visit </a></p>
-<p><strong>•	Centers for Disease Control and Prevention (CDC):</strong><br>
-  <i>Diseases & Conditions A–Z Index: </i><a href="https://www.cdc.gov/index.html">Visit </a><br>
- <i>	Chronic Disease Indicators (CDI): </i><a href="https://www.cdc.gov/cdi/index.html">Visit </a></p>
-<p><strong>•	National Health Service (NHS Inform):</strong><br>
-  <i>o	A–Z Health Conditions Database: </i><a href=": https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/">Visit</a><br>
- </p>
-<p><strong>•	Ministry of Health & Family Welfare (MoHFW), India:</strong><br>
-  <i>	Standard Treatment Guidelines (Clinical Establishments): </i><a href="https://clinicalestablishments.mohfw.gov.in/en/standard-treatment-guidelines">Visit </a><br>
- <i>	Standard Treatment Guidelines / Technical Guidelines (DGHS): </i><a href="https://dghs.mohfw.gov.in/technical-guidelines.php">Visit </a></p>
-  
-</body>
-</html>
+        utterance.lang = voices[selectedVoiceIndex].lang || "eng-us"
