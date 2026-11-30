@@ -4,6 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comprehensive Guide to Stroke &amp; Complications</title>
+
+   <!-- Favicon links -->
+    <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -56,12 +61,18 @@
       padding: 7px;
       border-radius: 5px;
       border: 1px solid #ccc;
-      max-width: 200px;
+      max-width: 220px;
     }
+    .audio-status {
+      font-size: 13px;
+      color: #555;
+      margin-left: auto;
+    }
+
     /* Highlight Styling for Active Word */
     .spoken-word {
       border-radius: 3px;
-      transition: background-color 0.1s ease;
+      transition: background-color 0.08s ease;
     }
     .spoken-word.active-highlight {
       background-color: #ffeb3b;
@@ -99,12 +110,12 @@
   <!-- Audio Reader Control Bar -->
   <div class="audio-bar">
     <span><strong>Listen to Page:</strong></span>
-    <button onclick="playAudio()">▶ Read Aloud</button>
-    <button class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button class="secondary" onclick="stopAudio()">⏹ Stop</button>
-    
+    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
+    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+
     <label for="voiceSelect">Voice:</label>
-    <select id="voiceSelect"></select>
+    <select id="voiceSelect" onchange="changeVoice()"></select>
 
     <label for="rate">Speed:</label>
     <select id="rate" onchange="changeSpeed()">
@@ -113,14 +124,321 @@
       <option value="1.25">1.25x</option>
       <option value="1.5">1.5x</option>
     </select>
+
+    <span id="audioStatus" class="audio-status">Ready</span>
   </div>
+
   <main id="readable-content">
     <h1>Stroke: Categories, Symptoms &amp; Age of Onset</h1>
-    <p>A stroke is a critical medical emergency that happens when blood flow to a part of the brain is suddenly blocked or when a blood vessel bursts, cutting off the vital supply of oxygen and nutrients. Brain tissue is extremely sensitive to these changes; without oxygen, brain cells begin to die within minutes, which can lead to permanent neurological damage, long-term disability, or death if not treated immediately. Much like a heart attack affects the heart muscle, a stroke is effectively a "brain attack" that requires emergency medical evaluation and rapid intervention to restore blood flow and minimize brain injury</p>
+    <p>A stroke is a critical medical emergency that happens when blood flow to a part of the brain is suddenly blocked or when a blood vessel bursts, cutting off the vital supply of oxygen and nutrients. Brain tissue is extremely sensitive to these changes; without oxygen, brain cells begin to die within minutes, which can lead to permanent neurological damage, long-term disability, or death if not treated immediately. Much like a heart attack affects the heart muscle, a stroke is effectively a "brain attack" that requires emergency medical evaluation and rapid intervention to restore blood flow and minimize brain injury.</p>
+<hr>
+    <h2>1. Types Of Stroke</h2>
+    <p><strong>• Ischemic Stroke:</strong> Accounting for roughly 85% of cases, this occurs when a blood clot blocks a blood vessel supplying oxygen to the brain.</p>
+    <p><strong>• Hemorrhagic Stroke:</strong> Caused by a weakened blood vessel that bursts and bleeds directly into or around the surrounding brain tissue.</p>
+    <p><strong>• Transient Ischemic Attack (TIA):</strong> Often called a "mini-stroke," this is a temporary blood flow blockage that serves as an urgent warning sign for a future stroke.</p>
+<hr>
+    <h2>2. Age and Stroke Risk</h2>
+    <p><strong>• Age as a Primary Risk Factor:</strong> While strokes can happen at any age—including in newborns and children—the risk of having a stroke more than doubles for each decade of life after age 55.</p>
+    <p><strong>• Older Adults (Ages 65+):</strong> The vast majority of strokes occur in older adults due to age-related arterial stiffening, cumulative plaque buildup (atherosclerosis), and higher rates of underlying conditions like high blood pressure and atrial fibrillation.</p>
+    <p><strong>• Younger Adults and Children:</strong> Strokes in younger adults (under 50) and children often stem from different underlying causes, such as congenital blood vessel abnormalities, genetic clotting disorders, or arterial tears (like SCAD).</p>
+<hr>
+    <h2>3. Common Symptoms</h2>
+    <p><strong>• Facial Drooping &amp; Arm Weakness:</strong> A sudden inability to smile evenly or raise one arm without it drifting downward signals possible neurological damage.</p>
+    <p><strong>• Speech &amp; Language Difficulties:</strong> Sudden slurring, complete inability to speak, or trouble understanding simple sentences requires immediate attention.</p>
+    <p><strong>• Additional Critical Signs:</strong> Sudden severe headaches with no known cause, dizziness, loss of balance, or sudden vision loss in one or both eyes.</p>
+<hr>
+    <h2>4. Long-Term Problems &amp; Complications</h2>
+    <p><strong>• Paralysis and Movement Impairment:</strong> Survivors frequently experience hemiplegia (paralysis on one side of the body) or hemiparesis (weakness).</p>
+    <p><strong>• Communication Deficits:</strong> Conditions like aphasia can disrupt a person's ability to speak, write, read, or process spoken language.</p>
+    <p><strong>• Cognitive &amp; Emotional Impact:</strong> Short-term memory loss, difficulty with reasoning, depression, anxiety, and sudden mood swings are common post-stroke.</p>
+<hr>
+    <h2>5. Prevention &amp; Lifestyle Strategies</h2>
+    <p><strong>• Blood Pressure Management:</strong> Keeping blood pressure strictly controlled is the single most vital step in reducing overall stroke risk across all age groups.</p>
+    <p><strong>• Healthy Diet and Exercise:</strong> Eating a nutrient-dense, low-sodium diet and engaging in regular physical activity protect blood vessel health as the body ages.</p>
+    <p><strong>• Eliminating Harmful Habits:</strong> Quitting smoking and moderating alcohol consumption drastically lowers the likelihood of blood clots and arterial damage over time.</p>
+<hr>
+    <h2>6. Medical Monitoring &amp; Blood Tests</h2>
+    <p><strong>• HbA1c &amp; Fasting Glucose Screening:</strong> Routine blood sugar checks catch silent prediabetes or diabetes, which double a person's risk of suffering a stroke.</p>
+    <p><strong>• Lipid Panel (Cholesterol Checks):</strong> Regular testing measures LDL ("bad") cholesterol to prevent dangerous plaque buildup inside the arteries as people age.</p>
+    <p><strong>• Coagulation &amp; Blood Counts:</strong> Complete blood counts and clotting studies help physicians monitor patients on blood thinners or evaluate age-related clotting disorders.</p>
+  </main>
+  <hr> 
 
-    <h2>Main Types Of </h2>
-    <p><strong>• Type 1 Diabetes:</strong> An autoimmune reaction where the body mistakenly attacks and destroys insulin-producing beta cells in the pancreas. It usually develops in children, teens, or young adults, though it can appear at any age. People with Type 1 diabetes must take insulin every day to survive.</p>
-    <p><strong>• Type 2 Diabetes:</strong> The most common form (accounting for roughly 90–95% of cases). The body becomes resistant to insulin, and over time, the pancreas cannot make enough insulin to keep blood sugar at normal levels. It is strongly linked to genetics, excess body weight, and physical inactivity, and is increasingly seen in younger adults as well as older populations.</p>
-    <p><strong>• Gestational Diabetes:</strong> Develops during pregnancy in women who did not previously have diabetes. Hormonal changes block insulin's action. While it usually resolves after childbirth, both the mother and child face a higher risk of developing Type 2 diabetes later in life.</p>
-    <p><strong>• Prediabetes:</strong> A warning stage where blood sugar levels are higher than normal, but not yet high enough for a Type 2 diabetes diagnosis. Lifestyle changes at this stage can often prevent or delay progression.</p>
-    <hr>
+  <script>
+    const synth = window.speechSynthesis;
+    const voiceSelect = document.getElementById("voiceSelect");
+    const rateSelect = document.getElementById("rate");
+    const statusEl = document.getElementById("audioStatus");
+    const contentContainer = document.getElementById("readable-content");
+
+    let voices = [];
+    let wordSpans = [];
+    let currentUtterance = null;
+    let activeSpan = null;
+    let isManualStop = false;
+
+    function setStatus(text) {
+      if (statusEl) statusEl.textContent = text;
+    }
+
+    function populateVoices() {
+      if (!synth) return;
+      voices = synth.getVoices();
+      const previousVoiceURI = voiceSelect.value;
+      voiceSelect.innerHTML = "";
+
+      if (!voices.length) {
+        const opt = document.createElement("option");
+        opt.value = "";
+        opt.textContent = "Default System Voice";
+        voiceSelect.appendChild(opt);
+        return;
+      }
+
+      // Prefer English voices first so they appear near the top
+      const sortedVoices = [...voices].sort((a, b) => {
+        const aEn = a.lang.toLowerCase().startsWith("en") ? 0 : 1;
+        const bEn = b.lang.toLowerCase().startsWith("en") ? 0 : 1;
+        return aEn - bEn || a.name.localeCompare(b.name);
+      });
+
+      sortedVoices.forEach((voice) => {
+        const option = document.createElement("option");
+        option.value = voice.voiceURI;
+        option.textContent = `${voice.name} (${voice.lang})${voice.default ? " • Default" : ""}`;
+        voiceSelect.appendChild(option);
+      });
+
+      if (previousVoiceURI && sortedVoices.some(v => v.voiceURI === previousVoiceURI)) {
+        voiceSelect.value = previousVoiceURI;
+      } else {
+        const defaultEn = sortedVoices.find(v => v.lang.toLowerCase().startsWith("en")) || sortedVoices[0];
+        if (defaultEn) voiceSelect.value = defaultEn.voiceURI;
+      }
+    }
+
+    function prepareHighlightableWords() {
+      if (!contentContainer || wordSpans.length > 0) return;
+
+      const walker = document.createTreeWalker(
+        contentContainer,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode(node) {
+            if (!node.nodeValue || !node.nodeValue.trim()) {
+              return NodeFilter.FILTER_REJECT;
+            }
+            const parentTag = node.parentElement && node.parentElement.tagName;
+            if (parentTag === "SCRIPT" || parentTag === "STYLE") {
+              return NodeFilter.FILTER_REJECT;
+            }
+            return NodeFilter.FILTER_ACCEPT;
+          }
+        }
+      );
+
+      const textNodes = [];
+      let currentNode;
+      while ((currentNode = walker.nextNode())) {
+        textNodes.push(currentNode);
+      }
+
+      let cursor = 0;
+      textNodes.forEach((textNode) => {
+        const raw = textNode.nodeValue;
+        const tokens = raw.split(/(\s+)/);
+        const fragment = document.createDocumentFragment();
+
+        tokens.forEach((token) => {
+          if (!token) return;
+          if (/^\s+$/.test(token)) {
+            fragment.appendChild(document.createTextNode(token));
+            cursor += token.length;
+          } else {
+            const span = document.createElement("span");
+            span.className = "spoken-word";
+            span.textContent = token;
+
+            const start = cursor;
+            const end = cursor + token.length;
+            wordSpans.push({ span, start, end });
+
+            fragment.appendChild(span);
+            cursor = end;
+          }
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+    }
+
+    function clearHighlight() {
+      if (activeSpan) {
+        activeSpan.classList.remove("active-highlight");
+        activeSpan = null;
+      }
+      wordSpans.forEach(({ span }) => span.classList.remove("active-highlight"));
+    }
+
+    function highlightAtCharIndex(charIndex) {
+      if (!wordSpans.length) return;
+
+      let match = wordSpans.find(w => charIndex >= w.start && charIndex < w.end);
+      if (!match) {
+        // Fallback to nearest word at or before charIndex
+        for (let i = wordSpans.length - 1; i >= 0; i--) {
+          if (wordSpans[i].start <= charIndex) {
+            match = wordSpans[i];
+            break;
+          }
+        }
+      }
+
+      if (match && match.span !== activeSpan) {
+        if (activeSpan) activeSpan.classList.remove("active-highlight");
+        match.span.classList.add("active-highlight");
+        activeSpan = match.span;
+      }
+    }
+
+    function getReadableText() {
+      if (!wordSpans.length) {
+        return contentContainer ? contentContainer.innerText.trim() : "";
+      }
+      // Rebuild text aligned with wordSpans offsets
+      let built = "";
+      let lastEnd = 0;
+      // Walk text nodes in readable order to keep exact spacing/newlines
+      const walker = document.createTreeWalker(contentContainer, NodeFilter.SHOW_TEXT);
+      let n;
+      while ((n = walker.nextNode())) {
+        built += n.nodeValue;
+      }
+      lastEnd = built.length;
+      return lastEnd ? built : contentContainer.innerText.trim();
+    }
+
+    function startSpeech(fromCharIndex = 0) {
+      if (!synth || !("SpeechSynthesisUtterance" in window)) {
+        setStatus("Text-to-speech is not supported in this browser.");
+        alert("Sorry, your browser does not support Speech Synthesis.");
+        return;
+      }
+
+      prepareHighlightableWords();
+      const fullText = getReadableText();
+      if (!fullText) return;
+
+      isManualStop = true;
+      synth.cancel();
+
+      const sliceStart = Math.max(0, Math.min(fromCharIndex, fullText.length - 1));
+      const textToSpeak = fullText.slice(sliceStart);
+
+      const utterance = new SpeechSynthesisUtterance(textToSpeak);
+      const selectedVoice = voices.find(v => v.voiceURI === voiceSelect.value);
+      if (selectedVoice) {
+        utterance.voice = selectedVoice;
+      }
+      utterance.rate = parseFloat(rateSelect.value) || 1;
+
+      utterance.onstart = () => {
+        isManualStop = false;
+        setStatus("Speaking...");
+      };
+
+      utterance.onboundary = (event) => {
+        if (typeof event.charIndex === "number") {
+          highlightAtCharIndex(sliceStart + event.charIndex);
+        }
+      };
+
+      utterance.onpause = () => {
+        setStatus("Paused");
+      };
+
+      utterance.onresume = () => {
+        setStatus("Speaking...");
+      };
+
+      utterance.onend = () => {
+        clearHighlight();
+        currentUtterance = null;
+        setStatus("Finished");
+      };
+
+      utterance.onerror = (event) => {
+        clearHighlight();
+        currentUtterance = null;
+        if (!isManualStop && event.error !== "interrupted" && event.error !== "canceled") {
+          setStatus(`Speech error: ${event.error}`);
+        } else {
+          setStatus("Stopped");
+        }
+        isManualStop = false;
+      };
+
+      currentUtterance = utterance;
+      synth.speak(utterance);
+    }
+
+    function playAudio() {
+      if (!synth) return;
+      if (synth.paused) {
+        synth.resume();
+        setStatus("Speaking...");
+        return;
+      }
+      if (synth.speaking) {
+        return;
+      }
+      startSpeech(0);
+    }
+
+    function pauseAudio() {
+      if (!synth) return;
+      if (synth.speaking && !synth.paused) {
+        synth.pause();
+        setStatus("Paused");
+      }
+    }
+
+    function stopAudio() {
+      if (!synth) return;
+      isManualStop = true;
+      synth.cancel();
+      clearHighlight();
+      currentUtterance = null;
+      setStatus("Stopped");
+    }
+
+    function changeSpeed() {
+      if (!synth) return;
+      if (synth.speaking || synth.paused) {
+        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
+        startSpeech(resumeIndex);
+      }
+    }
+
+    function changeVoice() {
+      if (!synth) return;
+      if (synth.speaking || synth.paused) {
+        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
+        startSpeech(resumeIndex);
+      }
+    }
+
+    // Initialize voices and DOM spans on load
+    populateVoices();
+    prepareHighlightableWords();
+
+    if (synth && "onvoiceschanged" in synth) {
+      synth.onvoiceschanged = populateVoices;
+    }
+
+    window.addEventListener("beforeunload", () => {
+      if (synth) synth.cancel();
+    });
+  </script>
+</body>
+</html>
