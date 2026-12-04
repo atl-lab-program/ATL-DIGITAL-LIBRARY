@@ -1,144 +1,334 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acute &amp; Chronic Illnesses Overview</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kidney Diseases | Complete Guide</title>
 
-  <!-- Favicon links -->
-  <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
-  <style>
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --red: #d83b52;
+    --red-dark: #a91f3a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    margin: auto;
+    padding: 30px 22px;
+
+    /* BLACK, DARK RED AND GOLDEN PEACH GRADIENT */
+    background: #000000;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(82, 0, 0, 1) 50%,
+        rgba(245, 190, 113, 1) 94%,
+        rgba(255, 221, 173, 1) 99%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    animation: fadeUp .7s ease both;
+}
+
+
+
+h2 {
+    color: var(--red-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+    animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, var(--red), #f16a7d);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0f5fb;
+    color: #253c59;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #fff8fa;
+}
+
+li {
+    margin: 4px 0;
+}
+
+/* MEDICAL DISCLAIMER */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-    h1, h2, h3 {
-      color: #b71c1c;
+        padding: 12px;
     }
 
-    /* Audio Controls Styling */
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
     .audio-bar {
-      position: sticky;
-      top: 10px;
-      background: #f8f9fa;
-      border: 1px solid #ddd;
-      padding: 12px 16px;
-      border-radius: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-      z-index: 100;
-    }
-    .audio-bar button {
-      background-color: #b71c1c;
-      color: #fff;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: bold;
-    }
-    .audio-bar button:hover {
-      background-color: #8e0000;
-    }
-    .audio-bar button.secondary {
-      background-color: #555;
-    }
-    .audio-bar button.secondary:hover {
-      background-color: #333;
-    }
-    .audio-bar select {
-      padding: 7px;
-      border-radius: 5px;
-      border: 1px solid #ccc;
-      max-width: 220px;
-    }
-    .audio-status {
-      font-size: 13px;
-      color: #444;
-      margin-left: auto;
+        position: static;
     }
 
-    /* Highlight Styling for Active Word */
-    .spoken-word {
-      border-radius: 3px;
-      transition: background-color 0.1s ease;
+    h1 {
+        font-size: 2rem;
     }
-    .spoken-word.active-highlight {
-      background-color: #ffeb3b;
-      color: #000;
-      box-shadow: 0 0 0 2px #ffeb3b;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-    }
-    th, td {
-      border: 1px solid #ccc;
-      padding: 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background-color: #f4f4f4;
-    }
-    ul {
-      margin: 8px 0 16px;
-      padding-left: 22px;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-    a {
-      color: #b71c1c;
-    }
-    a:hover {
-      text-decoration: none;
-    }
-    .note {
-      background-color: #fff3cd;
-      border-left: 4px solid #ffc107;
-      padding: 12px;
-      margin: 20px 0;
-    }
-  </style>
+}
+</style>
 </head>
+
 <body>
 
-  <!-- Audio Reader Control Bar -->
-  <div class="audio-bar" role="region" aria-label="Page audio reader controls">
-    <span><strong>Listen to Page:</strong></span>
-    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
-    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+<!-- NAVIGATION -->
+<nav class="site-nav">
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">
+        ▶ Read Aloud
+    </button>
+
+    <button type="button" class="secondary" onclick="pauseAudio()">
+        ⏸ Pause
+    </button>
+
+    <button type="button" class="secondary" onclick="stopAudio()">
+        ⏹ Stop
+    </button>
 
     <label for="voiceSelect">Voice:</label>
     <select id="voiceSelect"></select>
 
     <label for="rate">Speed:</label>
     <select id="rate" onchange="changeSpeed()">
-      <option value="0.8">0.8x</option>
-      <option value="1" selected>1.0x (Normal)</option>
-      <option value="1.25">1.25x</option>
-      <option value="1.5">1.5x</option>
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
     </select>
+</div>
 
-    <span id="audioStatus" class="audio-status" aria-live="polite">Ready</span>
-  </div>
 
-  <main id="readable-content">
+
+
+	 <main id="readable-content">
     <p>Common illnesses span acute infections that occur across the lifespan and chronic conditions whose onset clusters around specific developmental or aging milestones.</p>
 
     <h1>Acute &amp; Infectious Illnesses</h1>
@@ -285,168 +475,246 @@
     </ul>
   </main>
 
-  <script>
-    const synth = window.speechSynthesis || null;
-    let utterance = null;
-    let wordMap = [];
-    let fullTextToSpeak = "";
-    let currentHighlight = null;
-    let voices = [];
 
-    function setStatus(message) {
-      const statusEl = document.getElementById('audioStatus');
-      if (statusEl) statusEl.textContent = message;
-    }
+<hr>
 
-    function populateVoices() {
-      if (!synth) return;
-      voices = synth.getVoices();
-      const voiceSelect = document.getElementById('voiceSelect');
-      voiceSelect.innerHTML = '';
+<div class="note">
+    <strong>Medical Disclaimer:</strong>
+    Kidney disease can develop without noticeable symptoms,
+    especially in its early stages. Sudden shortness of breath,
+    chest pain or pressure, severe swelling, inability to urinate,
+    or confusion require urgent medical attention.
+    This page is for educational purposes and does not replace
+    professional medical advice, diagnosis or treatment.
+</div>
 
-      const englishVoices = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
-      const voicesToList = englishVoices.length > 0 ? englishVoices : voices;
+</main>
 
-      const preferredNames = [
-        'female', 'woman', 'samantha', 'victoria', 'aria',
-        'jenny', 'zira', 'karen', 'tessa'
-      ];
+<script>
+const synth = window.speechSynthesis;
 
-      let selectedDefault = false;
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
 
-      voicesToList.forEach((voice) => {
-        const option = document.createElement('option');
-        option.value = String(voices.indexOf(voice));
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const list = englishVoices.length ? englishVoices : voices;
+
+    list.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voices.indexOf(voice);
         option.textContent = `${voice.name} (${voice.lang})`;
-
-        const nameLower = voice.name.toLowerCase();
-        if (!selectedDefault && preferredNames.some(token => nameLower.includes(token))) {
-          option.selected = true;
-          selectedDefault = true;
-        }
-
         voiceSelect.appendChild(option);
-      });
-    }
+    });
 
-    if (synth) {
-      populateVoices();
-      if (typeof synth.onvoiceschanged !== 'undefined') {
+    const preferred = list.find(voice =>
+        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+        .test(voice.name)
+    );
+
+    if (preferred) {
+        voiceSelect.value = String(voices.indexOf(preferred));
+    }
+}
+
+if (synth) {
+    populateVoices();
+
+    if (typeof synth.onvoiceschanged !== "undefined") {
         synth.onvoiceschanged = populateVoices;
-      }
+    }
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
     }
 
-    function prepareWordsForHighlighting() {
-      const container = document.getElementById('readable-content');
-      if (!container) return;
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
 
-      wordMap = [];
-      fullTextToSpeak = "";
+    const textNodes = [];
+    let node;
 
-      const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null);
-      const textNodes = [];
-      let node;
-
-      while ((node = walker.nextNode())) {
-        if (node.nodeValue.trim().length > 0) {
-          textNodes.push(node);
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
         }
-      }
+    }
 
-      let charIndex = 0;
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
 
-      textNodes.forEach((textNode, nodeIdx) => {
+    textNodes.forEach(textNode => {
         const fragment = document.createDocumentFragment();
         const tokens = textNode.nodeValue.split(/(\s+)/);
 
-        tokens.forEach((token) => {
-          if (!token) return;
+        tokens.forEach(token => {
+            if (!token) return;
 
-          if (token.trim().length > 0) {
-            const span = document.createElement('span');
-            span.textContent = token;
-            span.className = 'spoken-word';
-            fragment.appendChild(span);
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
 
-            wordMap.push({
-              start: charIndex,
-              end: charIndex + token.length,
-              element: span
-            });
+                fullTextToSpeak += token;
+                offset += token.length;
 
-            fullTextToSpeak += token;
-            charIndex += token.length;
-          } else {
-            // Preserve exact whitespace length so speech boundary charIndex matches wordMap
-            const spacer = " ".repeat(token.length);
-            fragment.appendChild(document.createTextNode(token));
-            fullTextToSpeak += spacer;
-            charIndex += spacer.length;
-          }
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
         });
 
-        // Separate distinct text nodes with a single space when not already ending in whitespace
-        if (nodeIdx < textNodes.length - 1 && !/\s$/.test(fullTextToSpeak)) {
-          fullTextToSpeak += " ";
-          charIndex += 1;
-        }
-
         textNode.parentNode.replaceChild(fragment, textNode);
-      });
-    }
+    });
 
-    function clearHighlight() {
-      if (currentHighlight) {
-        currentHighlight.classList.remove('active-highlight');
+    container.dataset.highlightPrepared = "true";
+}
+
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
         currentHighlight = null;
-      }
     }
+}
 
-    function findWordAtIndex(idx) {
-      let low = 0;
-      let high = wordMap.length - 1;
-
-      while (low <= high) {
-        const mid = Math.floor((low + high) / 2);
-        const item = wordMap[mid];
-        if (idx < item.start) {
-          high = mid - 1;
-        } else if (idx >= item.end) {
-          low = mid + 1;
-        } else {
-          return item;
-        }
-      }
-
-      // Fallback to nearest upcoming word if boundary lands in whitespace
-      return wordMap.find(w => w.start >= idx) || null;
-    }
-
-    function playAudio() {
-      if (!synth) {
-        setStatus("Text-to-speech is not supported in this browser.");
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
         return;
-      }
+    }
 
-      if (synth.paused) {
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
         synth.resume();
-        setStatus("Speaking...");
         return;
-      }
+    }
 
-      synth.cancel();
-      clearHighlight();
+    synth.cancel();
+    clearHighlight();
 
-      if (!fullTextToSpeak.trim()) {
-        setStatus("No readable text found.");
+    if (!fullTextToSpeak.trim()) {
+        alert("No text found to read.");
         return;
-      }
+    }
 
-      utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
-      utterance.rate = parseFloat(document.getElementById('rate').value) || 1;
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
 
-      const voiceSelect = document.getElementById('voiceSelect');
-      const selectedVoiceIndex = parseInt(voiceSelect.value, 10);
-      if (!Number.isNaN(selectedVoiceIndex) && voices[selectedVoiceIndex]) 
-        utterance.voice = voices[selectedVoiceIndex];
-        utterance.lang = voices[selectedVoiceIndex].lang || "eng-us"
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    utterance.lang = "en-US";
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+window.addEventListener(
+    "DOMContentLoaded",
+    prepareWordsForHighlighting
+);
+</script>
+
+</body>
+</html>
