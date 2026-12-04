@@ -1,528 +1,735 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comprehensive Guide to Kidney Dieases &amp; Complications</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kidney Diseases | Complete Guide</title>
 
-   <!-- Favicon links -->
-    <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
-  <style>
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --red: #d83b52;
+    --red-dark: #a91f3a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    margin: auto;
+    padding: 30px 22px;
+
+    /* BLACK, DARK RED AND GOLDEN PEACH GRADIENT */
+    background: #000000;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(82, 0, 0, 1) 50%,
+        rgba(245, 190, 113, 1) 94%,
+        rgba(255, 221, 173, 1) 99%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    animation: fadeUp .7s ease both;
+}
+
+
+
+h2 {
+    color: var(--red-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+    animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, var(--red), #f16a7d);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0f5fb;
+    color: #253c59;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #fff8fa;
+}
+
+li {
+    margin: 4px 0;
+}
+
+/* MEDICAL DISCLAIMER */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-    h1, h2, h3 {
-      color: #b71c1c;
+        padding: 12px;
     }
 
-    /* Audio Controls Styling */
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
     .audio-bar {
-      position: sticky;
-      top: 10px;
-      background: #f8f9fa;
-      border: 1px solid #ddd;
-      padding: 12px 16px;
-      border-radius: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-      z-index: 100;
-    }
-    .audio-bar button {
-      background-color: #b71c1c;
-      color: white;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: bold;
-    }
-    .audio-bar button:hover {
-      background-color: #8e0000;
-    }
-    .audio-bar button.secondary {
-      background-color: #555;
-    }
-    .audio-bar button.secondary:hover {
-      background-color: #333;
-    }
-    .audio-bar select {
-      padding: 7px;
-      border-radius: 5px;
-      border: 1px solid #ccc;
-      max-width: 220px;
-    }
-    .audio-status {
-      font-size: 13px;
-      color: #555;
-      margin-left: auto;
+        position: static;
     }
 
-    /* Highlight Styling for Active Word */
-    .spoken-word {
-      border-radius: 3px;
-      transition: background-color 0.08s ease;
+    h1 {
+        font-size: 2rem;
     }
-    .spoken-word.active-highlight {
-      background-color: #ffeb3b;
-      color: #000;
-      box-shadow: 0 0 0 2px #ffeb3b;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-    }
-    th, td {
-      border: 1px solid #ccc;
-      padding: 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background-color: #f4f4f4;
-    }
-    ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .note {
-      background-color: #fff3cd;
-      border-left: 4px solid #ffc107;
-      padding: 12px;
-      margin: 20px 0;
-    }
-  </style>
+}
+</style>
 </head>
+
 <body>
 
-  <!-- Audio Reader Control Bar -->
-  <div class="audio-bar">
-    <span><strong>Listen to Page:</strong></span>
-    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
-    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+<!-- NAVIGATION -->
+<nav class="site-nav">
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">
+        ▶ Read Aloud
+    </button>
+
+    <button type="button" class="secondary" onclick="pauseAudio()">
+        ⏸ Pause
+    </button>
+
+    <button type="button" class="secondary" onclick="stopAudio()">
+        ⏹ Stop
+    </button>
 
     <label for="voiceSelect">Voice:</label>
-    <select id="voiceSelect" onchange="changeVoice()"></select>
+    <select id="voiceSelect"></select>
 
     <label for="rate">Speed:</label>
     <select id="rate" onchange="changeSpeed()">
-      <option value="0.8">0.8x</option>
-      <option value="1" selected>1.0x (Normal)</option>
-      <option value="1.25">1.25x</option>
-      <option value="1.5">1.5x</option>
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
     </select>
+</div>
 
-    <span id="audioStatus" class="audio-status">Ready</span>
-  </div>
+<main id="readable-content">
 
-  <main id="readable-content">
-    <h1>Kidney Diseases: Categories, Symptoms &amp; Age of Onset</h1>
-    <p>Kidney disease occurs when the kidneys are damaged and cannot filter waste, balance fluids and electrolytes, or regulate blood pressure and red blood cell production as effectively as they should. It can develop suddenly (acute kidney injury, or AKI) or progress gradually over months to years (chronic kidney disease, or CKD). Because early-stage kidney disease often causes no obvious symptoms, screening with a blood estimated glomerular filtration rate (eGFR) test and a urine albumin-creatinine ratio (uACR) test is key for early detection. </p>
+<h1>Kidney Diseases</h1>
+<h2>Symptoms of Kidney Disease</h2>
+
+<p>
+Early stages of CKD frequently present with no noticeable signs.
+As kidney function declines and wastes, fluid, or electrolytes
+accumulate—or as anemia and mineral imbalances develop—symptoms
+become more apparent:
+</p>
+
+<p>
+<strong>• Fluid & Urine Changes:</strong>
+Swelling (edema) around the eyes, hands, ankles, or feet;
+foamy or bubbly urine (a sign of protein leaking into urine);
+blood in the urine; or changes in urination frequency
+(such as waking more often to urinate or producing less urine
+in advanced failure).
+</p>
+
+<p>
+<strong>• Energy & Thinking:</strong>
+Persistent fatigue, weakness, feeling cold, dizziness,
+trouble concentrating ("brain fog"), or sleep disturbances.
+</p>
+
+<p>
+<strong>• Digestive & Skin Signs:</strong>
+Loss of appetite, nausea, vomiting, or dry, persistent itching.
+</p>
+
+<p>
+<strong>• Cardiopulmonary & Blood Pressure Signs:</strong>
+Hard-to-control high blood pressure or shortness of breath
+(which can result from fluid buildup in the lungs or anemia).
+</p>
+
+<p>
+<strong>When to seek prompt medical care:</strong>
+Sudden shortness of breath, chest pain or pressure, severe swelling,
+inability to urinate, or confusion/extreme lethargy require urgent
+medical evaluation, as complications like fluid overload or high
+blood potassium (hyperkalemia) can be serious.
+</p>
+
+<h2>Causes and Risk Factors of Kidney Disease</h2>
+
+<div class="table-wrapper">
+<table>
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Key Causes &amp; Risk Factors</th>
+            <th>How They Affect the Kidneys</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td><strong>Leading Chronic Conditions</strong></td>
+            <td>
+                Type 1 or type 2 diabetes, high blood pressure
+                (hypertension).
+            </td>
+            <td>
+                High blood sugar and elevated blood pressure injure
+                delicate blood vessels and filtering units over time.
+            </td>
+        </tr>
+
+        <tr>
+            <td><strong>Inflammation &amp; Autoimmune</strong></td>
+            <td>
+                Glomerular diseases (such as IgA nephropathy),
+                lupus, vasculitis and autoimmune disorders.
+            </td>
+            <td>
+                Immune activity or inflammation damages the kidney's
+                filtering structures.
+            </td>
+        </tr>
+
+        <tr>
+            <td><strong>Structural &amp; Genetic</strong></td>
+            <td>
+                Polycystic kidney disease (PKD), inherited kidney
+                disorders, urinary tract blockages (e.g., kidney
+                stones, enlarged prostate), and vesicoureteral reflux.
+            </td>
+            <td>
+                Cysts, backed-up urine, or obstructed outflow
+                increase pressure and impair tissue function.
+            </td>
+        </tr>
+
+        <tr>
+            <td><strong>Acute Triggers &amp; Medications</strong></td>
+            <td>
+                Severe dehydration, infections/sepsis, heart or liver
+                conditions, frequent NSAIDs or other kidney-toxic drugs.
+            </td>
+            <td>
+                Can trigger sudden acute kidney injury or worsen
+                underlying chronic damage.
+            </td>
+        </tr>
+
+        <tr>
+            <td><strong>Broader Risk Factors</strong></td>
+            <td>
+                Family history of kidney disease, older age,
+                heart disease, obesity, and smoking.
+            </td>
+            <td>
+                Raise the likelihood of developing or accelerating
+                kidney decline.
+            </td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
 <hr>
-<img src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQliikA72Jh6HPVCJabNLAbV1rk5VJnB5yTcLmC6Kp3qk5ELLodGYS5NdFEujsKqpgcdL-arGd3SaILdVM" alt="Kidney Image"width="700" height="700">
 
+<h2>References You Can Check</h2>
 
-    
-     <h2>Symptoms of Kidney Disease</h2>
-     <p>Early stages of CKD frequently present with no noticeable signs. As kidney function declines and wastes, fluid, or electrolytes accumulate—or as anemia and mineral imbalances develop—symptoms become more apparent: </p>
-     <p><strong>•	Fluid & Urine Changes: </strong>Swelling (edema) around the eyes, hands, ankles, or feet; foamy or bubbly urine (a sign of protein leaking into urine); blood in the urine; or changes in urination frequency (such as waking more often to urinate or producing less urine in advanced failure).  </p>
-     <p><strong>•	Energy & Thinking: </strong> Persistent fatigue, weakness, feeling cold, dizziness, trouble concentrating (" brain fog ") , or sleep disturbances. </p>
-     <p><strong> •	Digestive & Skin Signs: </strong>Loss of appetite, nausea, vomiting, or dry, persistent itching.   </p>
-     <p><strong>•	Cardiopulmonary & Blood Pressure Signs: </strong> Hard-to-control high blood pressure or shortness of breath (which can result from fluid buildup in the lungs or anemia). </p>
-  <p><strong>When to seek promptmedical care:</strong>: Sudden shortness of breath, chest pain or pressure, severe swelling, inability to urinate, or confusion/extreme lethargy require urgent medical evaluation, as complications like fluid overload or high blood potassium (hyperkalemia) can be serious. </p>
+<p>
+<strong>• Mayo Clinic:</strong>
+<em>Chronic kidney disease - Symptoms and causes</em> —
+<a href="https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/symptoms-causes/syc-20354521"
+target="_blank" rel="noopener noreferrer">
+Visit Mayo Clinic
+</a>
+</p>
 
-      <table>
-      <thead>
-        <tr> 
-        <th>Category </th>
-         <th>Key Causes &amp Risk Factors</th>
-          <th>How They Affect The Kidneys</th>
-</tr>
-          <td>
-<ul>
-<p><strong>Leading Chronic Conditions</strong></p>
-</ul>
-</td>
+<p>
+<strong>• National Institute of Diabetes and Digestive and Kidney
+Diseases (NIDDK / NIH):</strong>
+<em>Causes of Chronic Kidney Disease in Adults</em> —
+<a href="https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
+target="_blank" rel="noopener noreferrer">
+Visit NIDDK/NIH
+</a>
+</p>
 
-<td>
-<ul>
-<p>Type 1 or type 2 diabetes,high blood pressure(hypertension),</p>
-</ul>
-</td>
+<p>
+<strong>• National Kidney Foundation (NKF):</strong>
+<em>10 Signs You May Have Kidney Disease</em> —
+<a href="https://www.kidney.org/news-stories/10-signs-you-may-have-kidney-disease"
+target="_blank" rel="noopener noreferrer">
+Visit NKF
+</a>
+</p>
 
-<td>
-<p>High blood sugar and elevated blood pressure injure delicate blood vessels and filtering units over time.</p>
-</td>
-</tr>
-        
-<tr>
-  <td>
-    <ul>
-      <strong>Inflamation & Autoimmune</strong>
-      </ul>
-      </td>
-      <td>
-        <ul>
-      <p>Glomerular diseases (such as IgA nephropathy), lupus, vasculitis/autoimmune disorders</p>
-</ul>
-</td>
-<td>
-  <ul>
-    <p>Immune activity or inflammation damages the kidney's filtering structures.</p>
-  </ul>
-</td>
-    </tr>
-    <tr>
-      <td>
-  <ul>
-    <strong>Structural & Genetic</strong>
-  </ul>
-</td>
- <td>
-  <ul>
-    <p>Polycystic kidney disease (PKD), inherited kidney disorders, urinary tract blockages (e.g., kidney stones, enlarged prostate), vesicoureteral reflux</p>
-  </ul>
-</td>
- <td>
-  <ul>
-    <p>Cysts, backed-up urine, or obstructed outflow increase pressure and impair tissue function.</p>
-  </ul>
-</td>
-</tr>
-<tr>
-  <td>
-    <ul>
-      <strong>Acute Triggers & Medications</strong>
-</ul>
-</td>
-<td>
-    <ul>
-      <p>Severe dehydration, infections/sepsis, heart or liver conditions, frequent NSAIDs or other kidney-toxic drugs</p>
-</ul>
-</td>
-<td>
-    <ul>
-      <p>Can trigger sudden acute kidney injury or worsen underlying chronic damage.</p>
-</ul>
-</td>
-</tr> 
-<tr>
-<td>
-  <ul>
-    <strong>Broader Risk Factors</strong>
-</ul>
-</td>
-<td>
-  <ul>
-    <p>Family history of kidney disease, older age, heart disease, obesity, smoking</p>
-</ul>
-</td>
-<td>
-  <ul>
-    <p>Raise the likelihood of developing or accelerating kidney decline.</p>
-</ul>
-</td>
-
-
-
+<p>
+<strong>• Cleveland Clinic:</strong>
+<em>Kidney Failure (ESRD): Causes, Symptoms &amp; Treatment</em> —
+<a href="https://my.clevelandclinic.org/health/diseases/17689-kidney-failure"
+target="_blank" rel="noopener noreferrer">
+Visit Cleveland Clinic
+</a>
+</p>
 
 <hr>
-<p><strong>•	Mayo Clinic: </strong><i>Chronic kidney disease - Symptoms and causes —</i> <a href="https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/symptoms-causes/syc-20354521">Visit Mayo clinic</a></p>
-<p><strong>• National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK / NIH):  </strong><i>Causes of Chronic Kidney Disease in Adults — </i> <a href="https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes">Visit NIDDK/NIH </a></p>
-<p><strong>• National Kidney Foundation (NKF): </strong><i>10 Signs You May Have Kidney Disease — </i> <a href="https://www.kidney.org/news-stories/10-signs-you-may-have-kidney-disease">Visit NKF</a></p>
-<p><strong>•	Cleveland Clinic:  </strong><i>Kidney Failure (ESRD): Causes, Symptoms & Treatment — </i> <a href="https://my.clevelandclinic.org/health/diseases/17689-kidney-failure">Visit Cleveland Clinic </a></p>
-<hr>
 
-  <script>
-    const synth = window.speechSynthesis;
+<div class="note">
+    <strong>Medical Disclaimer:</strong>
+    Kidney disease can develop without noticeable symptoms,
+    especially in its early stages. Sudden shortness of breath,
+    chest pain or pressure, severe swelling, inability to urinate,
+    or confusion require urgent medical attention.
+    This page is for educational purposes and does not replace
+    professional medical advice, diagnosis or treatment.
+</div>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
     const voiceSelect = document.getElementById("voiceSelect");
-    const rateSelect = document.getElementById("rate");
-    const statusEl = document.getElementById("audioStatus");
-    const contentContainer = document.getElementById("readable-content");
+    voiceSelect.innerHTML = "";
 
-    let voices = [];
-    let wordSpans = [];
-    let currentUtterance = null;
-    let activeSpan = null;
-    let isManualStop = false;
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
 
-    function setStatus(text) {
-      if (statusEl) statusEl.textContent = text;
-    }
+    const list = englishVoices.length ? englishVoices : voices;
 
-    function populateVoices() {
-      if (!synth) return;
-      voices = synth.getVoices();
-      const previousVoiceURI = voiceSelect.value;
-      voiceSelect.innerHTML = "";
-
-      if (!voices.length) {
-        const opt = document.createElement("option");
-        opt.value = "";
-        opt.textContent = "Default System Voice";
-        voiceSelect.appendChild(opt);
-        return;
-      }
-
-      // Prefer English voices first so they appear near the top
-      const sortedVoices = [...voices].sort((a, b) => {
-        const aEn = a.lang.toLowerCase().startsWith("en") ? 0 : 1;
-        const bEn = b.lang.toLowerCase().startsWith("en") ? 0 : 1;
-        return aEn - bEn || a.name.localeCompare(b.name);
-      });
-
-      sortedVoices.forEach((voice) => {
+    list.forEach(voice => {
         const option = document.createElement("option");
-        option.value = voice.voiceURI;
-        option.textContent = `${voice.name} (${voice.lang})${voice.default ? " • Default" : ""}`;
+        option.value = voices.indexOf(voice);
+        option.textContent = `${voice.name} (${voice.lang})`;
         voiceSelect.appendChild(option);
-      });
+    });
 
-      if (previousVoiceURI && sortedVoices.some(v => v.voiceURI === previousVoiceURI)) {
-        voiceSelect.value = previousVoiceURI;
-      } else {
-        const defaultEn = sortedVoices.find(v => v.lang.toLowerCase().startsWith("en")) || sortedVoices[0];
-        if (defaultEn) voiceSelect.value = defaultEn.voiceURI;
-      }
+    const preferred = list.find(voice =>
+        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+        .test(voice.name)
+    );
+
+    if (preferred) {
+        voiceSelect.value = String(voices.indexOf(preferred));
+    }
+}
+
+if (synth) {
+    populateVoices();
+
+    if (typeof synth.onvoiceschanged !== "undefined") {
+        synth.onvoiceschanged = populateVoices;
+    }
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
     }
 
-    function prepareHighlightableWords() {
-      if (!contentContainer || wordSpans.length > 0) return;
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
 
-      const walker = document.createTreeWalker(
-        contentContainer,
-        NodeFilter.SHOW_TEXT,
-        {
-          acceptNode(node) {
-            if (!node.nodeValue || !node.nodeValue.trim()) {
-              return NodeFilter.FILTER_REJECT;
-            }
-            const parentTag = node.parentElement && node.parentElement.tagName;
-            if (parentTag === "SCRIPT" || parentTag === "STYLE") {
-              return NodeFilter.FILTER_REJECT;
-            }
-            return NodeFilter.FILTER_ACCEPT;
-          }
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
         }
-      );
+    }
 
-      const textNodes = [];
-      let currentNode;
-      while ((currentNode = walker.nextNode())) {
-        textNodes.push(currentNode);
-      }
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
 
-      let cursor = 0;
-      textNodes.forEach((textNode) => {
-        const raw = textNode.nodeValue;
-        const tokens = raw.split(/(\s+)/);
+    textNodes.forEach(textNode => {
         const fragment = document.createDocumentFragment();
+        const tokens = textNode.nodeValue.split(/(\s+)/);
 
-        tokens.forEach((token) => {
-          if (!token) return;
-          if (/^\s+$/.test(token)) {
-            fragment.appendChild(document.createTextNode(token));
-            cursor += token.length;
-          } else {
-            const span = document.createElement("span");
-            span.className = "spoken-word";
-            span.textContent = token;
+        tokens.forEach(token => {
+            if (!token) return;
 
-            const start = cursor;
-            const end = cursor + token.length;
-            wordSpans.push({ span, start, end });
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
 
-            fragment.appendChild(span);
-            cursor = end;
-          }
+                fullTextToSpeak += token;
+                offset += token.length;
+
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
         });
 
         textNode.parentNode.replaceChild(fragment, textNode);
-      });
-    }
-
-    function clearHighlight() {
-      if (activeSpan) {
-        activeSpan.classList.remove("active-highlight");
-        activeSpan = null;
-      }
-      wordSpans.forEach(({ span }) => span.classList.remove("active-highlight"));
-    }
-
-    function highlightAtCharIndex(charIndex) {
-      if (!wordSpans.length) return;
-
-      let match = wordSpans.find(w => charIndex >= w.start && charIndex < w.end);
-      if (!match) {
-        // Fallback to nearest word at or before charIndex
-        for (let i = wordSpans.length - 1; i >= 0; i--) {
-          if (wordSpans[i].start <= charIndex) {
-            match = wordSpans[i];
-            break;
-          }
-        }
-      }
-
-      if (match && match.span !== activeSpan) {
-        if (activeSpan) activeSpan.classList.remove("active-highlight");
-        match.span.classList.add("active-highlight");
-        activeSpan = match.span;
-      }
-    }
-
-    function getReadableText() {
-      if (!wordSpans.length) {
-        return contentContainer ? contentContainer.innerText.trim() : "";
-      }
-      // Rebuild text aligned with wordSpans offsets
-      let built = "";
-      let lastEnd = 0;
-      // Walk text nodes in readable order to keep exact spacing/newlines
-      const walker = document.createTreeWalker(contentContainer, NodeFilter.SHOW_TEXT);
-      let n;
-      while ((n = walker.nextNode())) {
-        built += n.nodeValue;
-      }
-      lastEnd = built.length;
-      return lastEnd ? built : contentContainer.innerText.trim();
-    }
-
-    function startSpeech(fromCharIndex = 0) {
-      if (!synth || !("SpeechSynthesisUtterance" in window)) {
-        setStatus("Text-to-speech is not supported in this browser.");
-        alert("Sorry, your browser does not support Speech Synthesis.");
-        return;
-      }
-
-      prepareHighlightableWords();
-      const fullText = getReadableText();
-      if (!fullText) return;
-
-      isManualStop = true;
-      synth.cancel();
-
-      const sliceStart = Math.max(0, Math.min(fromCharIndex, fullText.length - 1));
-      const textToSpeak = fullText.slice(sliceStart);
-
-      const utterance = new SpeechSynthesisUtterance(textToSpeak);
-      const selectedVoice = voices.find(v => v.voiceURI === voiceSelect.value);
-      if (selectedVoice) {
-        utterance.voice = selectedVoice;
-      }
-      utterance.rate = parseFloat(rateSelect.value) || 1;
-
-      utterance.onstart = () => {
-        isManualStop = false;
-        setStatus("Speaking...");
-      };
-
-      utterance.onboundary = (event) => {
-        if (typeof event.charIndex === "number") {
-          highlightAtCharIndex(sliceStart + event.charIndex);
-        }
-      };
-
-      utterance.onpause = () => {
-        setStatus("Paused");
-      };
-
-      utterance.onresume = () => {
-        setStatus("Speaking...");
-      };
-
-      utterance.onend = () => {
-        clearHighlight();
-        currentUtterance = null;
-        setStatus("Finished");
-      };
-
-      utterance.onerror = (event) => {
-        clearHighlight();
-        currentUtterance = null;
-        if (!isManualStop && event.error !== "interrupted" && event.error !== "canceled") {
-          setStatus(`Speech error: ${event.error}`);
-        } else {
-          setStatus("Stopped");
-        }
-        isManualStop = false;
-      };
-
-      currentUtterance = utterance;
-      synth.speak(utterance);
-    }
-
-    function playAudio() {
-      if (!synth) return;
-      if (synth.paused) {
-        synth.resume();
-        setStatus("Speaking...");
-        return;
-      }
-      if (synth.speaking) {
-        return;
-      }
-      startSpeech(0);
-    }
-
-    function pauseAudio() {
-      if (!synth) return;
-      if (synth.speaking && !synth.paused) {
-        synth.pause();
-        setStatus("Paused");
-      }
-    }
-
-    function stopAudio() {
-      if (!synth) return;
-      isManualStop = true;
-      synth.cancel();
-      clearHighlight();
-      currentUtterance = null;
-      setStatus("Stopped");
-    }
-
-    function changeSpeed() {
-      if (!synth) return;
-      if (synth.speaking || synth.paused) {
-        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
-        startSpeech(resumeIndex);
-      }
-    }
-
-    function changeVoice() {
-      if (!synth) return;
-      if (synth.speaking || synth.paused) {
-        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
-        startSpeech(resumeIndex);
-      }
-    }
-
-    // Initialize voices and DOM spans on load
-    populateVoices();
-    prepareHighlightableWords();
-
-    if (synth && "onvoiceschanged" in synth) {
-      synth.onvoiceschanged = populateVoices;
-    }
-
-    window.addEventListener("beforeunload", () => {
-      if (synth) synth.cancel();
     });
 
-   
-  </script>
+    container.dataset.highlightPrepared = "true";
+}
+
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
+        currentHighlight = null;
+    }
+}
+
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
+        return;
+    }
+
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
+        synth.resume();
+        return;
+    }
+
+    synth.cancel();
+    clearHighlight();
+
+    if (!fullTextToSpeak.trim()) {
+        alert("No text found to read.");
+        return;
+    }
+
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    utterance.lang = "en-US";
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+window.addEventListener(
+    "DOMContentLoaded",
+    prepareWordsForHighlighting
+);
+</script>
+
 </body>
 </html>
