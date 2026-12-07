@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kidney Diseases | Complete Guide</title>
+<title>Diabetes | Complete Guide - Saathi AI</title>
 
 <link rel="icon" type="image/png" href="./Favicon.png/plus.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
@@ -33,14 +33,12 @@ body {
     margin: auto;
     padding: 30px 22px;
 
-    /* BLACK, DARK RED AND GOLDEN PEACH GRADIENT */
-    background: #000000;
+    /* PURPLE, BLUE AND PINK GRADIENT */
     background: linear-gradient(
-        90deg,
-        rgba(0, 0, 0, 1) 0%,
-        rgba(82, 0, 0, 1) 50%,
-        rgba(245, 190, 113, 1) 94%,
-        rgba(255, 221, 173, 1) 99%
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
     );
     background-attachment: fixed;
 }
@@ -63,8 +61,6 @@ h1 {
     margin: 18px 0;
     animation: fadeUp .7s ease both;
 }
-
-
 
 h2 {
     color: var(--red-dark);
@@ -97,6 +93,7 @@ hr {
     padding: 14px;
     background: rgba(255,255,255,.95);
     border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.12);
 }
 
 .site-nav a {
@@ -105,10 +102,12 @@ hr {
     font-weight: bold;
     padding: 8px 12px;
     border-radius: 8px;
+    transition: background .2s, transform .2s;
 }
 
 .site-nav a:hover {
     background: #fff0f2;
+    transform: translateY(-2px);
 }
 
 /* AUDIO TOOLBAR */
@@ -232,6 +231,14 @@ li {
     margin: 4px 0;
 }
 
+a {
+    color: #a91f3a;
+}
+
+a:hover {
+    color: #d83b52;
+}
+
 /* MEDICAL DISCLAIMER */
 .note {
     background: linear-gradient(135deg, #fff6e5, #fff0f2);
@@ -240,6 +247,11 @@ li {
     margin: 25px 0;
     border-radius: 0 14px 14px 0;
     color: #674c2c;
+}
+
+.note p {
+    color: #674c2c;
+    margin-bottom: 0;
 }
 
 /* ANIMATION */
@@ -281,6 +293,10 @@ li {
     h1 {
         font-size: 2rem;
     }
+
+    table {
+        min-width: 650px;
+    }
 }
 </style>
 </head>
@@ -289,12 +305,15 @@ li {
 
 <!-- NAVIGATION -->
 <nav class="site-nav">
+    <a href="./index.html">Home</a>
     <a href="./cillnesses.html">Acute & Chronic</a>
     <a href="./diabetes.html">Diabetes</a>
     <a href="./heart-diseases.html">Heart Diseases</a>
     <a href="./kdiseases.html">Kidney Diseases</a>
     <a href="./stroke.html">Stroke</a>
     <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
 </nav>
 
 <!-- AUDIO CONTROLS -->
@@ -325,34 +344,95 @@ li {
     </select>
 </div>
 
- <main id="readable-content">
-    <h1>Diabetes: Categories, Symptoms &amp; Age of Onset</h1>
-    <p>Diabetes mellitus is a chronic metabolic condition characterized by consistently high blood sugar (glucose) levels. It occurs when the body either does not produce enough insulin—a hormone made by the pancreas that lets glucose enter cells for energy—or cannot effectively use the insulin it produces.</p>
+<!-- MAIN CONTENT -->
+<main id="readable-content">
 
-    <h2>Main Types Of Diabetes</h2>
-    <p><strong>• Type 1 Diabetes:</strong> An autoimmune reaction where the body mistakenly attacks and destroys insulin-producing beta cells in the pancreas. It usually develops in children, teens, or young adults, though it can appear at any age. People with Type 1 diabetes must take insulin every day to survive.</p>
-    <p><strong>• Type 2 Diabetes:</strong> The most common form (accounting for roughly 90–95% of cases). The body becomes resistant to insulin, and over time, the pancreas cannot make enough insulin to keep blood sugar at normal levels. It is strongly linked to genetics, excess body weight, and physical inactivity, and is increasingly seen in younger adults as well as older populations.</p>
-    <p><strong>• Gestational Diabetes:</strong> Develops during pregnancy in women who did not previously have diabetes. Hormonal changes block insulin's action. While it usually resolves after childbirth, both the mother and child face a higher risk of developing Type 2 diabetes later in life.</p>
-    <p><strong>• Prediabetes:</strong> A warning stage where blood sugar levels are higher than normal, but not yet high enough for a Type 2 diabetes diagnosis. Lifestyle changes at this stage can often prevent or delay progression.</p>
+    <h1>Diabetes: Categories, Symptoms &amp; Age of Onset</h1>
+
+    <p>
+        Diabetes mellitus is a chronic metabolic condition characterized
+        by consistently high blood sugar (glucose) levels. It occurs when
+        the body either does not produce enough insulin—a hormone made by
+        the pancreas that lets glucose enter cells for energy—or cannot
+        effectively use the insulin it produces.
+    </p>
+
     <hr>
 
-    <h2><strong>Common Symptoms</strong></h2>
-    <p>Symptoms often develop rapidly in Type 1 diabetes, whereas in Type 2 they may appear gradually or go unnoticed for years:</p>
-    <p>• Increased thirst (polydipsia) and frequent urination (polyuria)</p>
-    <p>• Unexplained weight loss (more common in Type 1)</p>
-    <p>• Increased hunger (polyphagia)</p>
-    <p>• Persistent fatigue and weakness</p>
-    <p>• Blurred vision</p>
-    <p>• Slow-healing cuts, sores, or frequent infections (such as skin or yeast infections)</p>
-    <p>• Tingling, numbness, or pain in the hands or feet (more common in Type 2)</p>
+    <h2>Main Types Of Diabetes</h2>
 
-    <h2><strong>Diagnosis &amp; Key Blood Tests</strong></h2>
+    <p>
+        <strong>• Type 1 Diabetes:</strong>
+        An autoimmune reaction where the body mistakenly attacks and
+        destroys insulin-producing beta cells in the pancreas. It usually
+        develops in children, teens, or young adults, though it can appear
+        at any age. People with Type 1 diabetes must take insulin every
+        day to survive.
+    </p>
+
+    <p>
+        <strong>• Type 2 Diabetes:</strong>
+        The most common form (accounting for roughly 90–95% of cases).
+        The body becomes resistant to insulin, and over time, the pancreas
+        cannot make enough insulin to keep blood sugar at normal levels.
+        It is strongly linked to genetics, excess body weight, and
+        physical inactivity, and is increasingly seen in younger adults
+        as well as older populations.
+    </p>
+
+    <p>
+        <strong>• Gestational Diabetes:</strong>
+        Develops during pregnancy in women who did not previously have
+        diabetes. Hormonal changes block insulin's action. While it
+        usually resolves after childbirth, both the mother and child
+        face a higher risk of developing Type 2 diabetes later in life.
+    </p>
+
+    <p>
+        <strong>• Prediabetes:</strong>
+        A warning stage where blood sugar levels are higher than normal,
+        but not yet high enough for a Type 2 diabetes diagnosis.
+        Lifestyle changes at this stage can often prevent or delay
+        progression.
+    </p>
+
+    <hr>
+
+    <h2>Common Symptoms</h2>
+
+    <p>
+        Symptoms often develop rapidly in Type 1 diabetes, whereas in
+        Type 2 they may appear gradually or go unnoticed for years:
+    </p>
+
+    <ul>
+        <li>Increased thirst (polydipsia) and frequent urination (polyuria)</li>
+        <li>Unexplained weight loss (more common in Type 1)</li>
+        <li>Increased hunger (polyphagia)</li>
+        <li>Persistent fatigue and weakness</li>
+        <li>Blurred vision</li>
+        <li>Slow-healing cuts, sores, or frequent infections (such as skin or yeast infections)</li>
+        <li>Tingling, numbness, or pain in the hands or feet (more common in Type 2)</li>
+    </ul>
+
+    <hr>
+
+    <h2>Diagnosis &amp; Key Blood Tests</h2>
+
+    <p>
+        Diabetes is diagnosed using blood tests. The following are
+        commonly used diagnostic thresholds for non-pregnant adults.
+        A healthcare professional may need to repeat a test to confirm
+        the diagnosis if there are no clear symptoms.
+    </p>
+
+    <div class="table-wrapper">
     <table>
       <thead>
         <tr>
           <th>Test</th>
           <th>Normal</th>
-          <th>Pre Diabetes</th>
+          <th>Prediabetes</th>
           <th>Diabetes</th>
         </tr>
       </thead>
@@ -370,26 +450,155 @@ li {
           <td>126 mg/dL or higher</td>
         </tr>
         <tr>
-          <td>Oral Glucose Tolerance Test (2-hr)</td>
+          <td>Oral Glucose Tolerance Test (2-hour)</td>
           <td>Below 140 mg/dL</td>
           <td>140 – 199 mg/dL</td>
           <td>200 mg/dL or higher</td>
         </tr>
       </tbody>
     </table>
+    </div>
+
+    <p>
+        These thresholds are general diagnostic guidelines. Pregnancy,
+        certain medical conditions and laboratory methods can affect
+        which tests are appropriate.
+    </p>
 
     <hr>
 
     <h2>Potential Long-Term Complications</h2>
-    <p>If blood sugar remains elevated over many years, it can damage blood vessels and nerves throughout the body, leading to:</p>
+
+    <p>
+        If blood sugar remains elevated over many years, it can damage
+        blood vessels and nerves throughout the body, leading to:
+    </p>
+
     <ul>
-      <li><strong>Cardiovascular disease:</strong> Increased risk of heart attack, stroke, and high blood pressure.</li>
-      <li><strong>Neuropathy (Nerve damage):</strong> Numbness, tingling, or burning pain, typically starting in the toes and feet.</li>
-      <li><strong>Nephropathy (Kidney damage):</strong> Can progress to chronic kidney disease or kidney failure.</li>
-      <li><strong>Retinopathy (Eye damage):</strong> Damage to blood vessels in the retina that can lead to vision loss or blindness.</li>
-      <li><strong>Foot complications:</strong> Poor circulation combined with nerve damage increases the risk of ulcers and serious infections.</li>
+      <li>
+        <strong>Cardiovascular disease:</strong>
+        Increased risk of heart attack, stroke, and high blood pressure.
+      </li>
+      <li>
+        <strong>Neuropathy (Nerve damage):</strong>
+        Numbness, tingling, or burning pain, typically starting in the
+        toes and feet.
+      </li>
+      <li>
+        <strong>Nephropathy (Kidney damage):</strong>
+        Can progress to chronic kidney disease or kidney failure.
+      </li>
+      <li>
+        <strong>Retinopathy (Eye damage):</strong>
+        Damage to blood vessels in the retina that can lead to vision
+        loss or blindness.
+      </li>
+      <li>
+        <strong>Foot complications:</strong>
+        Poor circulation combined with nerve damage increases the risk
+        of ulcers and serious infections.
+      </li>
     </ul>
-  </main>
+
+    <hr>
+
+    <h2>Prevention &amp; Everyday Management</h2>
+
+    <p>
+        Type 1 diabetes cannot currently be prevented through lifestyle
+        changes. However, healthy habits can help reduce the risk of
+        Type 2 diabetes and support people living with any type of
+        diabetes.
+    </p>
+
+    <ul>
+        <li>Choose balanced meals with vegetables, fibre-rich foods and appropriate portions.</li>
+        <li>Be physically active regularly, according to your abilities.</li>
+        <li>Attend recommended blood glucose and HbA1c check-ups.</li>
+        <li>Take prescribed medicines and insulin as directed.</li>
+        <li>Check your feet regularly and seek care for wounds or infections.</li>
+        <li>Attend recommended eye and kidney examinations.</li>
+        <li>Avoid smoking and seek support to stop if needed.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Warning Signs That Need Urgent Medical Attention</h2>
+
+    <p>
+        Diabetes can sometimes cause serious emergencies. Seek urgent
+        medical care if someone with diabetes experiences:
+    </p>
+
+    <ul>
+        <li>Vomiting, abdominal pain, deep or rapid breathing, or fruity-smelling breath.</li>
+        <li>Severe dehydration, extreme weakness or unusual drowsiness.</li>
+        <li>Confusion, seizures or unconsciousness.</li>
+        <li>Very low blood sugar with inability to swallow safely.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Primary Reference Sources</h2>
+
+    <ul>
+        <li>
+            <strong>World Health Organization (WHO):</strong>
+            <a href="https://www.who.int/health-topics/diabetes"
+               target="_blank" rel="noopener noreferrer">
+                WHO Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>International Diabetes Federation (IDF):</strong>
+            <a href="https://idf.org/"
+               target="_blank" rel="noopener noreferrer">
+                IDF Official Website
+            </a>
+        </li>
+
+        <li>
+            <strong>American Diabetes Association (ADA):</strong>
+            <a href="https://diabetes.org/"
+               target="_blank" rel="noopener noreferrer">
+                ADA Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK):</strong>
+            <a href="https://www.niddk.nih.gov/health-information/diabetes"
+               target="_blank" rel="noopener noreferrer">
+                NIDDK Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>Ministry of Health and Family Welfare, India:</strong>
+            <a href="https://mohfw.gov.in/"
+               target="_blank" rel="noopener noreferrer">
+                MoHFW Official Website
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <div class="note">
+        <strong>Medical Disclaimer:</strong>
+        <p>
+            This page is for educational purposes only. It does not
+            replace professional medical advice, diagnosis or treatment.
+            Blood glucose results must be interpreted by a qualified
+            healthcare professional. Never start, stop or change insulin
+            or other diabetes medicines without medical guidance.
+            Seek emergency care for signs of diabetic ketoacidosis,
+            severe hypoglycaemia or other serious complications.
+        </p>
+    </div>
+
+</main>
 
 <script>
 const synth = window.speechSynthesis;
@@ -611,6 +820,7 @@ window.addEventListener("beforeunload", () => {
     }
 });
 
+/* PREPARE TEXT WHEN PAGE LOADS */
 window.addEventListener(
     "DOMContentLoaded",
     prepareWordsForHighlighting
