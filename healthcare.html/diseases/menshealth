@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Men's Health | Complete Guide</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --red: #d83b52;
+    --red-dark: #a91f3a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 22px;
+
+    /* SAATHI AI PURPLE GRADIENT */
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    animation: fadeUp .7s ease both;
+}
+
+h2 {
+    color: var(--red-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, var(--red), #f16a7d);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0f5fb;
+    color: #253c59;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #fff8fa;
+}
+
+li {
+    margin: 6px 0;
+    color: var(--muted);
+}
+
+/* INFORMATION BOXES */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+.info-box {
+    background: #eef8ff;
+    border-left: 5px solid #2586bd;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
+    }
+
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
+    .audio-bar {
+        position: static;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="site-nav" aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
+    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect"></select>
+
+    <label for="rate">Speed:</label>
+    <select id="rate" onchange="changeSpeed()">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+    </select>
+</div>
+
+<main id="readable-content">
+
+<h1>Men's Health: Common Health Conditions, Age of Onset and Symptoms</h1>
+
+<p>
+Men's health covers the physical, mental and reproductive health issues
+that can affect boys and men throughout life. Some conditions are specific
+to men, while others affect everyone but may have different risk factors
+or patterns in men.
+</p>
+
+<p>
+<strong>Important:</strong> The ages below are approximate ages when
+a condition becomes more common or screening may be considered.
+They are not fixed ages of onset. A condition can develop earlier
+or later depending on genetics, lifestyle and other risk factors.
+</p>
+
+<h2>1. Common Men's Health Conditions</h2>
+
+<h3>A. Testicular Cancer</h3>
+
+<p><strong>More common:</strong> Ages 20–39 years.</p>
+
+<p><strong>What it is:</strong>
+Cancer that develops in one or both testicles, the organs responsible
+for producing sperm and testosterone.
+</p>
+
+<p><strong>Risk factors:</strong></p>
+<ul>
+<li>Undescended testicle (cryptorchidism).</li>
+<li>Family history of testicular cancer.</li>
+<li>Personal history of testicular cancer.</li>
+<li>Some genetic and developmental factors.</li>
+</ul>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>A painless lump or swelling in a testicle.</li>
+<li>Enlargement or change in the size of a testicle.</li>
+<li>Heaviness in the scrotum.</li>
+<li>Ache or pain in the testicle or lower abdomen.</li>
+<li>Sometimes lower back pain.</li>
+</ul>
+
+<p><strong>Age of onset:</strong>
+It can occur at any age but is most common in younger and middle-aged adults.
+</p>
+
+<h3>B. Prostate Enlargement (Benign Prostatic Hyperplasia – BPH)</h3>
+
+<p><strong>More common:</strong> After age 50.</p>
+
+<p><strong>What it is:</strong>
+A non-cancerous enlargement of the prostate gland that can interfere
+with the normal flow of urine.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Frequent urination, especially at night.</li>
+<li>Difficulty starting urination.</li>
+<li>Weak or interrupted urine stream.</li>
+<li>Sudden urge to urinate.</li>
+<li>Feeling that the bladder has not emptied completely.</li>
+<li>Dribbling after urination.</li>
+</ul>
+
+<p><strong>Age of onset:</strong>
+It is less common before 40 and becomes increasingly common after 50.
+</p>
+
+<h3>C. Prostate Cancer</h3>
+
+<p><strong>More common:</strong> After age 50.</p>
+
+<p><strong>What it is:</strong>
+Cancer that develops in the prostate gland, which produces fluid
+that forms part of semen.
+</p>
+
+<p><strong>Risk factors:</strong></p>
+<ul>
+<li>Increasing age.</li>
+<li>Family history of prostate cancer.</li>
+<li>Inherited genetic changes.</li>
+<li>Some ancestry-related risk differences.</li>
+</ul>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Difficulty urinating.</li>
+<li>Weak urine stream.</li>
+<li>Blood in urine or semen.</li>
+<li>Frequent urination, especially at night.</li>
+<li>Persistent pain in the back, hips or pelvis in advanced disease.</li>
+</ul>
+
+<p><strong>Age of onset:</strong>
+Risk increases with age, particularly after 50.
+Early prostate cancer often causes no symptoms.
+</p>
+
+<h3>D. Erectile Dysfunction (ED)</h3>
+
+<p><strong>More common:</strong> Increasingly common after age 40.</p>
+
+<p><strong>What it is:</strong>
+Difficulty getting or maintaining an erection firm enough for sexual activity.
+</p>
+
+<p><strong>Possible causes:</strong></p>
+<ul>
+<li>Diabetes.</li>
+<li>High blood pressure.</li>
+<li>Cardiovascular disease.</li>
+<li>Hormonal problems.</li>
+<li>Stress, anxiety or depression.</li>
+<li>Smoking and excessive alcohol use.</li>
+</ul>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Difficulty achieving an erection.</li>
+<li>Difficulty maintaining an erection.</li>
+<li>Reduced sexual confidence.</li>
+<li>Reduced sexual satisfaction.</li>
+</ul>
+
+<h3>E. Male Infertility</h3>
+
+<p><strong>What it is:</strong>
+A condition in which problems involving sperm production, sperm function
+or reproductive anatomy make it difficult to achieve pregnancy.
+</p>
+
+<p><strong>Possible causes:</strong></p>
+<ul>
+<li>Low sperm production.</li>
+<li>Poor sperm movement.</li>
+<li>Abnormal sperm shape.</li>
+<li>Varicocele (enlarged veins in the scrotum).</li>
+<li>Hormonal disorders.</li>
+<li>Infections or reproductive tract obstruction.</li>
+</ul>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Difficulty achieving pregnancy with a partner.</li>
+<li>Sometimes testicular pain or swelling.</li>
+<li>Hormonal symptoms in certain cases.</li>
+<li>Often no noticeable symptoms.</li>
+</ul>
+
+<h3>F. Low Testosterone (Male Hypogonadism)</h3>
+
+<p><strong>More likely:</strong> With increasing age, although it can occur
+in younger men too.</p>
+
+<p><strong>What it is:</strong>
+A condition in which the body does not produce enough testosterone
+due to problems involving the testes or hormonal control systems.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Reduced sexual desire.</li>
+<li>Reduced energy.</li>
+<li>Loss of muscle mass.</li>
+<li>Reduced body hair in some cases.</li>
+<li>Low mood.</li>
+<li>Difficulty maintaining bone strength.</li>
+</ul>
+
+<p>
+Diagnosis generally requires symptoms together with appropriately
+timed blood tests showing consistently low testosterone.
+</p>
+
+<h3>G. Varicocele</h3>
+
+<p><strong>More common:</strong> During adolescence and young adulthood.</p>
+
+<p><strong>What it is:</strong>
+Enlargement of veins within the scrotum, similar to varicose veins
+in the legs.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Visible or enlarged veins in the scrotum.</li>
+<li>Dull aching pain.</li>
+<li>Heaviness in the testicle.</li>
+<li>Sometimes reduced testicular size.</li>
+<li>Possible fertility problems.</li>
+</ul>
+
+<h3>H. Sexually Transmitted Infections (STIs)</h3>
+
+<p><strong>What they are:</strong>
+Infections that can spread through sexual contact.
+Examples include chlamydia, gonorrhoea, syphilis, genital herpes
+and human papillomavirus (HPV).
+</p>
+
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+<li>Unusual discharge from the penis.</li>
+<li>Burning during urination.</li>
+<li>Genital sores or blisters.</li>
+<li>Rashes or unusual skin changes.</li>
+<li>Pain in the testicles.</li>
+<li>Many STIs cause no symptoms.</li>
+</ul>
+
+<p>
+Testing, appropriate treatment, vaccination where available
+and safer sexual practices help prevent complications and transmission.
+</p>
+
+<hr>
+
+<h2>2. Men's Health by Age Group</h2>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Age Group</th>
+<th>Health Concerns to Be Aware Of</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>13–19 years</td>
+<td>Puberty-related changes, mental health, sexual health,
+testicular problems and healthy lifestyle habits.</td>
+</tr>
+
+<tr>
+<td>20–29 years</td>
+<td>Testicular cancer, sexually transmitted infections,
+mental health, fertility and lifestyle-related risks.</td>
+</tr>
+
+<tr>
+<td>30–39 years</td>
+<td>Diabetes, high blood pressure, obesity, stress,
+fertility concerns and cardiovascular risk factors.</td>
+</tr>
+
+<tr>
+<td>40–49 years</td>
+<td>Cardiovascular disease, erectile dysfunction,
+diabetes, high blood pressure and prostate symptoms.</td>
+</tr>
+
+<tr>
+<td>50–59 years</td>
+<td>Prostate enlargement, prostate cancer risk,
+heart disease, diabetes and sexual health concerns.</td>
+</tr>
+
+<tr>
+<td>60+ years</td>
+<td>Prostate problems, cardiovascular disease,
+osteoporosis, urinary problems and reduced muscle strength.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+These age groups represent general health considerations rather than
+fixed ages at which diseases develop.
+</p>
+
+<hr>
+
+<h2>3. Reproductive and Sexual Health</h2>
+
+<h3>A. Prostatitis</h3>
+
+<p><strong>What it is:</strong>
+Inflammation or infection of the prostate gland.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Pain in the pelvis or lower back.</li>
+<li>Burning during urination.</li>
+<li>Frequent urination.</li>
+<li>Pain during ejaculation.</li>
+<li>Fever and chills in acute bacterial prostatitis.</li>
+</ul>
+
+<h3>B. Epididymitis</h3>
+
+<p><strong>What it is:</strong>
+Inflammation of the epididymis, a tube behind the testicle
+where sperm mature and are stored.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Testicular or scrotal pain.</li>
+<li>Swelling and tenderness.</li>
+<li>Redness or warmth.</li>
+<li>Burning during urination.</li>
+<li>Sometimes fever.</li>
+</ul>
+
+<h3>C. Peyronie's Disease</h3>
+
+<p><strong>What it is:</strong>
+A condition in which scar tissue develops inside the penis,
+causing abnormal curvature during an erection.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Curved or bent erection.</li>
+<li>Pain during erections.</li>
+<li>Difficulty with sexual activity.</li>
+<li>Changes in penile shape or length.</li>
+</ul>
+
+<h3>D. Phimosis</h3>
+
+<p><strong>What it is:</strong>
+A condition in which the foreskin cannot be pulled back
+over the head of the penis.
+</p>
+
+<p><strong>Symptoms:</strong></p>
+<ul>
+<li>Tight foreskin.</li>
+<li>Pain during erections.</li>
+<li>Difficulty cleaning beneath the foreskin.</li>
+<li>Swelling or repeated infections in some cases.</li>
+</ul>
+
+<hr>
+
+<h2>4. Mental Health Conditions in Men</h2>
+
+<p>
+Mental health is an important part of men's overall health.
+Social expectations and stigma can sometimes make it difficult
+for men to seek help.
+</p>
+
+<h3>A. Depression</h3>
+<ul>
+<li>Persistent sadness or irritability.</li>
+<li>Loss of interest in activities.</li>
+<li>Sleep disturbances.</li>
+<li>Changes in appetite.</li>
+<li>Difficulty concentrating.</li>
+<li>Feelings of hopelessness.</li>
+</ul>
+
+<h3>B. Anxiety Disorders</h3>
+<ul>
+<li>Excessive worry.</li>
+<li>Restlessness.</li>
+<li>Rapid heartbeat.</li>
+<li>Muscle tension.</li>
+<li>Difficulty sleeping.</li>
+</ul>
+
+<h3>C. Substance Use Disorders</h3>
+<ul>
+<li>Difficulty controlling alcohol or drug use.</li>
+<li>Continued use despite harmful consequences.</li>
+<li>Problems affecting work, relationships or health.</li>
+</ul>
+
+<h3>D. Stress and Burnout</h3>
+<ul>
+<li>Emotional exhaustion.</li>
+<li>Reduced motivation.</li>
+<li>Difficulty concentrating.</li>
+<li>Sleep problems.</li>
+<li>Feeling overwhelmed.</li>
+</ul>
+
+<div class="info-box">
+<strong>Remember:</strong>
+Seeking mental health support is a sign of taking care of your health.
+A mental health professional can help with assessment and treatment.
+</div>
+
+<hr>
+
+<h2>5. Cardiovascular and Metabolic Health in Men</h2>
+
+<h3>A. High Blood Pressure (Hypertension)</h3>
+<p>
+A condition in which blood consistently pushes too strongly
+against artery walls. It often causes no symptoms.
+</p>
+
+<h3>B. Type 2 Diabetes</h3>
+<p>
+A metabolic condition in which the body cannot use insulin
+effectively, resulting in elevated blood glucose.
+</p>
+
+<h3>C. Coronary Artery Disease</h3>
+<p>
+A condition in which arteries supplying blood to the heart
+become narrowed or blocked.
+</p>
+
+<h3>D. Obesity</h3>
+<p>
+Excess body fat can increase the risk of diabetes,
+high blood pressure, sleep apnea and cardiovascular disease.
+</p>
+
+<h3>E. Sleep Apnea</h3>
+<p>
+A sleep disorder in which breathing repeatedly stops
+and starts during sleep.
+</p>
+
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+<li>Loud snoring.</li>
+<li>Gasping during sleep.</li>
+<li>Daytime sleepiness.</li>
+<li>Morning headaches.</li>
+<li>Difficulty concentrating.</li>
+</ul>
+
+<hr>
+
+<h2>6. Rare and Specific Men's Health Conditions</h2>
+
+<h3>A. Genetic and Hormonal Conditions</h3>
+<ul>
+<li><strong>Klinefelter Syndrome:</strong> A genetic condition in which
+a male is born with an additional X chromosome, often affecting
+testicular development and fertility.</li>
+
+<li><strong>Kallmann Syndrome:</strong> A rare condition involving
+reduced production of reproductive hormones and often a reduced
+sense of smell.</li>
+
+<li><strong>Androgen Insensitivity Syndrome:</strong> A condition
+in which the body's cells respond incompletely or not at all
+to androgen hormones.</li>
+
+<li><strong>Congenital Adrenal Hyperplasia:</strong> A group of inherited
+conditions affecting adrenal hormone production, which can also
+affect sexual development and reproductive health.</li>
+</ul>
+
+<h3>B. Rare Testicular Conditions</h3>
+<ul>
+<li><strong>Testicular Torsion:</strong> Twisting of the spermatic cord
+that cuts off blood supply to the testicle. This is a medical emergency.</li>
+
+<li><strong>Testicular Atrophy:</strong> Shrinking of one or both testicles.</li>
+
+<li><strong>Undescended Testicle:</strong> A condition in which one
+or both testicles do not move into the scrotum before birth.</li>
+</ul>
+
+<h3>C. Rare Penile Conditions</h3>
+<ul>
+<li><strong>Penile Cancer:</strong> A rare cancer affecting
+the tissues of the penis.</li>
+
+<li><strong>Priapism:</strong> A prolonged erection that is not related
+to sexual stimulation and may require urgent treatment.</li>
+
+<li><strong>Micropenis:</strong> A medical term for a penis
+that is significantly smaller than expected for age
+and developmental stage.</li>
+</ul>
+
+<h3>D. Other Conditions</h3>
+<ul>
+<li><strong>Gynecomastia:</strong> Enlargement of glandular breast
+tissue in males.</li>
+
+<li><strong>Male Osteoporosis:</strong> Reduced bone strength
+that increases fracture risk.</li>
+
+<li><strong>Male Breast Cancer:</strong> A rare cancer affecting
+breast tissue in men.</li>
+
+<li><strong>Hemochromatosis:</strong> An inherited or acquired condition
+involving excessive iron accumulation, which can affect several organs.</li>
+</ul>
+
+<hr>
+
+<h2>7. Recommended Health Check-ups</h2>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Health Check</th>
+<th>Purpose</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Blood pressure measurement</td>
+<td>Detects hypertension.</td>
+</tr>
+
+<tr>
+<td>Blood glucose or HbA1c</td>
+<td>Checks for diabetes or prediabetes when appropriate.</td>
+</tr>
+
+<tr>
+<td>Cholesterol test</td>
+<td>Assesses cardiovascular risk.</td>
+</tr>
+
+<tr>
+<td>Testicular examination</td>
+<td>Helps assess lumps, swelling or other abnormalities.</td>
+</tr>
+
+<tr>
+<td>Prostate evaluation</td>
+<td>Discusses urinary symptoms and whether prostate cancer
+screening is appropriate.</td>
+</tr>
+
+<tr>
+<td>Sexual health testing</td>
+<td>Detects sexually transmitted infections when indicated.</td>
+</tr>
+
+<tr>
+<td>Mental health assessment</td>
+<td>Identifies depression, anxiety and other concerns.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+The appropriate timing of health checks depends on personal risk factors,
+family history, symptoms and local medical recommendations.
+Not every person needs every test.
+</p>
+
+<hr>
+
+<h2>8. Healthy Lifestyle Habits for Men</h2>
+
+<ul>
+<li>Eat a balanced diet with fruits, vegetables and whole grains.</li>
+<li>Exercise regularly and include strength-building activities.</li>
+<li>Maintain a healthy body weight.</li>
+<li>Get sufficient sleep.</li>
+<li>Avoid smoking and tobacco products.</li>
+<li>Limit or avoid alcohol.</li>
+<li>Practice safer sex.</li>
+<li>Manage stress and emotional health.</li>
+<li>Attend appropriate health check-ups.</li>
+<li>Seek medical advice when unusual symptoms develop.</li>
+</ul>
+
+<hr>
+
+<h2>9. Warning Signs That Need Medical Attention</h2>
+
+<div class="note">
+<strong>Seek urgent medical attention if you experience:</strong>
+<ul>
+<li>Sudden severe testicular pain or swelling.</li>
+<li>An erection lasting four hours or longer.</li>
+<li>Severe chest pain or pressure.</li>
+<li>Sudden difficulty breathing.</li>
+<li>Sudden weakness on one side of the body.</li>
+<li>Sudden difficulty speaking or understanding speech.</li>
+<li>Severe suicidal thoughts or immediate risk of self-harm.</li>
+</ul>
+</div>
+
+<p>
+A new testicular lump, blood in the urine, persistent urinary problems
+or unexplained changes in sexual function should also be assessed
+by a healthcare professional.
+</p>
+
+<hr>
+
+<h2>10. Medical Sources & References</h2>
+
+<ul>
+<li>Mayo Clinic – Men's Health.</li>
+<li>National Institutes of Health (NIH).</li>
+<li>National Cancer Institute – Prostate and Testicular Cancer.</li>
+<li>Centers for Disease Control and Prevention (CDC).</li>
+<li>World Health Organization (WHO).</li>
+<li>National Health Service (NHS).</li>
+<li>American Urological Association (AUA).</li>
+<li>Indian Council of Medical Research (ICMR).</li>
+</ul>
+
+<div class="note">
+<strong>Medical Disclaimer:</strong>
+This page is intended for educational purposes only.
+It does not replace professional medical advice, diagnosis
+or treatment. Symptoms and treatment needs vary between individuals.
+Always consult a qualified healthcare professional for medical concerns.
+</div>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    const previousValue = voiceSelect.value;
+
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const list = englishVoices.length ? englishVoices : voices;
+
+    list.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voices.indexOf(voice);
+        option.textContent = `${voice.name} (${voice.lang})`;
+        voiceSelect.appendChild(option);
+    });
+
+    if (previousValue !== "" && voices[Number(previousValue)]) {
+        voiceSelect.value = previousValue;
+    } else {
+        const preferred = list.find(voice =>
+            /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+            .test(voice.name)
+        );
+
+        if (preferred) {
+            voiceSelect.value = String(voices.indexOf(preferred));
+        }
+    }
+}
+
+if (synth) {
+    populateVoices();
+    synth.onvoiceschanged = populateVoices;
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
+    }
+
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
+        }
+    }
+
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
+
+    textNodes.forEach(textNode => {
+        const fragment = document.createDocumentFragment();
+        const tokens = textNode.nodeValue.split(/(\s+)/);
+
+        tokens.forEach(token => {
+            if (!token) return;
+
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
+
+                fullTextToSpeak += token;
+                offset += token.length;
+
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+    });
+
+    container.dataset.highlightPrepared = "true";
+}
+
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
+        currentHighlight = null;
+    }
+}
+
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
+        return;
+    }
+
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
+        synth.resume();
+        return;
+    }
+
+    synth.cancel();
+    clearHighlight();
+
+    if (!fullTextToSpeak.trim()) {
+        alert("No text found to read.");
+        return;
+    }
+
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    utterance.lang = "en-US";
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking && !synth.paused) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+/* PREPARE PAGE */
+window.addEventListener("DOMContentLoaded", () => {
+    prepareWordsForHighlighting();
+});
+</script>
+
+</body>
+</html>
