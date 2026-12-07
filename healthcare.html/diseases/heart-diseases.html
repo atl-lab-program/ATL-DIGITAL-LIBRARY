@@ -3,12 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Heart Diseases | Complete Guide</title>
-<body>
- <!-- Favicon links -->
-    <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
+<title>Heart Diseases | Complete Guide - Saathi AI</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
 <style>
 :root {
@@ -34,79 +33,40 @@ body {
   max-width: 1180px;
   margin: auto;
   padding: 30px 22px;
-
-  /* NEW GRADIENT BACKGROUND */
-  background: linear-gradient(135deg, #F59DC1, #85AFDE);
-  background-attachment: fixed;
-}
-
-/* MAIN CONTENT CARD */
-#readable-content {
-  background: white;
-  padding: clamp(22px, 4vw, 52px);
-  border: 1px solid #e8edf4;
-  border-radius: 26px;
-  box-shadow: 0 18px 60px rgba(29,47,78,.09);
-  animation: fadeUp .7s ease both;
-}
-
-/* HEADINGS */
-h1 {
-  font-size: clamp(2rem,4vw,3.2rem);
-  line-height: 1.15;
-  letter-spacing: -.04em;
-  margin: 18px 0;
-  animation: fadeUp .7s ease both;
-}
-
-h1::before {
-  content: "♥ ";
-  color: var(--red);
-}
-
-h2 {
-  color: var(--red-dark);
-  margin-top: 2.4em;
-  font-size: 1.65rem;
-}
-
-h3 {
-  color: #354d70;
-  margin-top: 1.7em;
-}
-
-p {
-  color: var(--muted);
-}
-
-hr {
-  border: 0;
-  border-top: 1px solid var(--line);
-  margin: 40px 0;
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
 }
 
 /* NAVIGATION */
 .site-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
-    margin-bottom: 22px;
-    padding: 14px;
-    background: rgba(255,255,255,.95);
-    border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 22px;
+  padding: 14px;
+  background: rgba(255,255,255,.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 22px rgba(29,47,78,.06);
 }
 
 .site-nav a {
-    color: #a91f3a;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 8px 12px;
-    border-radius: 8px;
+  color: #a91f3a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background .2s, transform .2s;
 }
 
 .site-nav a:hover {
-    background: #fff0f2;
+  background: #fff0f2;
+  transform: translateY(-2px);
 }
 
 /* AUDIO TOOLBAR */
@@ -125,7 +85,6 @@ hr {
   margin-bottom: 22px;
   box-shadow: 0 8px 25px rgba(29,47,78,.08);
   z-index: 100;
-  animation: fadeUp .5s ease both;
 }
 
 .audio-bar strong {
@@ -168,23 +127,63 @@ hr {
   max-width: 220px;
 }
 
-/* WORD HIGHLIGHT */
-.spoken-word {
-  border-radius: 4px;
+/* MAIN CONTENT CARD */
+#readable-content {
+  background: white;
+  padding: clamp(22px, 4vw, 52px);
+  border: 1px solid #e8edf4;
+  border-radius: 26px;
+  box-shadow: 0 18px 60px rgba(29,47,78,.09);
+  animation: fadeUp .7s ease both;
 }
 
-.spoken-word.active-highlight {
-  background: #ffe47a;
-  color: #172238;
-  box-shadow: 0 0 0 3px #ffe47a;
+/* HEADINGS */
+h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  margin: 18px 0;
+}
+
+h1::before {
+  content: "♥ ";
+  color: var(--red);
+}
+
+h2 {
+  color: var(--red-dark);
+  margin-top: 2.4em;
+  font-size: 1.65rem;
+}
+
+h3 {
+  color: #354d70;
+  margin-top: 1.7em;
+}
+
+p {
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 40px 0;
 }
 
 /* TABLE DESIGN */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+  border-radius: 16px;
+}
+
 table {
   width: 100%;
+  min-width: 850px;
   border-collapse: separate;
   border-spacing: 0;
-  margin: 22px 0;
   border: 1px solid var(--line);
   border-radius: 16px;
   overflow: hidden;
@@ -230,6 +229,14 @@ li {
   margin: 4px 0;
 }
 
+main > ul {
+  padding-left: 24px;
+}
+
+main > ul li::marker {
+  color: var(--red);
+}
+
 /* MEDICAL DISCLAIMER */
 .note {
   background: linear-gradient(135deg, #fff6e5, #fff0f2);
@@ -240,12 +247,24 @@ li {
   color: #674c2c;
 }
 
-main > ul {
-  padding-left: 24px;
+.emergency-note {
+  background: #fff0f0;
+  border-left: 5px solid #c62828;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+  color: #7f1d1d;
 }
 
-main > ul li::marker {
-  color: var(--red);
+/* WORD HIGHLIGHT */
+.spoken-word {
+  border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+  background: #ffe47a;
+  color: #172238;
+  box-shadow: 0 0 0 3px #ffe47a;
 }
 
 /* ANIMATION */
@@ -280,16 +299,6 @@ main > ul li::marker {
     border-radius: 18px;
   }
 
-  table {
-    display: block;
-    overflow-x: auto;
-  }
-
-  th, td {
-    min-width: 190px;
-    padding: 10px;
-  }
-
   .audio-bar {
     position: static;
   }
@@ -300,19 +309,21 @@ main > ul li::marker {
 }
 </style>
 </head>
-<body>
-  <!-- NAVIGATION -->
-<nav class="site-nav">
-    <a href="./cillnesses.html">Acute & Chronic</a>
-    <a href="./diabetes.html">Diabetes</a>
-    <a href="./heart-diseases.html">Heart Diseases</a>
-    <a href="./kdiseases.html">Kidney Diseases</a>
-    <a href="./stroke.html">Stroke</a>
-    <a href="./mwellness.html">Mental Wellness</a>
-</nav>
 
-</body>
 <body>
+
+<!-- NAVIGATION -->
+<nav class="site-nav">
+  <a href="./index.html">Home</a>
+  <a href="./cillnesses.html">Acute & Chronic</a>
+  <a href="./diabetes.html">Diabetes</a>
+  <a href="./heart-diseases.html">Heart Diseases</a>
+  <a href="./kdiseases.html">Kidney Diseases</a>
+  <a href="./stroke.html">Stroke</a>
+  <a href="./mwellness.html">Mental Wellness</a>
+  <a href="./womens-health.html">Women's Health</a>
+  <a href="./menshealth.html">Men's Health</a>
+</nav>
 
 <!-- AUDIO CONTROLS -->
 <div class="audio-bar">
@@ -340,6 +351,7 @@ main > ul li::marker {
   </select>
 </div>
 
+<!-- MAIN CONTENT -->
 <main id="readable-content">
 
 <h1>Heart Diseases: Categories, Symptoms & Age of Onset</h1>
@@ -352,6 +364,7 @@ medical organizations categorize them into major clinical groups.
 
 <h2>Major Categories of Heart Disease</h2>
 
+<div class="table-wrapper">
 <table>
 <thead>
 <tr>
@@ -618,6 +631,7 @@ inherited conditions can cause earlier onset.
 
 </tbody>
 </table>
+</div>
 
 <hr>
 
@@ -679,17 +693,35 @@ and complex congenital defects.
 <li>National Heart, Lung, and Blood Institute: Heart conditions information</li>
 </ul>
 
+<div class="emergency-note">
+<strong>Important: When to Seek Emergency Help</strong>
+<p>
+Sudden chest pressure or pain, especially if it spreads to the arm,
+jaw, back, or stomach, or occurs with sweating, nausea, or breathlessness,
+may be a sign of a heart attack. Severe shortness of breath, collapse,
+or fainting also requires urgent medical attention.
+</p>
+<p>
+Call India's emergency number 112 or seek emergency medical care.
+Do not wait for symptoms to go away.
+</p>
+</div>
+
 <div class="note">
 <strong>Medical Disclaimer:</strong>
-Many heart conditions can develop without noticeable symptoms.
-Sudden chest pressure, fainting, or severe shortness of breath
-require urgent medical attention.
+This page is for educational purposes only and is not a substitute
+for professional medical advice, diagnosis, or treatment. Many heart
+conditions can develop without noticeable symptoms. Symptoms and
+age of onset vary between individuals. Consult a qualified healthcare
+professional for personal medical concerns.
 </div>
 
 </main>
 
+<!-- TEXT TO SPEECH SCRIPT -->
 <script>
 const synth = window.speechSynthesis;
+
 let utterance = null;
 let wordMap = [];
 let fullTextToSpeak = "";
@@ -737,7 +769,9 @@ if (synth) {
 function prepareWordsForHighlighting() {
   const container = document.getElementById("readable-content");
 
-  if (!container || container.dataset.highlightPrepared === "true") return;
+  if (!container || container.dataset.highlightPrepared === "true") {
+    return;
+  }
 
   const walker = document.createTreeWalker(
     container,
@@ -748,7 +782,9 @@ function prepareWordsForHighlighting() {
   let node;
 
   while ((node = walker.nextNode())) {
-    if (node.nodeValue.trim()) textNodes.push(node);
+    if (node.nodeValue.trim()) {
+      textNodes.push(node);
+    }
   }
 
   let offset = 0;
@@ -770,6 +806,7 @@ function prepareWordsForHighlighting() {
         const span = document.createElement("span");
         span.textContent = token;
         span.className = "spoken-word";
+
         fragment.appendChild(span);
 
         wordMap.push({
@@ -818,10 +855,14 @@ function playAudio() {
   }
 
   utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
-  utterance.rate = Number(document.getElementById("rate").value) || 1;
+
+  utterance.rate =
+    Number(document.getElementById("rate").value) || 1;
+
   utterance.lang = "en-US";
 
-  const selectedVoice = document.getElementById("voiceSelect").value;
+  const selectedVoice =
+    document.getElementById("voiceSelect").value;
 
   if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
     utterance.voice = voices[Number(selectedVoice)];
@@ -832,11 +873,14 @@ function playAudio() {
     if (event.name !== "word") return;
 
     const match = wordMap.find(
-      word => event.charIndex >= word.start && event.charIndex < word.end
+      word =>
+        event.charIndex >= word.start &&
+        event.charIndex < word.end
     );
 
     if (match && match.element !== currentHighlight) {
       clearHighlight();
+
       currentHighlight = match.element;
       currentHighlight.classList.add("active-highlight");
 
@@ -860,7 +904,10 @@ function pauseAudio() {
 }
 
 function stopAudio() {
-  if (synth) synth.cancel();
+  if (synth) {
+    synth.cancel();
+  }
+
   clearHighlight();
 }
 
@@ -872,10 +919,14 @@ function changeSpeed() {
 }
 
 window.addEventListener("beforeunload", () => {
-  if (synth) synth.cancel();
+  if (synth) {
+    synth.cancel();
+  }
 });
 
-window.addEventListener("DOMContentLoaded", prepareWordsForHighlighting);
+window.addEventListener("DOMContentLoaded", () => {
+  prepareWordsForHighlighting();
+});
 </script>
 
 </body>
