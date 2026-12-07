@@ -1,444 +1,764 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comprehensive Guide to Stroke &amp; Complications</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stroke | Complete Guide - Saathi AI</title>
 
-   <!-- Favicon links -->
-    <link rel="icon" type="image/png" href="/Favicon.png/plus.png">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-    h1, h2, h3 {
-      color: #b71c1c;
-    }
+<style>
+:root {
+  --ink: #18243a;
+  --muted: #53647c;
+  --red: #d83b52;
+  --red-dark: #a91f3a;
+  --line: #e4eaf2;
+}
 
-    /* Audio Controls Styling */
-    .audio-bar {
-      position: sticky;
-      top: 10px;
-      background: #f8f9fa;
-      border: 1px solid #ddd;
-      padding: 12px 16px;
-      border-radius: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-      z-index: 100;
-    }
-    .audio-bar button {
-      background-color: #b71c1c;
-      color: white;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: bold;
-    }
-    .audio-bar button:hover {
-      background-color: #8e0000;
-    }
-    .audio-bar button.secondary {
-      background-color: #555;
-    }
-    .audio-bar button.secondary:hover {
-      background-color: #333;
-    }
-    .audio-bar select {
-      padding: 7px;
-      border-radius: 5px;
-      border: 1px solid #ccc;
-      max-width: 220px;
-    }
-    .audio-status {
-      font-size: 13px;
-      color: #555;
-      margin-left: auto;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    /* Highlight Styling for Active Word */
-    .spoken-word {
-      border-radius: 3px;
-      transition: background-color 0.08s ease;
-    }
-    .spoken-word.active-highlight {
-      background-color: #ffeb3b;
-      color: #000;
-      box-shadow: 0 0 0 2px #ffeb3b;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-    }
-    th, td {
-      border: 1px solid #ccc;
-      padding: 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background-color: #f4f4f4;
-    }
-    ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .note {
-      background-color: #fff3cd;
-      border-left: 4px solid #ffc107;
-      padding: 12px;
-      margin: 20px 0;
-    }
-  </style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  max-width: 1180px;
+  margin: auto;
+  padding: 30px 22px;
+
+  /* SAATHI AI PURPLE GRADIENT */
+  background: linear-gradient(
+    180deg,
+    #d9b8ff 0%,
+    #94bbec 50%,
+    #ffd9d9 100%
+  );
+  background-attachment: fixed;
+}
+
+#readable-content {
+  background: white;
+  padding: clamp(22px, 4vw, 52px);
+  border: 1px solid #e8edf4;
+  border-radius: 26px;
+  box-shadow: 0 18px 60px rgba(29,47,78,.09);
+  animation: fadeUp .7s ease both;
+}
+
+h1 {
+  font-size: clamp(2rem,4vw,3.2rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  margin: 18px 0;
+  animation: fadeUp .7s ease both;
+}
+
+h2 {
+  color: var(--red-dark);
+  margin-top: 2.4em;
+  font-size: 1.65rem;
+}
+
+h3 {
+  color: #354d70;
+  margin-top: 1.7em;
+}
+
+p {
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 40px 0;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 22px;
+  padding: 14px;
+  background: rgba(255,255,255,.95);
+  border-radius: 15px;
+}
+
+.site-nav a {
+  color: #a91f3a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.site-nav a:hover {
+  background: #fff0f2;
+}
+
+.audio-bar {
+  position: sticky;
+  top: 12px;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid #e4eaf2;
+  padding: 13px 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 25px rgba(29,47,78,.08);
+  z-index: 100;
+  animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+  color: var(--ink);
+}
+
+.audio-bar button {
+  background: linear-gradient(135deg, var(--red), #f16a7d);
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+  background: #354d70;
+  box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+  background: #243852;
+}
+
+.audio-bar select {
+  padding: 8px;
+  border-radius: 9px;
+  border: 1px solid #d7e0eb;
+  background: white;
+  color: var(--ink);
+  max-width: 220px;
+}
+
+.spoken-word {
+  border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+  background: #ffe47a;
+  color: #172238;
+  box-shadow: 0 0 0 3px #ffe47a;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 22px 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  padding: 15px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f0f5fb;
+  color: #253c59;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+  border-right: 0;
+}
+
+tbody tr {
+  transition: background .2s;
+}
+
+tbody tr:hover {
+  background: #fff8fa;
+}
+
+td ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+.note {
+  background: linear-gradient(135deg, #fff6e5, #fff0f2);
+  border-left: 5px solid #f0a33a;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+  color: #674c2c;
+}
+
+.warning {
+  background: #fff0f2;
+  border-left: 5px solid #d83b52;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+}
+
+.warning h2, .warning h3 {
+  color: #a91f3a;
+  margin-top: 0;
+}
+
+main > ul {
+  padding-left: 24px;
+}
+
+main > ul li::marker {
+  color: var(--red);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    padding: 12px;
+  }
+
+  #readable-content {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th, td {
+    min-width: 190px;
+    padding: 10px;
+  }
+
+  .audio-bar {
+    position: static;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <!-- Audio Reader Control Bar -->
-  <div class="audio-bar">
-    <span><strong>Listen to Page:</strong></span>
-    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
-    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+<nav class="site-nav">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
 
-    <label for="voiceSelect">Voice:</label>
-    <select id="voiceSelect" onchange="changeVoice()"></select>
+<div class="audio-bar">
+  <strong>Listen to Page:</strong>
 
-    <label for="rate">Speed:</label>
-    <select id="rate" onchange="changeSpeed()">
-      <option value="0.8">0.8x</option>
-      <option value="1" selected>1.0x (Normal)</option>
-      <option value="1.25">1.25x</option>
-      <option value="1.5">1.5x</option>
-    </select>
+  <button type="button" onclick="playAudio()">▶ Read Aloud</button>
 
-    <span id="audioStatus" class="audio-status">Ready</span>
-  </div>
+  <button type="button" class="secondary" onclick="pauseAudio()">
+    ⏸ Pause
+  </button>
 
-  <main id="readable-content">
+  <button type="button" class="secondary" onclick="stopAudio()">
+    ⏹ Stop
+  </button>
+
+  <label for="voiceSelect">Voice:</label>
+  <select id="voiceSelect"></select>
+
+  <label for="rate">Speed:</label>
+  <select id="rate" onchange="changeSpeed()">
+    <option value="0.8">0.8x</option>
+    <option value="1" selected>1.0x (Normal)</option>
+    <option value="1.25">1.25x</option>
+    <option value="1.5">1.5x</option>
+  </select>
+</div>
+
+<main id="readable-content">
+
     <h1>Stroke: Categories, Symptoms &amp; Age of Onset</h1>
-    <p>A stroke is a critical medical emergency that happens when blood flow to a part of the brain is suddenly blocked or when a blood vessel bursts, cutting off the vital supply of oxygen and nutrients. Brain tissue is extremely sensitive to these changes; without oxygen, brain cells begin to die within minutes, which can lead to permanent neurological damage, long-term disability, or death if not treated immediately. Much like a heart attack affects the heart muscle, a stroke is effectively a "brain attack" that requires emergency medical evaluation and rapid intervention to restore blood flow and minimize brain injury.</p>
-<hr>
-    <h2>1. Types Of Stroke</h2>
-    <p><strong>• Ischemic Stroke:</strong> Accounting for roughly 85% of cases, this occurs when a blood clot blocks a blood vessel supplying oxygen to the brain.</p>
-    <p><strong>• Hemorrhagic Stroke:</strong> Caused by a weakened blood vessel that bursts and bleeds directly into or around the surrounding brain tissue.</p>
-    <p><strong>• Transient Ischemic Attack (TIA):</strong> Often called a "mini-stroke," this is a temporary blood flow blockage that serves as an urgent warning sign for a future stroke.</p>
-<hr>
+
+    <p>
+    A stroke is a critical medical emergency that happens when blood
+    flow to a part of the brain is suddenly blocked or when a blood
+    vessel bursts, cutting off the vital supply of oxygen and nutrients.
+    Brain tissue is extremely sensitive to these changes; without oxygen,
+    brain cells begin to die within minutes, which can lead to permanent
+    neurological damage, long-term disability, or death if not treated
+    immediately. Much like a heart attack affects the heart muscle,
+    a stroke is effectively a "brain attack" that requires emergency
+    medical evaluation and rapid intervention to restore blood flow
+    and minimize brain injury.
+    </p>
+
+    <div class="warning">
+        <h3>IMPORTANT: Stroke Is a Medical Emergency</h3>
+        <p>
+        If someone suddenly develops facial drooping, arm weakness,
+        speech difficulty, vision problems, or loss of balance,
+        call emergency services immediately. In India, call
+        <strong>112</strong> for emergency assistance.
+        </p>
+        <p>
+        Do not wait for symptoms to disappear. Even if symptoms
+        improve after a few minutes, the person may have experienced
+        a transient ischemic attack (TIA), which also requires urgent
+        medical evaluation.
+        </p>
+    </div>
+
+    <hr>
+
+    <h2>1. Types of Stroke</h2>
+
+    <p>
+    <strong>• Ischemic Stroke:</strong>
+    Accounting for roughly 85% of cases, this occurs when a blood clot
+    blocks a blood vessel supplying oxygen to the brain.
+    </p>
+
+    <p>
+    <strong>• Hemorrhagic Stroke:</strong>
+    Caused by a weakened blood vessel that bursts and bleeds directly
+    into or around the surrounding brain tissue.
+    </p>
+
+    <p>
+    <strong>• Transient Ischemic Attack (TIA):</strong>
+    Often called a "mini-stroke," this is a temporary blood flow
+    blockage that serves as an urgent warning sign for a future stroke.
+    Symptoms may disappear, but medical assessment is still essential.
+    </p>
+
+    <hr>
+
     <h2>2. Age and Stroke Risk</h2>
-    <p><strong>• Age as a Primary Risk Factor:</strong> While strokes can happen at any age—including in newborns and children—the risk of having a stroke more than doubles for each decade of life after age 55.</p>
-    <p><strong>• Older Adults (Ages 65+):</strong> The vast majority of strokes occur in older adults due to age-related arterial stiffening, cumulative plaque buildup (atherosclerosis), and higher rates of underlying conditions like high blood pressure and atrial fibrillation.</p>
-    <p><strong>• Younger Adults and Children:</strong> Strokes in younger adults (under 50) and children often stem from different underlying causes, such as congenital blood vessel abnormalities, genetic clotting disorders, or arterial tears (like SCAD).</p>
-<hr>
+
+    <p>
+    <strong>• Age as a Primary Risk Factor:</strong>
+    While strokes can happen at any age—including in newborns and
+    children—the risk of having a stroke increases with age.
+    </p>
+
+    <p>
+    <strong>• Older Adults (Ages 65+):</strong>
+    Many strokes occur in older adults due to age-related changes
+    in blood vessels, cumulative plaque buildup (atherosclerosis),
+    and higher rates of underlying conditions like high blood pressure
+    and atrial fibrillation.
+    </p>
+
+    <p>
+    <strong>• Younger Adults and Children:</strong>
+    Strokes in younger adults (under 50) and children can have
+    different underlying causes, such as congenital blood vessel
+    abnormalities, genetic clotting disorders, or arterial injuries.
+    </p>
+
+    <hr>
+
     <h2>3. Common Symptoms</h2>
-    <p><strong>• Facial Drooping &amp; Arm Weakness:</strong> A sudden inability to smile evenly or raise one arm without it drifting downward signals possible neurological damage.</p>
-    <p><strong>• Speech &amp; Language Difficulties:</strong> Sudden slurring, complete inability to speak, or trouble understanding simple sentences requires immediate attention.</p>
-    <p><strong>• Additional Critical Signs:</strong> Sudden severe headaches with no known cause, dizziness, loss of balance, or sudden vision loss in one or both eyes.</p>
-<hr>
+
+    <p>
+    <strong>• Facial Drooping &amp; Arm Weakness:</strong>
+    A sudden inability to smile evenly or raise one arm without it
+    drifting downward signals possible neurological damage.
+    </p>
+
+    <p>
+    <strong>• Speech &amp; Language Difficulties:</strong>
+    Sudden slurring, inability to speak, or trouble understanding
+    simple sentences requires immediate attention.
+    </p>
+
+    <p>
+    <strong>• Additional Critical Signs:</strong>
+    Sudden severe headaches with no known cause, dizziness,
+    loss of balance, or sudden vision loss in one or both eyes.
+    </p>
+
+    <h3>Remember FAST</h3>
+
+    <ul>
+        <li><strong>F – Face:</strong> Does one side of the face droop?</li>
+        <li><strong>A – Arms:</strong> Is one arm weak or drifting downward?</li>
+        <li><strong>S – Speech:</strong> Is speech slurred or difficult to understand?</li>
+        <li><strong>T – Time:</strong> Call emergency services immediately.</li>
+    </ul>
+
+    <hr>
+
     <h2>4. Long-Term Problems &amp; Complications</h2>
-    <p><strong>• Paralysis and Movement Impairment:</strong> Survivors frequently experience hemiplegia (paralysis on one side of the body) or hemiparesis (weakness).</p>
-    <p><strong>• Communication Deficits:</strong> Conditions like aphasia can disrupt a person's ability to speak, write, read, or process spoken language.</p>
-    <p><strong>• Cognitive &amp; Emotional Impact:</strong> Short-term memory loss, difficulty with reasoning, depression, anxiety, and sudden mood swings are common post-stroke.</p>
-<hr>
+
+    <p>
+    <strong>• Paralysis and Movement Impairment:</strong>
+    Survivors may experience hemiplegia (paralysis on one side of the
+    body) or hemiparesis (weakness).
+    </p>
+
+    <p>
+    <strong>• Communication Deficits:</strong>
+    Conditions like aphasia can disrupt a person's ability to speak,
+    write, read, or process spoken language.
+    </p>
+
+    <p>
+    <strong>• Cognitive &amp; Emotional Impact:</strong>
+    Short-term memory loss, difficulty with reasoning, depression,
+    anxiety, and mood changes can occur after a stroke.
+    </p>
+
+    <p>
+    <strong>• Other Possible Complications:</strong>
+    Some people experience swallowing difficulties, pain,
+    fatigue, or changes in independence and daily activities.
+    </p>
+
+    <hr>
+
     <h2>5. Prevention &amp; Lifestyle Strategies</h2>
-    <p><strong>• Blood Pressure Management:</strong> Keeping blood pressure strictly controlled is the single most vital step in reducing overall stroke risk across all age groups.</p>
-    <p><strong>• Healthy Diet and Exercise:</strong> Eating a nutrient-dense, low-sodium diet and engaging in regular physical activity protect blood vessel health as the body ages.</p>
-    <p><strong>• Eliminating Harmful Habits:</strong> Quitting smoking and moderating alcohol consumption drastically lowers the likelihood of blood clots and arterial damage over time.</p>
-<hr>
+
+    <p>
+    <strong>• Blood Pressure Management:</strong>
+    Keeping blood pressure under control is one of the most important
+    steps in reducing stroke risk.
+    </p>
+
+    <p>
+    <strong>• Healthy Diet and Exercise:</strong>
+    Eating a balanced diet with appropriate sodium intake and
+    engaging in regular physical activity can support blood vessel health.
+    </p>
+
+    <p>
+    <strong>• Eliminating Harmful Habits:</strong>
+    Quitting smoking and avoiding excessive alcohol consumption
+    can help reduce stroke risk.
+    </p>
+
+    <p>
+    <strong>• Managing Medical Conditions:</strong>
+    Appropriate treatment of diabetes, high cholesterol,
+    atrial fibrillation, and other relevant conditions can help
+    reduce the risk of stroke.
+    </p>
+
+    <hr>
+
     <h2>6. Medical Monitoring &amp; Blood Tests</h2>
-    <p><strong>• HbA1c &amp; Fasting Glucose Screening:</strong> Routine blood sugar checks catch silent prediabetes or diabetes, which double a person's risk of suffering a stroke.</p>
-    <p><strong>• Lipid Panel (Cholesterol Checks):</strong> Regular testing measures LDL ("bad") cholesterol to prevent dangerous plaque buildup inside the arteries as people age.</p>
-    <p><strong>• Coagulation &amp; Blood Counts:</strong> Complete blood counts and clotting studies help physicians monitor patients on blood thinners or evaluate age-related clotting disorders.</p>
-  </main>
-  <hr> 
 
-  <script>
-    const synth = window.speechSynthesis;
-    const voiceSelect = document.getElementById("voiceSelect");
-    const rateSelect = document.getElementById("rate");
-    const statusEl = document.getElementById("audioStatus");
-    const contentContainer = document.getElementById("readable-content");
+    <p>
+    <strong>• HbA1c &amp; Fasting Glucose Screening:</strong>
+    Blood sugar checks can identify diabetes or prediabetes,
+    which are associated with increased stroke risk.
+    </p>
 
-    let voices = [];
-    let wordSpans = [];
-    let currentUtterance = null;
-    let activeSpan = null;
-    let isManualStop = false;
+    <p>
+    <strong>• Lipid Panel (Cholesterol Checks):</strong>
+    Regular testing measures LDL ("bad") cholesterol and other
+    blood fats that may contribute to plaque buildup in arteries.
+    </p>
 
-    function setStatus(text) {
-      if (statusEl) statusEl.textContent = text;
-    }
+    <p>
+    <strong>• Coagulation &amp; Blood Counts:</strong>
+    Blood counts and clotting tests may be used when clinically
+    appropriate to investigate certain conditions or monitor
+    some treatments.
+    </p>
 
-    function populateVoices() {
-      if (!synth) return;
-      voices = synth.getVoices();
-      const previousVoiceURI = voiceSelect.value;
-      voiceSelect.innerHTML = "";
+    <p>
+    <strong>• Blood Pressure Monitoring:</strong>
+    Regular blood pressure checks help identify hypertension,
+    an important risk factor for stroke.
+    </p>
 
-      if (!voices.length) {
-        const opt = document.createElement("option");
-        opt.value = "";
-        opt.textContent = "Default System Voice";
-        voiceSelect.appendChild(opt);
-        return;
-      }
+    <hr>
 
-      // Prefer English voices first so they appear near the top
-      const sortedVoices = [...voices].sort((a, b) => {
-        const aEn = a.lang.toLowerCase().startsWith("en") ? 0 : 1;
-        const bEn = b.lang.toLowerCase().startsWith("en") ? 0 : 1;
-        return aEn - bEn || a.name.localeCompare(b.name);
-      });
+    <h2>7. Recovery and Rehabilitation</h2>
 
-      sortedVoices.forEach((voice) => {
-        const option = document.createElement("option");
-        option.value = voice.voiceURI;
-        option.textContent = `${voice.name} (${voice.lang})${voice.default ? " • Default" : ""}`;
-        voiceSelect.appendChild(option);
-      });
+    <p>
+    Stroke recovery varies from person to person. Rehabilitation
+    may include:
+    </p>
 
-      if (previousVoiceURI && sortedVoices.some(v => v.voiceURI === previousVoiceURI)) {
-        voiceSelect.value = previousVoiceURI;
+    <ul>
+        <li>Physiotherapy to improve strength, balance, and movement.</li>
+        <li>Speech and language therapy for communication and swallowing.</li>
+        <li>Occupational therapy to support everyday activities.</li>
+        <li>Psychological support for emotional and mental wellbeing.</li>
+        <li>Follow-up care to reduce the risk of another stroke.</li>
+    </ul>
+
+    <p>
+    Recovery plans should be tailored to each person's needs
+    by their healthcare team.
+    </p>
+
+    <h2>Medical Disclaimer</h2>
+
+    <div class="note">
+    This page is intended for general educational purposes only.
+    It does not replace professional medical advice, diagnosis,
+    or treatment. Stroke is a medical emergency. If stroke is suspected,
+    seek emergency medical help immediately rather than relying on
+    information from this website.
+    </div>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+function populateVoices() {
+  if (!synth) return;
+
+  voices = synth.getVoices();
+
+  const voiceSelect = document.getElementById("voiceSelect");
+  voiceSelect.innerHTML = "";
+
+  const englishVoices = voices.filter(
+    voice => voice.lang.toLowerCase().startsWith("en")
+  );
+
+  const list = englishVoices.length ? englishVoices : voices;
+
+  list.forEach(voice => {
+    const option = document.createElement("option");
+    option.value = voices.indexOf(voice);
+    option.textContent = `${voice.name} (${voice.lang})`;
+    voiceSelect.appendChild(option);
+  });
+
+  const preferred = list.find(voice =>
+    /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i.test(voice.name)
+  );
+
+  if (preferred) {
+    voiceSelect.value = String(voices.indexOf(preferred));
+  }
+}
+
+if (synth) {
+  populateVoices();
+  synth.onvoiceschanged = populateVoices;
+}
+
+function prepareWordsForHighlighting() {
+  const container = document.getElementById("readable-content");
+
+  if (!container || container.dataset.highlightPrepared === "true") return;
+
+  const walker = document.createTreeWalker(
+    container,
+    NodeFilter.SHOW_TEXT
+  );
+
+  const textNodes = [];
+  let node;
+
+  while ((node = walker.nextNode())) {
+    if (node.nodeValue.trim()) textNodes.push(node);
+  }
+
+  let offset = 0;
+  wordMap = [];
+  fullTextToSpeak = "";
+
+  textNodes.forEach(textNode => {
+    const fragment = document.createDocumentFragment();
+    const tokens = textNode.nodeValue.split(/(\s+)/);
+
+    tokens.forEach(token => {
+      if (!token) return;
+
+      if (/^\s+$/.test(token)) {
+        fragment.appendChild(document.createTextNode(token));
+        fullTextToSpeak += token;
+        offset += token.length;
       } else {
-        const defaultEn = sortedVoices.find(v => v.lang.toLowerCase().startsWith("en")) || sortedVoices[0];
-        if (defaultEn) voiceSelect.value = defaultEn.voiceURI;
-      }
-    }
+        const span = document.createElement("span");
+        span.textContent = token;
+        span.className = "spoken-word";
+        fragment.appendChild(span);
 
-    function prepareHighlightableWords() {
-      if (!contentContainer || wordSpans.length > 0) return;
-
-      const walker = document.createTreeWalker(
-        contentContainer,
-        NodeFilter.SHOW_TEXT,
-        {
-          acceptNode(node) {
-            if (!node.nodeValue || !node.nodeValue.trim()) {
-              return NodeFilter.FILTER_REJECT;
-            }
-            const parentTag = node.parentElement && node.parentElement.tagName;
-            if (parentTag === "SCRIPT" || parentTag === "STYLE") {
-              return NodeFilter.FILTER_REJECT;
-            }
-            return NodeFilter.FILTER_ACCEPT;
-          }
-        }
-      );
-
-      const textNodes = [];
-      let currentNode;
-      while ((currentNode = walker.nextNode())) {
-        textNodes.push(currentNode);
-      }
-
-      let cursor = 0;
-      textNodes.forEach((textNode) => {
-        const raw = textNode.nodeValue;
-        const tokens = raw.split(/(\s+)/);
-        const fragment = document.createDocumentFragment();
-
-        tokens.forEach((token) => {
-          if (!token) return;
-          if (/^\s+$/.test(token)) {
-            fragment.appendChild(document.createTextNode(token));
-            cursor += token.length;
-          } else {
-            const span = document.createElement("span");
-            span.className = "spoken-word";
-            span.textContent = token;
-
-            const start = cursor;
-            const end = cursor + token.length;
-            wordSpans.push({ span, start, end });
-
-            fragment.appendChild(span);
-            cursor = end;
-          }
+        wordMap.push({
+          start: offset,
+          end: offset + token.length,
+          element: span
         });
 
-        textNode.parentNode.replaceChild(fragment, textNode);
+        fullTextToSpeak += token;
+        offset += token.length;
+      }
+    });
+
+    textNode.parentNode.replaceChild(fragment, textNode);
+  });
+
+  container.dataset.highlightPrepared = "true";
+}
+
+function clearHighlight() {
+  if (currentHighlight) {
+    currentHighlight.classList.remove("active-highlight");
+    currentHighlight = null;
+  }
+}
+
+function playAudio() {
+  if (!synth) {
+    alert("Text-to-speech is not supported in your browser.");
+    return;
+  }
+
+  prepareWordsForHighlighting();
+
+  if (synth.paused) {
+    synth.resume();
+    return;
+  }
+
+  synth.cancel();
+  clearHighlight();
+
+  if (!fullTextToSpeak.trim()) {
+    alert("No text found to read.");
+    return;
+  }
+
+  utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+  utterance.rate = Number(document.getElementById("rate").value) || 1;
+  utterance.lang = "en-US";
+
+  const selectedVoice = document.getElementById("voiceSelect").value;
+
+  if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+    utterance.voice = voices[Number(selectedVoice)];
+    utterance.lang = utterance.voice.lang;
+  }
+
+  utterance.onboundary = event => {
+    if (event.name !== "word") return;
+
+    const match = wordMap.find(
+      word => event.charIndex >= word.start && event.charIndex < word.end
+    );
+
+    if (match && match.element !== currentHighlight) {
+      clearHighlight();
+      currentHighlight = match.element;
+      currentHighlight.classList.add("active-highlight");
+
+      currentHighlight.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
       });
     }
+  };
 
-    function clearHighlight() {
-      if (activeSpan) {
-        activeSpan.classList.remove("active-highlight");
-        activeSpan = null;
-      }
-      wordSpans.forEach(({ span }) => span.classList.remove("active-highlight"));
-    }
+  utterance.onend = clearHighlight;
+  utterance.onerror = clearHighlight;
 
-    function highlightAtCharIndex(charIndex) {
-      if (!wordSpans.length) return;
+  synth.speak(utterance);
+}
 
-      let match = wordSpans.find(w => charIndex >= w.start && charIndex < w.end);
-      if (!match) {
-        // Fallback to nearest word at or before charIndex
-        for (let i = wordSpans.length - 1; i >= 0; i--) {
-          if (wordSpans[i].start <= charIndex) {
-            match = wordSpans[i];
-            break;
-          }
-        }
-      }
+function pauseAudio() {
+  if (synth && synth.speaking && !synth.paused) {
+    synth.pause();
+  }
+}
 
-      if (match && match.span !== activeSpan) {
-        if (activeSpan) activeSpan.classList.remove("active-highlight");
-        match.span.classList.add("active-highlight");
-        activeSpan = match.span;
-      }
-    }
+function stopAudio() {
+  if (synth) synth.cancel();
+  clearHighlight();
+}
 
-    function getReadableText() {
-      if (!wordSpans.length) {
-        return contentContainer ? contentContainer.innerText.trim() : "";
-      }
-      // Rebuild text aligned with wordSpans offsets
-      let built = "";
-      let lastEnd = 0;
-      // Walk text nodes in readable order to keep exact spacing/newlines
-      const walker = document.createTreeWalker(contentContainer, NodeFilter.SHOW_TEXT);
-      let n;
-      while ((n = walker.nextNode())) {
-        built += n.nodeValue;
-      }
-      lastEnd = built.length;
-      return lastEnd ? built : contentContainer.innerText.trim();
-    }
+function changeSpeed() {
+  if (synth && synth.speaking) {
+    stopAudio();
+    playAudio();
+  }
+}
 
-    function startSpeech(fromCharIndex = 0) {
-      if (!synth || !("SpeechSynthesisUtterance" in window)) {
-        setStatus("Text-to-speech is not supported in this browser.");
-        alert("Sorry, your browser does not support Speech Synthesis.");
-        return;
-      }
+window.addEventListener("beforeunload", () => {
+  if (synth) synth.cancel();
+});
 
-      prepareHighlightableWords();
-      const fullText = getReadableText();
-      if (!fullText) return;
+window.addEventListener("DOMContentLoaded", prepareWordsForHighlighting);
+</script>
 
-      isManualStop = true;
-      synth.cancel();
-
-      const sliceStart = Math.max(0, Math.min(fromCharIndex, fullText.length - 1));
-      const textToSpeak = fullText.slice(sliceStart);
-
-      const utterance = new SpeechSynthesisUtterance(textToSpeak);
-      const selectedVoice = voices.find(v => v.voiceURI === voiceSelect.value);
-      if (selectedVoice) {
-        utterance.voice = selectedVoice;
-      }
-      utterance.rate = parseFloat(rateSelect.value) || 1;
-
-      utterance.onstart = () => {
-        isManualStop = false;
-        setStatus("Speaking...");
-      };
-
-      utterance.onboundary = (event) => {
-        if (typeof event.charIndex === "number") {
-          highlightAtCharIndex(sliceStart + event.charIndex);
-        }
-      };
-
-      utterance.onpause = () => {
-        setStatus("Paused");
-      };
-
-      utterance.onresume = () => {
-        setStatus("Speaking...");
-      };
-
-      utterance.onend = () => {
-        clearHighlight();
-        currentUtterance = null;
-        setStatus("Finished");
-      };
-
-      utterance.onerror = (event) => {
-        clearHighlight();
-        currentUtterance = null;
-        if (!isManualStop && event.error !== "interrupted" && event.error !== "canceled") {
-          setStatus(`Speech error: ${event.error}`);
-        } else {
-          setStatus("Stopped");
-        }
-        isManualStop = false;
-      };
-
-      currentUtterance = utterance;
-      synth.speak(utterance);
-    }
-
-    function playAudio() {
-      if (!synth) return;
-      if (synth.paused) {
-        synth.resume();
-        setStatus("Speaking...");
-        return;
-      }
-      if (synth.speaking) {
-        return;
-      }
-      startSpeech(0);
-    }
-
-    function pauseAudio() {
-      if (!synth) return;
-      if (synth.speaking && !synth.paused) {
-        synth.pause();
-        setStatus("Paused");
-      }
-    }
-
-    function stopAudio() {
-      if (!synth) return;
-      isManualStop = true;
-      synth.cancel();
-      clearHighlight();
-      currentUtterance = null;
-      setStatus("Stopped");
-    }
-
-    function changeSpeed() {
-      if (!synth) return;
-      if (synth.speaking || synth.paused) {
-        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
-        startSpeech(resumeIndex);
-      }
-    }
-
-    function changeVoice() {
-      if (!synth) return;
-      if (synth.speaking || synth.paused) {
-        const resumeIndex = activeSpan ? wordSpans.find(w => w.span === activeSpan)?.start || 0 : 0;
-        startSpeech(resumeIndex);
-      }
-    }
-
-    // Initialize voices and DOM spans on load
-    populateVoices();
-    prepareHighlightableWords();
-
-    if (synth && "onvoiceschanged" in synth) {
-      synth.onvoiceschanged = populateVoices;
-    }
-
-    window.addEventListener("beforeunload", () => {
-      if (synth) synth.cancel();
-    });
-  </script>
 </body>
 </html>
