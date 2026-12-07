@@ -1,22 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kidney Diseases | Complete Guide</title>
 
-<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<title>Kidney Diseases | Complete Guide - SAATHI AI</title>
+
+<link rel="icon" href="./Favicon.png/plus.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
 <style>
-:root {
-    --ink: #18243a;
-    --muted: #53647c;
-    --red: #d83b52;
-    --red-dark: #a91f3a;
-    --line: #e4eaf2;
-}
-
 * {
     box-sizing: border-box;
 }
@@ -26,260 +20,251 @@ html {
 }
 
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    line-height: 1.7;
-    color: var(--ink);
-    max-width: 1180px;
-    margin: auto;
-    padding: 30px 22px;
-
-    /* BLACK, DARK RED AND GOLDEN PEACH GRADIENT */
-    background: #000000;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
     background: linear-gradient(
-        90deg,
-        rgba(0, 0, 0, 1) 0%,
-        rgba(82, 0, 0, 1) 50%,
-        rgba(245, 190, 113, 1) 94%,
-        rgba(255, 221, 173, 1) 99%
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
     );
     background-attachment: fixed;
-}
-
-/* MAIN CONTENT CARD */
-#readable-content {
-    background: white;
-    padding: clamp(22px, 4vw, 52px);
-    border: 1px solid #e8edf4;
-    border-radius: 26px;
-    box-shadow: 0 18px 60px rgba(29,47,78,.09);
-    animation: fadeUp .7s ease both;
-}
-
-/* HEADINGS */
-h1 {
-    font-size: clamp(2rem, 4vw, 3.2rem);
-    line-height: 1.15;
-    letter-spacing: -.04em;
-    margin: 18px 0;
-    animation: fadeUp .7s ease both;
-}
-
-
-
-h2 {
-    color: var(--red-dark);
-    margin-top: 2.4em;
-    font-size: 1.65rem;
-}
-
-h3 {
-    color: #354d70;
-    margin-top: 1.7em;
-}
-
-p {
-    color: var(--muted);
-}
-
-hr {
-    border: 0;
-    border-top: 1px solid var(--line);
-    margin: 40px 0;
+    color: #292238;
+    line-height: 1.7;
 }
 
 /* NAVIGATION */
-.site-nav {
+nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
     justify-content: center;
-    margin-bottom: 22px;
-    padding: 14px;
-    background: rgba(255,255,255,.95);
-    border-radius: 15px;
+    gap: 10px;
+    margin: 20px auto 25px;
+    max-width: 1250px;
 }
 
-.site-nav a {
-    color: #a91f3a;
+nav a {
     text-decoration: none;
+    color: white;
+    background: #63358b;
+    padding: 11px 16px;
+    border-radius: 25px;
     font-weight: bold;
-    padding: 8px 12px;
-    border-radius: 8px;
+    transition: 0.3s ease;
 }
 
-.site-nav a:hover {
-    background: #fff0f2;
+nav a:hover {
+    background: #8757b5;
+    transform: translateY(-3px);
 }
 
 /* AUDIO TOOLBAR */
-.audio-bar {
-    position: sticky;
-    top: 12px;
-    background: rgba(255,255,255,.92);
-    backdrop-filter: blur(14px);
-    border: 1px solid #e4eaf2;
-    padding: 13px 16px;
-    border-radius: 16px;
+.audio-toolbar {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     gap: 10px;
-    margin-bottom: 22px;
-    box-shadow: 0 8px 25px rgba(29,47,78,.08);
-    z-index: 100;
-    animation: fadeUp .5s ease both;
+    margin: 20px auto 25px;
+    padding: 16px;
+    background: #f8f0ff;
+    border: 1px solid #dfc8f5;
+    border-radius: 14px;
+    max-width: 1500px;
+    box-shadow: 0 3px 12px rgba(75, 42, 110, 0.10);
 }
 
-.audio-bar strong {
-    color: var(--ink);
-}
-
-.audio-bar button {
-    background: linear-gradient(135deg, var(--red), #f16a7d);
-    color: white;
+.audio-toolbar button {
     border: none;
-    padding: 9px 15px;
-    border-radius: 10px;
+    padding: 11px 17px;
+    border-radius: 8px;
+    background: #63358b;
+    color: white;
     cursor: pointer;
-    font-size: 14px;
     font-weight: bold;
-    transition: transform .2s, box-shadow .2s;
-    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+    transition: 0.3s ease;
 }
 
-.audio-bar button:hover {
+.audio-toolbar button:hover {
+    background: #8757b5;
     transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(216,59,82,.28);
 }
 
-.audio-bar button.secondary {
-    background: #354d70;
-    box-shadow: none;
-}
-
-.audio-bar button.secondary:hover {
-    background: #243852;
-}
-
-.audio-bar select {
-    padding: 8px;
-    border-radius: 9px;
-    border: 1px solid #d7e0eb;
+.audio-toolbar select {
+    padding: 10px;
+    border-radius: 7px;
+    border: 1px solid #c7a9e5;
     background: white;
-    color: var(--ink);
-    max-width: 220px;
+    color: #292238;
+    max-width: 100%;
 }
 
-/* WORD HIGHLIGHT */
-.spoken-word {
-    border-radius: 4px;
+.audio-toolbar label {
+    font-weight: 500;
 }
 
-.spoken-word.active-highlight {
-    background: #ffe47a;
-    color: #172238;
-    box-shadow: 0 0 0 3px #ffe47a;
+/* MAIN CONTENT */
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 25px rgba(65, 35, 100, 0.18);
 }
 
-/* TABLE DESIGN */
+/* HEADINGS */
+h1, h2, h3 {
+    color: #63358b;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    border-bottom: 2px solid #d8c0ed;
+    padding-bottom: 9px;
+    margin-top: 35px;
+}
+
+h3 {
+    margin-top: 25px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* TABLES */
 .table-wrapper {
     width: 100%;
     overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 10px;
 }
 
 table {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 0;
-    margin: 22px 0;
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+    min-width: 650px;
+    border-collapse: collapse;
+    background: white;
 }
 
 th, td {
-    border: 0;
-    border-bottom: 1px solid var(--line);
-    border-right: 1px solid var(--line);
-    padding: 15px;
+    border: 1px solid #ddc9ee;
+    padding: 12px;
     text-align: left;
     vertical-align: top;
 }
 
 th {
-    background: #f0f5fb;
-    color: #253c59;
+    background: #63358b;
+    color: white;
 }
 
-tr:last-child td {
-    border-bottom: 0;
+tr:nth-child(even) {
+    background: #f7f1fc;
 }
 
-th:last-child, td:last-child {
-    border-right: 0;
-}
-
-tbody tr {
-    transition: background .2s;
-}
-
-tbody tr:hover {
-    background: #fff8fa;
-}
-
-li {
-    margin: 4px 0;
-}
-
-/* MEDICAL DISCLAIMER */
+/* INFORMATION BOXES */
 .note {
-    background: linear-gradient(135deg, #fff6e5, #fff0f2);
-    border-left: 5px solid #f0a33a;
-    padding: 18px 20px;
+    background: #f5edff;
+    border-left: 5px solid #8050ad;
+    padding: 16px;
     margin: 25px 0;
-    border-radius: 0 14px 14px 0;
-    color: #674c2c;
+    border-radius: 9px;
 }
 
-/* ANIMATION */
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(18px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.warning {
+    background: #fff0f2;
+    border-left: 5px solid #c44c69;
+    padding: 16px;
+    margin: 20px 0;
+    border-radius: 9px;
 }
 
-/* ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-    }
+.warning h3 {
+    color: #a52e50;
 }
 
-/* MOBILE */
-@media (max-width: 760px) {
+/* LINKS */
+a {
+    color: #70429a;
+}
+
+main a {
+    font-weight: 600;
+}
+
+main a:hover {
+    color: #a05cc5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #493365;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* READING HIGHLIGHT */
+.reading-highlight {
+    background: #eee0ff;
+    color: #422064;
+    border-radius: 3px;
+    padding: 1px 2px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
     body {
-        padding: 12px;
+        padding: 10px;
     }
 
-    #readable-content {
-        padding: 20px 16px;
-        border-radius: 18px;
-    }
-
-    .audio-bar {
-        position: static;
+    main {
+        padding: 20px;
     }
 
     h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        padding: 9px 12px;
+        font-size: 0.9rem;
+    }
+
+    .audio-toolbar {
+        padding: 12px;
+    }
+
+    .audio-toolbar select {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
     }
 }
 </style>
@@ -288,8 +273,9 @@ li {
 <body>
 
 <!-- NAVIGATION -->
-<nav class="site-nav">
-    <a href="./cillnesses.html">Acute & Chronic</a>
+<nav>
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute & Chronic Illnesses</a>
     <a href="./diabetes.html">Diabetes</a>
     <a href="./heart-diseases.html">Heart Diseases</a>
     <a href="./kdiseases.html">Kidney Diseases</a>
@@ -299,436 +285,432 @@ li {
     <a href="./menshealth.html">Men's Health</a>
 </nav>
 
-<!-- AUDIO CONTROLS -->
-<div class="audio-bar">
-    <strong>Listen to Page:</strong>
+<!-- READ ALOUD TOOLBAR -->
+<div class="audio-toolbar">
 
-    <button type="button" onclick="playAudio()">
-        ▶ Read Aloud
-    </button>
-
-    <button type="button" class="secondary" onclick="pauseAudio()">
-        ⏸ Pause
-    </button>
-
-    <button type="button" class="secondary" onclick="stopAudio()">
-        ⏹ Stop
-    </button>
+    <button onclick="startReading()">Read Aloud</button>
+    <button onclick="pauseReading()">Pause</button>
+    <button onclick="stopReading()">Stop</button>
 
     <label for="voiceSelect">Voice:</label>
-    <select id="voiceSelect"></select>
-
-    <label for="rate">Speed:</label>
-    <select id="rate" onchange="changeSpeed()">
-        <option value="0.8">0.8x</option>
-        <option value="1" selected>1.0x (Normal)</option>
-        <option value="1.25">1.25x</option>
-        <option value="1.5">1.5x</option>
+    <select id="voiceSelect">
+        <option value="">Default Voice</option>
     </select>
+
+    <label for="speedSelect">Speed:</label>
+    <select id="speedSelect">
+        <option value="0.7">Slow</option>
+        <option value="1" selected>Normal</option>
+        <option value="1.2">Fast</option>
+        <option value="1.5">Very Fast</option>
+    </select>
+
 </div>
 
+<!-- MAIN CONTENT -->
 <main id="readable-content">
 
-<h1>Kidney Diseases</h1>
-<h2>Symptoms of Kidney Disease</h2>
+    <h1>Kidney Diseases</h1>
 
-<p>
-Early stages of CKD frequently present with no noticeable signs.
-As kidney function declines and wastes, fluid, or electrolytes
-accumulate—or as anemia and mineral imbalances develop—symptoms
-become more apparent:
-</p>
+    <p>
+        Kidney diseases are conditions that affect the kidneys' ability
+        to filter waste products and extra fluid from the blood.
+        The kidneys also help regulate blood pressure, maintain
+        electrolyte balance, and support red blood cell production.
+    </p>
 
-<p>
-<strong>• Fluid & Urine Changes:</strong>
-Swelling (edema) around the eyes, hands, ankles, or feet;
-foamy or bubbly urine (a sign of protein leaking into urine);
-blood in the urine; or changes in urination frequency
-(such as waking more often to urinate or producing less urine
-in advanced failure).
-</p>
+    <p>
+        Kidney disease can develop suddenly or gradually over time.
+        Some kidney conditions are temporary, while others can become
+        long-term health problems. Early detection and appropriate
+        medical care can help protect kidney function.
+    </p>
 
-<p>
-<strong>• Energy & Thinking:</strong>
-Persistent fatigue, weakness, feeling cold, dizziness,
-trouble concentrating ("brain fog"), or sleep disturbances.
-</p>
+    <h2>Symptoms of Kidney Disease</h2>
 
-<p>
-<strong>• Digestive & Skin Signs:</strong>
-Loss of appetite, nausea, vomiting, or dry, persistent itching.
-</p>
+    <p>
+        Early kidney disease may not cause noticeable symptoms.
+        Many people discover a kidney problem through blood or urine
+        tests. As kidney function declines, symptoms may become more
+        noticeable.
+    </p>
 
-<p>
-<strong>• Cardiopulmonary & Blood Pressure Signs:</strong>
-Hard-to-control high blood pressure or shortness of breath
-(which can result from fluid buildup in the lungs or anemia).
-</p>
+    <h3>1. Fluid and Urine Changes</h3>
 
-<p>
-<strong>When to seek prompt medical care:</strong>
-Sudden shortness of breath, chest pain or pressure, severe swelling,
-inability to urinate, or confusion/extreme lethargy require urgent
-medical evaluation, as complications like fluid overload or high
-blood potassium (hyperkalemia) can be serious.
-</p>
+    <ul>
+        <li>Swelling in the feet, ankles, legs, hands, or face.</li>
+        <li>Foamy or unusually bubbly urine.</li>
+        <li>Blood in the urine, which may appear pink, red, or brown.</li>
+        <li>Changes in how frequently a person urinates.</li>
+        <li>Passing much less urine than usual.</li>
+    </ul>
 
-<h2>Causes and Risk Factors of Kidney Disease</h2>
+    <h3>2. Energy and Thinking Changes</h3>
 
-<div class="table-wrapper">
-<table>
-    <thead>
-        <tr>
-            <th>Category</th>
-            <th>Key Causes &amp; Risk Factors</th>
-            <th>How They Affect the Kidneys</th>
-        </tr>
-    </thead>
+    <ul>
+        <li>Persistent tiredness or fatigue.</li>
+        <li>Weakness and reduced energy.</li>
+        <li>Feeling unusually cold.</li>
+        <li>Dizziness or difficulty concentrating.</li>
+        <li>Brain fog and sleep problems.</li>
+    </ul>
 
-    <tbody>
-        <tr>
-            <td><strong>Leading Chronic Conditions</strong></td>
-            <td>
-                Type 1 or type 2 diabetes, high blood pressure
-                (hypertension).
-            </td>
-            <td>
-                High blood sugar and elevated blood pressure injure
-                delicate blood vessels and filtering units over time.
-            </td>
-        </tr>
+    <h3>3. Digestive and Skin Symptoms</h3>
 
-        <tr>
-            <td><strong>Inflammation &amp; Autoimmune</strong></td>
-            <td>
-                Glomerular diseases (such as IgA nephropathy),
-                lupus, vasculitis and autoimmune disorders.
-            </td>
-            <td>
-                Immune activity or inflammation damages the kidney's
-                filtering structures.
-            </td>
-        </tr>
+    <ul>
+        <li>Loss of appetite.</li>
+        <li>Nausea and vomiting.</li>
+        <li>Persistent itching or dry skin.</li>
+        <li>Unpleasant taste in the mouth.</li>
+    </ul>
 
-        <tr>
-            <td><strong>Structural &amp; Genetic</strong></td>
-            <td>
-                Polycystic kidney disease (PKD), inherited kidney
-                disorders, urinary tract blockages (e.g., kidney
-                stones, enlarged prostate), and vesicoureteral reflux.
-            </td>
-            <td>
-                Cysts, backed-up urine, or obstructed outflow
-                increase pressure and impair tissue function.
-            </td>
-        </tr>
+    <h3>4. Blood Pressure and Breathing Changes</h3>
 
-        <tr>
-            <td><strong>Acute Triggers &amp; Medications</strong></td>
-            <td>
-                Severe dehydration, infections/sepsis, heart or liver
-                conditions, frequent NSAIDs or other kidney-toxic drugs.
-            </td>
-            <td>
-                Can trigger sudden acute kidney injury or worsen
-                underlying chronic damage.
-            </td>
-        </tr>
+    <ul>
+        <li>High blood pressure or worsening blood pressure control.</li>
+        <li>Shortness of breath, sometimes due to fluid buildup.</li>
+        <li>Swelling caused by the body retaining extra fluid.</li>
+    </ul>
 
-        <tr>
-            <td><strong>Broader Risk Factors</strong></td>
-            <td>
-                Family history of kidney disease, older age,
-                heart disease, obesity, and smoking.
-            </td>
-            <td>
-                Raise the likelihood of developing or accelerating
-                kidney decline.
-            </td>
-        </tr>
-    </tbody>
-</table>
-</div>
+    <div class="warning">
 
-<hr>
+        <h3>Warning Signs That Need Urgent Medical Attention</h3>
 
-<h2>References You Can Check</h2>
+        <p>
+            Seek urgent medical help if someone experiences:
+        </p>
 
-<p>
-<strong>• Mayo Clinic:</strong>
-<em>Chronic kidney disease - Symptoms and causes</em> —
-<a href="https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease/symptoms-causes/syc-20354521"
-target="_blank" rel="noopener noreferrer">
-Visit Mayo Clinic
-</a>
-</p>
+        <ul>
+            <li>Sudden or severe difficulty breathing.</li>
+            <li>Chest pain or pressure.</li>
+            <li>Severe or rapidly increasing swelling.</li>
+            <li>Inability to pass urine.</li>
+            <li>Confusion, fainting, or extreme drowsiness.</li>
+            <li>Symptoms of serious fluid or electrolyte imbalance.</li>
+        </ul>
 
-<p>
-<strong>• National Institute of Diabetes and Digestive and Kidney
-Diseases (NIDDK / NIH):</strong>
-<em>Causes of Chronic Kidney Disease in Adults</em> —
-<a href="https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/causes"
-target="_blank" rel="noopener noreferrer">
-Visit NIDDK/NIH
-</a>
-</p>
+        <p>
+            Severe symptoms should not be managed at home or delayed
+            while waiting for an appointment.
+        </p>
 
-<p>
-<strong>• National Kidney Foundation (NKF):</strong>
-<em>10 Signs You May Have Kidney Disease</em> —
-<a href="https://www.kidney.org/news-stories/10-signs-you-may-have-kidney-disease"
-target="_blank" rel="noopener noreferrer">
-Visit NKF
-</a>
-</p>
+    </div>
 
-<p>
-<strong>• Cleveland Clinic:</strong>
-<em>Kidney Failure (ESRD): Causes, Symptoms &amp; Treatment</em> —
-<a href="https://my.clevelandclinic.org/health/diseases/17689-kidney-failure"
-target="_blank" rel="noopener noreferrer">
-Visit Cleveland Clinic
-</a>
-</p>
+    <h2>Causes and Risk Factors of Kidney Disease</h2>
 
-<hr>
+    <p>
+        Kidney disease can have several causes. Some conditions
+        directly damage kidney tissue, while others place extra
+        strain on the kidneys over time.
+    </p>
 
-<div class="note">
-    <strong>Medical Disclaimer:</strong>
-    Kidney disease can develop without noticeable symptoms,
-    especially in its early stages. Sudden shortness of breath,
-    chest pain or pressure, severe swelling, inability to urinate,
-    or confusion require urgent medical attention.
-    This page is for educational purposes and does not replace
-    professional medical advice, diagnosis or treatment.
-</div>
+    <div class="table-wrapper">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Examples and Explanation</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td><strong>1. Leading Chronic Conditions</strong></td>
+                    <td>
+                        <ul>
+                            <li>Diabetes: High blood sugar can damage the
+                            small blood vessels in the kidneys.</li>
+
+                            <li>High blood pressure: Persistent pressure
+                            can damage kidney blood vessels.</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><strong>2. Inflammation and Autoimmune Conditions</strong></td>
+                    <td>
+                        <ul>
+                            <li>Glomerular diseases, which affect the
+                            kidney's filtering units.</li>
+
+                            <li>IgA nephropathy, an immune-related kidney
+                            condition.</li>
+
+                            <li>Lupus and vasculitis, which can affect
+                            kidney tissue.</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><strong>3. Structural and Genetic Conditions</strong></td>
+                    <td>
+                        <ul>
+                            <li>Polycystic kidney disease (PKD).</li>
+                            <li>Inherited kidney disorders.</li>
+                            <li>Urinary tract blockages and kidney stones.</li>
+                            <li>Enlarged prostate causing difficulty
+                            emptying the bladder.</li>
+                            <li>Urine flowing backward toward the kidneys
+                            (reflux).</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><strong>4. Acute Triggers and Medications</strong></td>
+                    <td>
+                        <ul>
+                            <li>Severe dehydration.</li>
+                            <li>Serious infections such as sepsis.</li>
+                            <li>Severe heart or liver conditions.</li>
+                            <li>Some medicines, including certain
+                            painkillers called NSAIDs, can harm the
+                            kidneys in some circumstances.</li>
+                            <li>Other medicines or substances that may
+                            be toxic to the kidneys.</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><strong>5. Broader Risk Factors</strong></td>
+                    <td>
+                        <ul>
+                            <li>Family history of kidney disease.</li>
+                            <li>Older age.</li>
+                            <li>Existing heart disease.</li>
+                            <li>Obesity.</li>
+                            <li>Smoking.</li>
+                        </ul>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <h2>How Kidney Disease Is Detected</h2>
+
+    <p>
+        Healthcare professionals may use blood tests, urine tests,
+        blood pressure measurements, and imaging studies to assess
+        kidney health.
+    </p>
+
+    <ul>
+
+        <li>
+            <strong>Blood creatinine test:</strong>
+            Measures creatinine, a waste product in the blood.
+        </li>
+
+        <li>
+            <strong>Estimated glomerular filtration rate (eGFR):</strong>
+            Estimates how well the kidneys filter blood.
+        </li>
+
+        <li>
+            <strong>Urine albumin test:</strong>
+            Checks for albumin, a protein that may leak into urine
+            when the kidneys are damaged.
+        </li>
+
+        <li>
+            <strong>Urine examination:</strong>
+            May identify blood, protein, or other abnormalities.
+        </li>
+
+        <li>
+            <strong>Imaging tests:</strong>
+            Ultrasound or other imaging may help identify structural
+            problems or blockages.
+        </li>
+
+    </ul>
+
+    <p>
+        A single abnormal test does not always mean someone has
+        chronic kidney disease. Doctors interpret results alongside
+        medical history and may repeat tests over time.
+    </p>
+
+    <h2>Protecting Your Kidney Health</h2>
+
+    <ul>
+        <li>Keep blood pressure within the target recommended by your clinician.</li>
+        <li>Manage blood sugar if you have diabetes.</li>
+        <li>Eat a balanced diet with appropriate amounts of salt.</li>
+        <li>Stay physically active.</li>
+        <li>Avoid smoking.</li>
+        <li>Use medicines only as directed and ask before using painkillers regularly.</li>
+        <li>Get recommended kidney health checks if you have risk factors.</li>
+    </ul>
+
+    <p>
+        People with kidney disease may need individual advice about
+        fluid intake, protein, potassium, phosphorus, and salt.
+        Dietary restrictions should not be started without appropriate
+        medical guidance.
+    </p>
+
+    <h2>References and Further Reading</h2>
+
+    <ul>
+
+        <li>
+            <a href="https://www.mayoclinic.org/diseases-conditions/chronic-kidney-disease"
+               target="_blank" rel="noopener noreferrer">
+                Mayo Clinic – Chronic Kidney Disease
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.niddk.nih.gov/health-information/kidney-disease"
+               target="_blank" rel="noopener noreferrer">
+                NIDDK – Kidney Disease Information
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.kidney.org/"
+               target="_blank" rel="noopener noreferrer">
+                National Kidney Foundation
+            </a>
+        </li>
+
+        <li>
+            <a href="https://my.clevelandclinic.org/health/diseases/15096-chronic-kidney-disease"
+               target="_blank" rel="noopener noreferrer">
+                Cleveland Clinic – Chronic Kidney Disease
+            </a>
+        </li>
+
+    </ul>
+
+    <div class="note">
+
+        <strong>Medical Disclaimer:</strong>
+
+        This page is intended for general educational purposes only.
+        It does not replace professional medical advice, diagnosis,
+        or treatment. Kidney disease can have different causes and
+        stages, so evaluation and treatment should be guided by a
+        qualified healthcare professional.
+
+    </div>
 
 </main>
 
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 SAATHI AI | Your Health, Our Priority</p>
+    <p>Learn. Understand. Take Care.</p>
+</footer>
+
+<!-- READ ALOUD JAVASCRIPT -->
 <script>
-const synth = window.speechSynthesis;
 
-let utterance = null;
-let wordMap = [];
-let fullTextToSpeak = "";
-let currentHighlight = null;
-let voices = [];
+let speech = null;
 
-/* LOAD AVAILABLE VOICES */
-function populateVoices() {
-    if (!synth) return;
-
-    voices = synth.getVoices();
+function getVoices() {
 
     const voiceSelect = document.getElementById("voiceSelect");
-    voiceSelect.innerHTML = "";
+    const voices = window.speechSynthesis.getVoices();
 
-    const englishVoices = voices.filter(
-        voice => voice.lang.toLowerCase().startsWith("en")
-    );
+    const previousValue = voiceSelect.value;
 
-    const list = englishVoices.length ? englishVoices : voices;
+    voiceSelect.innerHTML = '<option value="">Default Voice</option>';
 
-    list.forEach(voice => {
+    voices.forEach((voice, index) => {
+
         const option = document.createElement("option");
-        option.value = voices.indexOf(voice);
-        option.textContent = `${voice.name} (${voice.lang})`;
+
+        option.value = index;
+        option.textContent = voice.name + " (" + voice.lang + ")";
+
         voiceSelect.appendChild(option);
+
     });
 
-    const preferred = list.find(voice =>
-        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
-        .test(voice.name)
-    );
-
-    if (preferred) {
-        voiceSelect.value = String(voices.indexOf(preferred));
+    if (previousValue !== "") {
+        voiceSelect.value = previousValue;
     }
+
 }
 
-if (synth) {
-    populateVoices();
+if ("speechSynthesis" in window) {
 
-    if (typeof synth.onvoiceschanged !== "undefined") {
-        synth.onvoiceschanged = populateVoices;
-    }
+    getVoices();
+
+    window.speechSynthesis.onvoiceschanged = getVoices;
+
 }
 
-/* PREPARE WORDS FOR HIGHLIGHTING */
-function prepareWordsForHighlighting() {
-    const container = document.getElementById("readable-content");
+function startReading() {
 
-    if (!container ||
-        container.dataset.highlightPrepared === "true") {
+    if (!("speechSynthesis" in window)) {
+
+        alert("Sorry, your browser does not support Read Aloud.");
         return;
+
     }
 
-    const walker = document.createTreeWalker(
-        container,
-        NodeFilter.SHOW_TEXT
-    );
+    window.speechSynthesis.cancel();
 
-    const textNodes = [];
-    let node;
+    const content = document.getElementById("readable-content");
 
-    while ((node = walker.nextNode())) {
-        if (node.nodeValue.trim()) {
-            textNodes.push(node);
+    const textToRead = content.innerText;
+
+    speech = new SpeechSynthesisUtterance(textToRead);
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    const speedSelect = document.getElementById("speedSelect");
+
+    const voices = window.speechSynthesis.getVoices();
+
+    if (voiceSelect.value !== "") {
+
+        speech.voice = voices[Number(voiceSelect.value)];
+
+    }
+
+    speech.rate = Number(speedSelect.value);
+
+    window.speechSynthesis.speak(speech);
+
+}
+
+function pauseReading() {
+
+    if ("speechSynthesis" in window) {
+
+        if (window.speechSynthesis.speaking) {
+
+            window.speechSynthesis.pause();
+
         }
+
     }
 
-    let offset = 0;
-    wordMap = [];
-    fullTextToSpeak = "";
-
-    textNodes.forEach(textNode => {
-        const fragment = document.createDocumentFragment();
-        const tokens = textNode.nodeValue.split(/(\s+)/);
-
-        tokens.forEach(token => {
-            if (!token) return;
-
-            if (/^\s+$/.test(token)) {
-                fragment.appendChild(
-                    document.createTextNode(token)
-                );
-
-                fullTextToSpeak += token;
-                offset += token.length;
-
-            } else {
-                const span = document.createElement("span");
-
-                span.textContent = token;
-                span.className = "spoken-word";
-
-                fragment.appendChild(span);
-
-                wordMap.push({
-                    start: offset,
-                    end: offset + token.length,
-                    element: span
-                });
-
-                fullTextToSpeak += token;
-                offset += token.length;
-            }
-        });
-
-        textNode.parentNode.replaceChild(fragment, textNode);
-    });
-
-    container.dataset.highlightPrepared = "true";
 }
 
-/* CLEAR ACTIVE WORD */
-function clearHighlight() {
-    if (currentHighlight) {
-        currentHighlight.classList.remove("active-highlight");
-        currentHighlight = null;
+function stopReading() {
+
+    if ("speechSynthesis" in window) {
+
+        window.speechSynthesis.cancel();
+
     }
+
 }
 
-/* PLAY AUDIO */
-function playAudio() {
-    if (!synth) {
-        alert("Text-to-speech is not supported in your browser.");
-        return;
-    }
-
-    prepareWordsForHighlighting();
-
-    if (synth.paused) {
-        synth.resume();
-        return;
-    }
-
-    synth.cancel();
-    clearHighlight();
-
-    if (!fullTextToSpeak.trim()) {
-        alert("No text found to read.");
-        return;
-    }
-
-    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
-
-    utterance.rate =
-        Number(document.getElementById("rate").value) || 1;
-
-    utterance.lang = "en-US";
-
-    const selectedVoice =
-        document.getElementById("voiceSelect").value;
-
-    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
-        utterance.voice = voices[Number(selectedVoice)];
-        utterance.lang = utterance.voice.lang;
-    }
-
-    utterance.onboundary = event => {
-        if (event.name !== "word") return;
-
-        const match = wordMap.find(
-            word =>
-                event.charIndex >= word.start &&
-                event.charIndex < word.end
-        );
-
-        if (match && match.element !== currentHighlight) {
-            clearHighlight();
-
-            currentHighlight = match.element;
-            currentHighlight.classList.add("active-highlight");
-
-            currentHighlight.scrollIntoView({
-                behavior: "smooth",
-                block: "center"
-            });
-        }
-    };
-
-    utterance.onend = clearHighlight;
-    utterance.onerror = clearHighlight;
-
-    synth.speak(utterance);
-}
-
-/* PAUSE AUDIO */
-function pauseAudio() {
-    if (synth && synth.speaking && !synth.paused) {
-        synth.pause();
-    }
-}
-
-/* STOP AUDIO */
-function stopAudio() {
-    if (synth) {
-        synth.cancel();
-    }
-
-    clearHighlight();
-}
-
-/* CHANGE READING SPEED */
-function changeSpeed() {
-    if (synth && synth.speaking) {
-        stopAudio();
-        playAudio();
-    }
-}
-
-/* STOP AUDIO WHEN LEAVING PAGE */
-window.addEventListener("beforeunload", () => {
-    if (synth) {
-        synth.cancel();
-    }
-});
-
-window.addEventListener(
-    "DOMContentLoaded",
-    prepareWordsForHighlighting
-);
 </script>
 
 </body>
