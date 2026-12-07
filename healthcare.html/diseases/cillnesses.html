@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kidney Diseases | Complete Guide</title>
+<title>Acute & Chronic Illnesses | Saathi AI</title>
 
 <link rel="icon" type="image/png" href="./Favicon.png/plus.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
@@ -33,14 +34,12 @@ body {
     margin: auto;
     padding: 30px 22px;
 
-    /* BLACK, DARK RED AND GOLDEN PEACH GRADIENT */
-    background: #000000;
+    /* SAATHI AI PURPLE-BLUE-PINK GRADIENT */
     background: linear-gradient(
-        90deg,
-        rgba(0, 0, 0, 1) 0%,
-        rgba(82, 0, 0, 1) 50%,
-        rgba(245, 190, 113, 1) 94%,
-        rgba(255, 221, 173, 1) 99%
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
     );
     background-attachment: fixed;
 }
@@ -63,8 +62,6 @@ h1 {
     margin: 18px 0;
     animation: fadeUp .7s ease both;
 }
-
-
 
 h2 {
     color: var(--red-dark);
@@ -97,6 +94,7 @@ hr {
     padding: 14px;
     background: rgba(255,255,255,.95);
     border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.12);
 }
 
 .site-nav a {
@@ -105,10 +103,12 @@ hr {
     font-weight: bold;
     padding: 8px 12px;
     border-radius: 8px;
+    transition: background .2s, transform .2s;
 }
 
 .site-nav a:hover {
     background: #fff0f2;
+    transform: translateY(-2px);
 }
 
 /* AUDIO TOOLBAR */
@@ -232,6 +232,14 @@ li {
     margin: 4px 0;
 }
 
+a {
+    color: #a91f3a;
+}
+
+a:hover {
+    color: #d83b52;
+}
+
 /* MEDICAL DISCLAIMER */
 .note {
     background: linear-gradient(135deg, #fff6e5, #fff0f2);
@@ -281,6 +289,10 @@ li {
     h1 {
         font-size: 2rem;
     }
+
+    table {
+        min-width: 700px;
+    }
 }
 </style>
 </head>
@@ -289,49 +301,46 @@ li {
 
 <!-- NAVIGATION -->
 <nav class="site-nav">
+    <a href="./index.html">Home</a>
     <a href="./cillnesses.html">Acute & Chronic</a>
     <a href="./diabetes.html">Diabetes</a>
     <a href="./heart-diseases.html">Heart Diseases</a>
     <a href="./kdiseases.html">Kidney Diseases</a>
     <a href="./stroke.html">Stroke</a>
     <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
 </nav>
 
 <!-- AUDIO CONTROLS -->
 <div class="audio-bar">
     <strong>Listen to Page:</strong>
 
-    <button type="button" onclick="playAudio()">
-        ▶ Read Aloud
-    </button>
-
-    <button type="button" class="secondary" onclick="pauseAudio()">
-        ⏸ Pause
-    </button>
-
-    <button type="button" class="secondary" onclick="stopAudio()">
-        ⏹ Stop
-    </button>
+    <button onclick="startReading()">Read Aloud</button>
+    <button class="secondary" onclick="pauseReading()">Pause</button>
+    <button class="secondary" onclick="stopReading()">Stop</button>
 
     <label for="voiceSelect">Voice:</label>
-    <select id="voiceSelect"></select>
+    <select id="voiceSelect">
+        <option value="">Default Voice</option>
+    </select>
 
-    <label for="rate">Speed:</label>
-    <select id="rate" onchange="changeSpeed()">
-        <option value="0.8">0.8x</option>
-        <option value="1" selected>1.0x (Normal)</option>
-        <option value="1.25">1.25x</option>
-        <option value="1.5">1.5x</option>
+    <label for="speedSelect">Speed:</label>
+    <select id="speedSelect">
+        <option value="0.7">Slow</option>
+        <option value="1" selected>Normal</option>
+        <option value="1.2">Fast</option>
+        <option value="1.5">Very Fast</option>
     </select>
 </div>
 
+<main id="readable-content">
 
-
-
-	 <main id="readable-content">
     <p>Common illnesses span acute infections that occur across the lifespan and chronic conditions whose onset clusters around specific developmental or aging milestones.</p>
 
     <h1>Acute &amp; Infectious Illnesses</h1>
+
+    <div class="table-wrapper">
     <table>
       <thead>
         <tr>
@@ -374,12 +383,15 @@ li {
         </tr>
       </tbody>
     </table>
+    </div>
 
     <hr>
 
     <h2>Chronic &amp; Non-Communicable Illnesses</h2>
+
     <p>Chronic conditions follow more predictable epidemiological patterns driven by genetics, hormonal shifts, and cumulative metabolic or mechanical wear.</p>
 
+    <div class="table-wrapper">
     <table>
       <thead>
         <tr>
@@ -440,280 +452,143 @@ li {
         </tr>
       </tbody>
     </table>
+    </div>
 
     <hr>
 
     <h2>Primary Reference Sources</h2>
+
     <ul>
       <li>
         <strong>World Health Organization (WHO):</strong>
         <ul>
-          <li><em>Global Health Observatory (GHO):</em> <a href="https://www.who.int/data/gho" target="_blank" rel="noopener noreferrer">Visit WHO GHO</a></li>
-          <li><em>Noncommunicable Diseases Fact Sheet:</em> <a href="https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases" target="_blank" rel="noopener noreferrer">Visit WHO NCD Fact Sheet</a></li>
+          <li><em>Global Health Observatory (GHO):</em>
+            <a href="https://www.who.int/data/gho" target="_blank" rel="noopener noreferrer">Visit WHO GHO</a>
+          </li>
+          <li><em>Noncommunicable Diseases Fact Sheet:</em>
+            <a href="https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases" target="_blank" rel="noopener noreferrer">Visit WHO NCD Fact Sheet</a>
+          </li>
         </ul>
       </li>
+
       <li>
         <strong>Centers for Disease Control and Prevention (CDC):</strong>
         <ul>
-          <li><em>Diseases &amp; Conditions A–Z Index:</em> <a href="https://www.cdc.gov/index.html" target="_blank" rel="noopener noreferrer">Visit CDC A–Z Index</a></li>
-          <li><em>Chronic Disease Indicators (CDI):</em> <a href="https://www.cdc.gov/cdi/index.html" target="_blank" rel="noopener noreferrer">Visit CDC CDI</a></li>
+          <li><em>Diseases &amp; Conditions A–Z Index:</em>
+            <a href="https://www.cdc.gov/index.html" target="_blank" rel="noopener noreferrer">Visit CDC A–Z Index</a>
+          </li>
+          <li><em>Chronic Disease Indicators (CDI):</em>
+            <a href="https://www.cdc.gov/cdi/index.html" target="_blank" rel="noopener noreferrer">Visit CDC CDI</a>
+          </li>
         </ul>
       </li>
+
       <li>
         <strong>National Health Service (NHS Inform):</strong>
         <ul>
-          <li><em>A–Z Health Conditions Database:</em> <a href="https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/" target="_blank" rel="noopener noreferrer">Visit NHS Inform A–Z</a></li>
+          <li><em>A–Z Health Conditions Database:</em>
+            <a href="https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/" target="_blank" rel="noopener noreferrer">Visit NHS Inform A–Z</a>
+          </li>
         </ul>
       </li>
+
       <li>
         <strong>Ministry of Health &amp; Family Welfare (MoHFW), India:</strong>
         <ul>
-          <li><em>Standard Treatment Guidelines (Clinical Establishments):</em> <a href="https://clinicalestablishments.mohfw.gov.in/en/standard-treatment-guidelines" target="_blank" rel="noopener noreferrer">Visit MoHFW STG</a></li>
-          <li><em>Standard Treatment Guidelines / Technical Guidelines (DGHS):</em> <a href="https://dghs.mohfw.gov.in/technical-guidelines.php" target="_blank" rel="noopener noreferrer">Visit DGHS Guidelines</a></li>
+          <li><em>Standard Treatment Guidelines (Clinical Establishments):</em>
+            <a href="https://clinicalestablishments.mohfw.gov.in/en/standard-treatment-guidelines" target="_blank" rel="noopener noreferrer">Visit MoHFW STG</a>
+          </li>
+          <li><em>Standard Treatment Guidelines / Technical Guidelines (DGHS):</em>
+            <a href="https://dghs.mohfw.gov.in/technical-guidelines.php" target="_blank" rel="noopener noreferrer">Visit DGHS Guidelines</a>
+          </li>
         </ul>
       </li>
     </ul>
-  </main>
 
+    <hr>
 
-<hr>
-
-<div class="note">
-    <strong>Medical Disclaimer:</strong>
-    Kidney disease can develop without noticeable symptoms,
-    especially in its early stages. Sudden shortness of breath,
-    chest pain or pressure, severe swelling, inability to urinate,
-    or confusion require urgent medical attention.
-    This page is for educational purposes and does not replace
-    professional medical advice, diagnosis or treatment.
-</div>
+    <div class="note">
+        <strong>Medical Disclaimer:</strong>
+        <p>
+            This page provides general educational information about
+            acute, infectious, chronic and non-communicable illnesses.
+            Symptoms and typical ages of onset can vary between
+            individuals. The information on this page does not replace
+            professional medical advice, diagnosis or treatment.
+            Seek medical attention for concerning or persistent symptoms.
+            Sudden difficulty breathing, severe chest pain, confusion,
+            fainting or other severe symptoms may require emergency care.
+        </p>
+    </div>
 
 </main>
 
 <script>
-const synth = window.speechSynthesis;
-
-let utterance = null;
-let wordMap = [];
-let fullTextToSpeak = "";
-let currentHighlight = null;
+let speech = null;
 let voices = [];
 
-/* LOAD AVAILABLE VOICES */
-function populateVoices() {
-    if (!synth) return;
+function loadVoices() {
+    if (!("speechSynthesis" in window)) return;
 
-    voices = synth.getVoices();
+    voices = speechSynthesis.getVoices();
 
     const voiceSelect = document.getElementById("voiceSelect");
-    voiceSelect.innerHTML = "";
+    if (!voiceSelect) return;
 
-    const englishVoices = voices.filter(
-        voice => voice.lang.toLowerCase().startsWith("en")
-    );
+    voiceSelect.innerHTML = '<option value="">Default Voice</option>';
 
-    const list = englishVoices.length ? englishVoices : voices;
-
-    list.forEach(voice => {
+    voices.forEach((voice, index) => {
         const option = document.createElement("option");
-        option.value = voices.indexOf(voice);
+        option.value = index;
         option.textContent = `${voice.name} (${voice.lang})`;
         voiceSelect.appendChild(option);
     });
-
-    const preferred = list.find(voice =>
-        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
-        .test(voice.name)
-    );
-
-    if (preferred) {
-        voiceSelect.value = String(voices.indexOf(preferred));
-    }
 }
 
-if (synth) {
-    populateVoices();
-
-    if (typeof synth.onvoiceschanged !== "undefined") {
-        synth.onvoiceschanged = populateVoices;
-    }
+if ("speechSynthesis" in window) {
+    loadVoices();
+    speechSynthesis.onvoiceschanged = loadVoices;
 }
 
-/* PREPARE WORDS FOR HIGHLIGHTING */
-function prepareWordsForHighlighting() {
-    const container = document.getElementById("readable-content");
-
-    if (!container ||
-        container.dataset.highlightPrepared === "true") {
+function startReading() {
+    if (!("speechSynthesis" in window)) {
+        alert("Sorry, your browser does not support text-to-speech.");
         return;
     }
 
-    const walker = document.createTreeWalker(
-        container,
-        NodeFilter.SHOW_TEXT
-    );
+    stopReading();
 
-    const textNodes = [];
-    let node;
+    const content = document.getElementById("readable-content");
+    const text = content.innerText;
 
-    while ((node = walker.nextNode())) {
-        if (node.nodeValue.trim()) {
-            textNodes.push(node);
-        }
+    speech = new SpeechSynthesisUtterance(text);
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    const speedSelect = document.getElementById("speedSelect");
+
+    if (voiceSelect.value !== "") {
+        speech.voice = voices[Number(voiceSelect.value)];
     }
 
-    let offset = 0;
-    wordMap = [];
-    fullTextToSpeak = "";
+    speech.rate = Number(speedSelect.value) || 1;
+    speech.lang = speech.voice ? speech.voice.lang : "en-US";
 
-    textNodes.forEach(textNode => {
-        const fragment = document.createDocumentFragment();
-        const tokens = textNode.nodeValue.split(/(\s+)/);
-
-        tokens.forEach(token => {
-            if (!token) return;
-
-            if (/^\s+$/.test(token)) {
-                fragment.appendChild(
-                    document.createTextNode(token)
-                );
-
-                fullTextToSpeak += token;
-                offset += token.length;
-
-            } else {
-                const span = document.createElement("span");
-
-                span.textContent = token;
-                span.className = "spoken-word";
-
-                fragment.appendChild(span);
-
-                wordMap.push({
-                    start: offset,
-                    end: offset + token.length,
-                    element: span
-                });
-
-                fullTextToSpeak += token;
-                offset += token.length;
-            }
-        });
-
-        textNode.parentNode.replaceChild(fragment, textNode);
-    });
-
-    container.dataset.highlightPrepared = "true";
+    speechSynthesis.speak(speech);
 }
 
-/* CLEAR ACTIVE WORD */
-function clearHighlight() {
-    if (currentHighlight) {
-        currentHighlight.classList.remove("active-highlight");
-        currentHighlight = null;
+function pauseReading() {
+    if ("speechSynthesis" in window && speechSynthesis.speaking) {
+        speechSynthesis.pause();
     }
 }
 
-/* PLAY AUDIO */
-function playAudio() {
-    if (!synth) {
-        alert("Text-to-speech is not supported in your browser.");
-        return;
-    }
-
-    prepareWordsForHighlighting();
-
-    if (synth.paused) {
-        synth.resume();
-        return;
-    }
-
-    synth.cancel();
-    clearHighlight();
-
-    if (!fullTextToSpeak.trim()) {
-        alert("No text found to read.");
-        return;
-    }
-
-    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
-
-    utterance.rate =
-        Number(document.getElementById("rate").value) || 1;
-
-    utterance.lang = "en-US";
-
-    const selectedVoice =
-        document.getElementById("voiceSelect").value;
-
-    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
-        utterance.voice = voices[Number(selectedVoice)];
-        utterance.lang = utterance.voice.lang;
-    }
-
-    utterance.onboundary = event => {
-        if (event.name !== "word") return;
-
-        const match = wordMap.find(
-            word =>
-                event.charIndex >= word.start &&
-                event.charIndex < word.end
-        );
-
-        if (match && match.element !== currentHighlight) {
-            clearHighlight();
-
-            currentHighlight = match.element;
-            currentHighlight.classList.add("active-highlight");
-
-            currentHighlight.scrollIntoView({
-                behavior: "smooth",
-                block: "center"
-            });
-        }
-    };
-
-    utterance.onend = clearHighlight;
-    utterance.onerror = clearHighlight;
-
-    synth.speak(utterance);
-}
-
-/* PAUSE AUDIO */
-function pauseAudio() {
-    if (synth && synth.speaking && !synth.paused) {
-        synth.pause();
+function stopReading() {
+    if ("speechSynthesis" in window) {
+        speechSynthesis.cancel();
     }
 }
 
-/* STOP AUDIO */
-function stopAudio() {
-    if (synth) {
-        synth.cancel();
-    }
-
-    clearHighlight();
-}
-
-/* CHANGE READING SPEED */
-function changeSpeed() {
-    if (synth && synth.speaking) {
-        stopAudio();
-        playAudio();
-    }
-}
-
-/* STOP AUDIO WHEN LEAVING PAGE */
-window.addEventListener("beforeunload", () => {
-    if (synth) {
-        synth.cancel();
-    }
-});
-
-window.addEventListener(
-    "DOMContentLoaded",
-    prepareWordsForHighlighting
-);
+window.addEventListener("beforeunload", stopReading);
 </script>
 
 </body>
