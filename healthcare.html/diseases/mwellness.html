@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mental Wellness | Complete Guide</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --red: #d83b52;
+    --red-dark: #a91f3a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    margin: auto;
+    padding: 30px 22px;
+
+    /* SAATHI AI PURPLE GRADIENT */
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    animation: fadeUp .7s ease both;
+}
+
+h2 {
+    color: var(--red-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background .2s;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+    animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, var(--red), #f16a7d);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0f5fb;
+    color: #253c59;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child,
+td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #f0fbfb;
+}
+
+li {
+    margin: 7px 0;
+    color: var(--muted);
+}
+
+/* INFORMATION NOTE */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+/* SUPPORT NOTE */
+.support-note {
+    background: linear-gradient(135deg, #e9f8f8, #edf4ff);
+    border-left: 5px solid #168c91;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #244b59;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
+    }
+
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
+    .audio-bar {
+        position: static;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="site-nav">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute &amp; Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">
+        ▶ Read Aloud
+    </button>
+
+    <button type="button" class="secondary" onclick="pauseAudio()">
+        ⏸ Pause
+    </button>
+
+    <button type="button" class="secondary" onclick="stopAudio()">
+        ⏹ Stop
+    </button>
+
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect"></select>
+
+    <label for="rate">Speed:</label>
+    <select id="rate" onchange="changeSpeed()">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+    </select>
+</div>
+
+<!-- MAIN CONTENT -->
+<main id="readable-content">
+
+<h1>Mental Wellness: Understanding Mental Health, Warning Signs and Healthy Habits</h1>
+
+<p>
+Mental wellness is an active, ongoing process rather than a static destination.
+It involves how we think, feel, connect with others, and navigate the everyday
+stresses of life.
+</p>
+
+<p>
+Mental wellness is important at every stage of life. It can influence how
+people handle stress, build relationships, make decisions, learn, work and
+participate in their communities.
+</p>
+
+<hr>
+
+<h2>1. What is Mental Wellness?</h2>
+
+<p>
+According to frameworks by health organizations and institutions like the
+Global Wellness Institute, mental wellness sits on a separate, complementary
+continuum from mental illness.
+</p>
+
+<p>
+While mental health treatment focuses on diagnosing and treating clinical
+disorders, mental wellness focuses on protective factors—such as building
+emotional resilience, fostering a sense of purpose, maintaining healthy social
+connections, and practicing effective self-care.
+</p>
+
+<h3>The Core Dimensions of Mental Wellness</h3>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Dimension</th>
+    <th>What It Means</th>
+    <th>Examples</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td><strong>Emotional Dimension</strong></td>
+    <td>
+        Recognizing, expressing, and managing a wide range of feelings
+        constructively.
+    </td>
+    <td>
+        Understanding emotions, expressing feelings appropriately and
+        developing healthy ways to manage stress.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Psychological Dimension</strong></td>
+    <td>
+        Having cognitive flexibility, a positive mindset, a sense of personal
+        growth, and problem-solving skills.
+    </td>
+    <td>
+        Learning from experiences, adapting to challenges and developing
+        problem-solving abilities.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Social Dimension</strong></td>
+    <td>
+        Building meaningful interpersonal relationships, establishing a
+        support network, and feeling a sense of community belonging.
+    </td>
+    <td>
+        Maintaining friendships, spending time with family and seeking
+        support from trusted people.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Behavioural / Lifestyle Dimension</strong></td>
+    <td>
+        Engaging in restorative practices such as balanced nutrition,
+        regular physical activity and adequate sleep.
+    </td>
+    <td>
+        Following a healthy routine, staying physically active and getting
+        enough rest.
+    </td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2>2. General Warning Signs and Symptoms</h2>
+
+<p>
+When mental wellness declines or an underlying mental health condition
+begins to develop, warning signs can appear across thoughts, feelings
+and behaviour.
+</p>
+
+<p>
+According to major psychiatric references, such as the American Psychiatric
+Association and Mayo Clinic, some general indicators to look out for include:
+</p>
+
+<h3>A. Emotional and Mood Changes</h3>
+
+<ul>
+    <li>Prolonged sadness or frequent irritability.</li>
+    <li>Extreme mood swings, including emotional highs and lows.</li>
+    <li>A persistent sense of emptiness.</li>
+    <li>Feeling overwhelmed or unable to cope with everyday stress.</li>
+</ul>
+
+<h3>B. Cognitive Changes</h3>
+
+<ul>
+    <li>Brain fog or trouble concentrating.</li>
+    <li>Racing thoughts or forgetfulness.</li>
+    <li>Difficulty making decisions.</li>
+    <li>Unusual or irrational beliefs.</li>
+</ul>
+
+<h3>C. Behavioural and Social Changes</h3>
+
+<ul>
+    <li>Sudden withdrawal from friends and family.</li>
+    <li>Losing interest in hobbies and activities once enjoyed.</li>
+    <li>A decline in work or school performance.</li>
+    <li>Uncharacteristic or erratic behaviour.</li>
+</ul>
+
+<h3>D. Physical and Physiological Signs</h3>
+
+<ul>
+    <li>Chronic fatigue or low energy.</li>
+    <li>Difficulty sleeping or sleeping excessively.</li>
+    <li>Unexplained physical aches.</li>
+    <li>Frequent headaches or stomach pain.</li>
+</ul>
+
+<h3>E. Unhealthy Coping Behaviours</h3>
+
+<ul>
+    <li>Relying heavily on alcohol or nicotine to manage stress.</li>
+    <li>Using recreational drugs to cope with difficult emotions.</li>
+    <li>Engaging in self-harming behaviours.</li>
+    <li>Avoiding people or situations because of emotional distress.</li>
+</ul>
+
+<div class="note">
+    <strong>Important:</strong>
+    These signs do not automatically mean that someone has a mental health
+    disorder. They can have several causes. If symptoms persist, become
+    severe or interfere with daily life, consider speaking with a qualified
+    mental health professional.
+</div>
+
+<hr>
+
+<h2>3. Daily Habits That Support Mental Wellness</h2>
+
+<p>
+Small, consistent habits can help support emotional, psychological and
+social well-being. The following practices are examples of ways to care
+for mental wellness.
+</p>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Area</th>
+    <th>Helpful Habits</th>
+    <th>Potential Benefits</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td><strong>Emotional Well-being</strong></td>
+    <td>
+        <ul>
+            <li>Journaling.</li>
+            <li>Practising gratitude.</li>
+            <li>Mindfulness.</li>
+            <li>Talking about feelings with someone you trust.</li>
+        </ul>
+    </td>
+    <td>
+        Can support emotional awareness and healthy ways of managing stress.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Psychological Well-being</strong></td>
+    <td>
+        <ul>
+            <li>Learning new skills.</li>
+            <li>Setting realistic goals.</li>
+            <li>Practising problem-solving.</li>
+            <li>Allowing time for personal growth.</li>
+        </ul>
+    </td>
+    <td>
+        Can encourage confidence, adaptability and personal development.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Social Well-being</strong></td>
+    <td>
+        <ul>
+            <li>Keeping in touch with friends and family.</li>
+            <li>Building supportive relationships.</li>
+            <li>Participating in community activities.</li>
+            <li>Asking for help when needed.</li>
+        </ul>
+    </td>
+    <td>
+        Can help reduce isolation and strengthen a sense of belonging.
+    </td>
+</tr>
+
+<tr>
+    <td><strong>Behavioural and Lifestyle Well-being</strong></td>
+    <td>
+        <ul>
+            <li>Maintaining balanced nutrition.</li>
+            <li>Regular physical activity.</li>
+            <li>Getting adequate sleep.</li>
+            <li>Taking breaks and allowing time to rest.</li>
+        </ul>
+    </td>
+    <td>
+        Supports general health, energy levels and daily functioning.
+    </td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2>4. When Should Someone Seek Professional Help?</h2>
+
+<p>
+It may be helpful to speak with a qualified mental health professional
+when emotional or behavioural difficulties:
+</p>
+
+<ul>
+    <li>Continue for an extended period.</li>
+    <li>Interfere with school, work or everyday responsibilities.</li>
+    <li>Affect relationships with friends or family.</li>
+    <li>Make it difficult to sleep, eat or concentrate.</li>
+    <li>Cause significant distress or make daily activities difficult.</li>
+</ul>
+
+<div class="support-note">
+    <strong>Getting help is a positive step.</strong>
+    A psychologist, psychiatrist, counsellor or other qualified healthcare
+    professional can help assess concerns and discuss appropriate support.
+    If someone is at immediate risk of harming themselves or another person,
+    seek emergency assistance and do not leave them alone if it is safe
+    to stay with them.
+</div>
+
+<hr>
+
+<h2>5. Medical and Educational References</h2>
+
+<ul>
+    <li>
+        <strong>American Psychiatric Association (APA):</strong>
+        Mental health information and resources.
+    </li>
+
+    <li>
+        <strong>Mayo Clinic:</strong>
+        Mental health information and guidance.
+    </li>
+
+    <li>
+        <strong>Global Wellness Institute:</strong>
+        Mental wellness frameworks and information.
+    </li>
+
+    <li>
+        <strong>World Health Organization (WHO):</strong>
+        Mental health information and resources.
+    </li>
+</ul>
+
+<div class="note">
+    <strong>Medical Disclaimer:</strong>
+    This page is for general educational purposes only. It does not provide
+    a diagnosis or replace professional medical advice, diagnosis or
+    treatment. Mental health concerns can affect people differently.
+    Consult a qualified healthcare professional for individual guidance.
+</div>
+
+</main>
+
+<!-- TEXT TO SPEECH SCRIPT -->
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const list = englishVoices.length ? englishVoices : voices;
+
+    list.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voices.indexOf(voice);
+        option.textContent = `${voice.name} (${voice.lang})`;
+        voiceSelect.appendChild(option);
+    });
+
+    const preferred = list.find(voice =>
+        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+        .test(voice.name)
+    );
+
+    if (preferred) {
+        voiceSelect.value = String(voices.indexOf(preferred));
+    }
+}
+
+if (synth) {
+    populateVoices();
+
+    if (typeof synth.onvoiceschanged !== "undefined") {
+        synth.onvoiceschanged = populateVoices;
+    }
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
+    }
+
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
+        }
+    }
+
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
+
+    textNodes.forEach(textNode => {
+        const fragment = document.createDocumentFragment();
+        const tokens = textNode.nodeValue.split(/(\s+)/);
+
+        tokens.forEach(token => {
+            if (!token) return;
+
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
+
+                fullTextToSpeak += token;
+                offset += token.length;
+
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+    });
+
+    container.dataset.highlightPrepared = "true";
+}
+
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
+        currentHighlight = null;
+    }
+}
+
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
+        return;
+    }
+
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
+        synth.resume();
+        return;
+    }
+
+    synth.cancel();
+    clearHighlight();
+
+    if (!fullTextToSpeak.trim()) {
+        alert("No text found to read.");
+        return;
+    }
+
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    utterance.lang = "en-US";
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+window.addEventListener(
+    "DOMContentLoaded",
+    prepareWordsForHighlighting
+);
+</script>
+
+</body>
+</html>
