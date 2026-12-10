@@ -1,0 +1,1232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cancer | SAATHI AI Health Guide</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --purple: #7650ad;
+    --purple-dark: #55348a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 22px;
+
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    color: #39265e;
+}
+
+h2 {
+    color: var(--purple-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #55348a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover {
+    background: #f1eaff;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, #7650ad, #a77be0);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(118,80,173,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(118,80,173,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0eafb;
+    color: #39265e;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #faf7ff;
+}
+
+li {
+    margin: 8px 0;
+    color: var(--muted);
+}
+
+/* INFORMATION BOXES */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+.info-box {
+    background: #f2edff;
+    border-left: 5px solid #7650ad;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+}
+
+.reference-list a {
+    color: #65419c;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.reference-list a:hover {
+    color: #39265e;
+}
+
+.reference-list li {
+    margin-bottom: 15px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
+    }
+
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
+    .audio-bar {
+        position: static;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="site-nav" aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+    <a href="./thyroid.html">Thyroid Diseases</a>
+    <a href="./ddiorders.html">Digestive Disorders</a>
+    <a href="./respiratory.html">Respiratory Diseases</a>
+    <a href="./cancer.html">Cancer</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
+    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect"></select>
+
+    <label for="rate">Speed:</label>
+    <select id="rate" onchange="changeSpeed()">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+    </select>
+</div>
+
+<main id="readable-content">
+
+<h1>Cancer: Types, Symptoms, Age of Onset, Prevention and Treatment</h1>
+
+<p>
+Cancer is a group of diseases in which abnormal cells grow and divide
+uncontrollably. These cells may invade nearby tissues and, in some cases,
+spread to other parts of the body.
+</p>
+
+<p>
+Cancer can affect almost any part of the body. It can occur in children,
+teenagers and adults, although the likelihood of many cancers increases
+with age.
+</p>
+
+<div class="info-box">
+    <strong>Important:</strong>
+    Cancer is not one single disease. There are many different types,
+    and each type can have different causes, symptoms, tests and treatments.
+</div>
+
+<hr>
+
+<h2>1. What Is Cancer?</h2>
+
+<p>
+The human body is made up of trillions of cells. Normally, cells grow,
+divide and die in an organized way. Cancer can develop when changes in
+cells cause them to keep growing and dividing when they should not.
+</p>
+
+<p>
+Some cancers form a solid mass called a tumour. However, not all tumours
+are cancerous, and some cancers, such as many blood cancers, do not form
+solid tumours.
+</p>
+
+<p>
+Cancer cells can sometimes spread from the original location to other
+parts of the body. This process is called <strong>metastasis</strong>.
+</p>
+
+<h3>Benign and Malignant Tumours</h3>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Benign Tumour</th>
+    <th>Malignant Tumour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>Non-cancerous.</td>
+    <td>Cancerous.</td>
+</tr>
+<tr>
+    <td>Does not invade nearby tissues in the way cancer does.</td>
+    <td>Can invade nearby tissues.</td>
+</tr>
+<tr>
+    <td>Usually does not spread to distant body parts.</td>
+    <td>Can spread to distant body parts.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2>2. Common Types of Cancer</h2>
+
+<h3>A. Breast Cancer</h3>
+<p>
+Breast cancer develops when abnormal cells in breast tissue grow
+uncontrollably. It can affect women and, less commonly, men.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>A new lump or thickening in the breast or underarm.</li>
+    <li>Change in breast size or shape.</li>
+    <li>Changes in the skin of the breast, such as dimpling.</li>
+    <li>Nipple turning inward or unusual nipple discharge.</li>
+    <li>Persistent breast or nipple discomfort.</li>
+</ul>
+
+<h3>B. Lung Cancer</h3>
+<p>
+Lung cancer begins when abnormal cells grow in the lungs. Tobacco
+smoking is a major risk factor, although people who have never smoked
+can also develop lung cancer.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>A cough that does not go away or gets worse.</li>
+    <li>Coughing up blood.</li>
+    <li>Chest pain.</li>
+    <li>Shortness of breath.</li>
+    <li>Repeated chest infections.</li>
+    <li>Unexplained weight loss or tiredness.</li>
+</ul>
+
+<h3>C. Cervical Cancer</h3>
+<p>
+Cervical cancer develops in the cervix, the lower part of the uterus.
+Persistent infection with certain high-risk types of human papillomavirus
+(HPV) is the main cause of most cervical cancers.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>Unusual vaginal bleeding, including bleeding after sex.</li>
+    <li>Bleeding between periods or after menopause.</li>
+    <li>Unusual vaginal discharge.</li>
+    <li>Pelvic pain.</li>
+    <li>Pain during sexual intercourse.</li>
+</ul>
+
+<h3>D. Prostate Cancer</h3>
+<p>
+Prostate cancer develops in the prostate gland, which is part of the
+male reproductive system. The risk generally increases with age.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>Difficulty starting urination.</li>
+    <li>Weak or interrupted urine flow.</li>
+    <li>Frequent urination, especially at night.</li>
+    <li>Blood in urine or semen.</li>
+    <li>Persistent back, hip or pelvic pain in advanced disease.</li>
+</ul>
+<p>
+Early prostate cancer may cause no noticeable symptoms.
+</p>
+
+<h3>E. Colorectal Cancer</h3>
+<p>
+Colorectal cancer affects the colon or rectum, which are parts of the
+large intestine.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>A lasting change in bowel habits.</li>
+    <li>Blood in the stool.</li>
+    <li>Persistent abdominal discomfort.</li>
+    <li>A feeling that the bowel has not emptied completely.</li>
+    <li>Unexplained weight loss or tiredness.</li>
+</ul>
+
+<h3>F. Blood Cancer</h3>
+<p>
+Blood cancers affect the blood, bone marrow or lymphatic system.
+Major groups include leukaemia, lymphoma and multiple myeloma.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>Persistent tiredness or weakness.</li>
+    <li>Frequent or repeated infections.</li>
+    <li>Unexplained bruising or bleeding.</li>
+    <li>Swollen lymph nodes.</li>
+    <li>Unexplained fever or night sweats.</li>
+    <li>Unintentional weight loss.</li>
+</ul>
+
+<h3>G. Skin Cancer</h3>
+<p>
+Skin cancer develops when abnormal cells grow in the skin. Some types
+are associated with exposure to ultraviolet radiation from sunlight
+or tanning devices.
+</p>
+<p><strong>Possible warning signs:</strong></p>
+<ul>
+    <li>A new or changing mole.</li>
+    <li>A mole with an irregular shape or uneven colour.</li>
+    <li>A sore that does not heal.</li>
+    <li>A skin growth that bleeds or changes over time.</li>
+</ul>
+
+<h3>H. Liver Cancer</h3>
+<p>
+Liver cancer begins in the cells of the liver. Some risk factors include
+chronic hepatitis B or C infection and long-term liver disease.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>Unexplained weight loss.</li>
+    <li>Loss of appetite.</li>
+    <li>Pain or discomfort in the upper right abdomen.</li>
+    <li>Swelling in the abdomen.</li>
+    <li>Yellowing of the skin or eyes (jaundice).</li>
+    <li>Unusual tiredness.</li>
+</ul>
+
+<h3>I. Stomach Cancer</h3>
+<p>
+Stomach cancer, also called gastric cancer, develops in the lining
+of the stomach.
+</p>
+<p><strong>Possible symptoms:</strong></p>
+<ul>
+    <li>Persistent indigestion or heartburn.</li>
+    <li>Feeling full after eating a small amount.</li>
+    <li>Stomach pain or discomfort.</li>
+    <li>Nausea or vomiting.</li>
+    <li>Unexplained weight loss.</li>
+    <li>Difficulty swallowing in some cases.</li>
+</ul>
+
+<h3>J. Childhood Cancers</h3>
+<p>
+Cancer can also occur in children. Some common childhood cancer groups
+include leukaemia, brain and other central nervous system tumours,
+lymphomas and certain solid tumours.
+</p>
+<p><strong>Possible warning signs:</strong></p>
+<ul>
+    <li>Unexplained and persistent fever.</li>
+    <li>Unusual lumps or swelling.</li>
+    <li>Unexplained bruising or bleeding.</li>
+    <li>Persistent bone pain.</li>
+    <li>Unusual headaches or vision changes.</li>
+    <li>Unexplained weight loss or tiredness.</li>
+</ul>
+
+<hr>
+
+<h2>3. Common Symptoms of Cancer</h2>
+
+<p>
+Symptoms depend on the type of cancer and the part of the body affected.
+Some warning signs can include:
+</p>
+
+<ol>
+    <li><strong>Unexplained weight loss:</strong> Losing weight without trying.</li>
+    <li><strong>Unusual lumps:</strong> A new lump or swelling in the body.</li>
+    <li><strong>Persistent tiredness:</strong> Extreme tiredness that does not improve with rest.</li>
+    <li><strong>Unusual bleeding:</strong> Blood in urine or stool, coughing up blood, or unexplained bleeding.</li>
+    <li><strong>Persistent pain:</strong> Pain that continues or keeps returning.</li>
+    <li><strong>Skin changes:</strong> A changing mole, a sore that does not heal, or yellowing of the skin or eyes.</li>
+    <li><strong>Persistent cough:</strong> A cough or hoarse voice that does not improve.</li>
+    <li><strong>Bowel or bladder changes:</strong> Long-lasting changes in normal habits.</li>
+    <li><strong>Difficulty swallowing:</strong> Persistent trouble swallowing food or liquids.</li>
+    <li><strong>Unexplained fever or night sweats:</strong> Especially when they continue or occur with other symptoms.</li>
+</ol>
+
+<div class="note">
+    <strong>Remember:</strong>
+    These symptoms can also be caused by many conditions that are not
+    cancer. Having one or more symptoms does not automatically mean
+    someone has cancer. Persistent or unusual changes should be checked
+    by a healthcare professional.
+</div>
+
+<hr>
+
+<h2>4. Age of Onset of Cancer</h2>
+
+<p>
+Cancer can develop at any age, including childhood. However, the risk
+of many cancers increases as people grow older. Different types of
+cancer are more common in different age groups.
+</p>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Type of Cancer</th>
+    <th>General Age Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>Leukaemia and other childhood cancers</td>
+    <td>Some types are more common during childhood, although they can also occur in adults.</td>
+</tr>
+<tr>
+    <td>Bone cancer</td>
+    <td>Some types are more common in children, teenagers and young adults.</td>
+</tr>
+<tr>
+    <td>Testicular cancer</td>
+    <td>More common in younger and middle-aged adult men.</td>
+</tr>
+<tr>
+    <td>Breast cancer</td>
+    <td>Can occur at any adult age; risk generally increases with age.</td>
+</tr>
+<tr>
+    <td>Cervical cancer</td>
+    <td>Usually develops in adults, often after many years of persistent high-risk HPV infection.</td>
+</tr>
+<tr>
+    <td>Colorectal cancer</td>
+    <td>More common in older adults, but younger adults can also develop it.</td>
+</tr>
+<tr>
+    <td>Lung cancer</td>
+    <td>Most commonly diagnosed in older adults.</td>
+</tr>
+<tr>
+    <td>Prostate cancer</td>
+    <td>Mainly affects older men; risk increases with age.</td>
+</tr>
+<tr>
+    <td>Skin cancer</td>
+    <td>Can occur at any age; risk varies by cancer type and exposure.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="info-box">
+    <strong>Important:</strong>
+    These are general age patterns, not fixed age limits. Cancer can
+    occur earlier or later than expected. Personal and family history
+    and other risk factors also matter.
+</div>
+
+<hr>
+
+<h2>5. Risk Factors and Possible Causes</h2>
+
+<p>
+Cancer develops through changes in cells. These changes may occur
+because of inherited factors, environmental exposures, infections
+or other processes. Often, there is no single identifiable cause.
+</p>
+
+<p><strong>Factors that can increase the risk of certain cancers include:</strong></p>
+
+<ul>
+    <li><strong>Tobacco:</strong> Smoking and smokeless tobacco increase the risk of several cancers.</li>
+    <li><strong>Alcohol:</strong> Alcohol consumption increases the risk of certain cancers.</li>
+    <li><strong>Age:</strong> The likelihood of many cancers increases with age.</li>
+    <li><strong>Family history:</strong> Some inherited genetic changes can increase cancer risk.</li>
+    <li><strong>Infections:</strong> Certain infections, including HPV and hepatitis B and C, can increase the risk of specific cancers.</li>
+    <li><strong>Ultraviolet radiation:</strong> Excessive exposure to UV radiation increases the risk of skin cancer.</li>
+    <li><strong>Body weight and physical activity:</strong> Excess body weight and physical inactivity are linked to increased risk of some cancers.</li>
+    <li><strong>Environmental and workplace exposures:</strong> Certain chemicals and forms of radiation can increase cancer risk.</li>
+</ul>
+
+<p>
+Having a risk factor does not mean a person will definitely develop
+cancer. Some people develop cancer without any known major risk factor.
+</p>
+
+<hr>
+
+<h2>6. Cancer Prevention and Healthy Habits</h2>
+
+<p>
+Not all cancers can be prevented. However, some lifestyle choices
+and preventive measures can reduce the risk of certain cancers.
+</p>
+
+<ul>
+    <li>Avoid tobacco in all forms.</li>
+    <li>Avoid or limit alcohol consumption.</li>
+    <li>Eat a balanced diet with fruits, vegetables and whole grains.</li>
+    <li>Maintain a healthy body weight.</li>
+    <li>Stay physically active.</li>
+    <li>Protect your skin from excessive sunlight and UV exposure.</li>
+    <li>Follow medical advice about HPV and hepatitis B vaccination.</li>
+    <li>Follow recommended screening guidance for your age and risk factors.</li>
+    <li>Seek medical advice when unusual symptoms persist.</li>
+</ul>
+
+<div class="info-box">
+    <strong>Important:</strong>
+    Healthy habits can reduce risk, but they cannot guarantee that
+    someone will never develop cancer.
+</div>
+
+<hr>
+
+<h2>7. Cancer Screening and Early Detection</h2>
+
+<p>
+Screening means testing people who do not have symptoms to look for
+certain cancers or early changes that may become cancer. Screening
+is recommended only for specific cancers and groups of people.
+</p>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+    <th>Screening Method</th>
+    <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>Mammography</td>
+    <td>Can help detect breast cancer before symptoms develop in eligible people.</td>
+</tr>
+<tr>
+    <td>HPV testing and cervical screening</td>
+    <td>Can identify high-risk HPV infection or cervical cell changes.</td>
+</tr>
+<tr>
+    <td>Colorectal screening tests</td>
+    <td>Can detect colorectal cancer or precancerous growths.</td>
+</tr>
+<tr>
+    <td>Low-dose CT for eligible high-risk people</td>
+    <td>Can screen for lung cancer in certain people at high risk.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+Not everyone needs every screening test. The right test and timing
+depend on age, medical history, family history, risk factors and
+local medical recommendations.
+</p>
+
+<hr>
+
+<h2>8. How Is Cancer Diagnosed?</h2>
+
+<p>
+A doctor may recommend different tests depending on symptoms,
+medical history and the suspected type of cancer.
+</p>
+
+<ul>
+    <li><strong>Physical examination:</strong> Checking for lumps, swelling or other changes.</li>
+    <li><strong>Blood tests:</strong> Checking blood cells, organ function or other relevant markers.</li>
+    <li><strong>Imaging tests:</strong> Ultrasound, X-rays, CT scans, MRI scans or other imaging tests.</li>
+    <li><strong>Biopsy:</strong> Removing a small sample of tissue for examination. A biopsy is often needed to confirm a cancer diagnosis.</li>
+    <li><strong>Other specialised tests:</strong> Depending on the cancer type, doctors may recommend additional laboratory or genetic tests.</li>
+</ul>
+
+<div class="note">
+    <strong>Important:</strong>
+    No single test is suitable for every cancer. A doctor decides which
+    investigations are appropriate. A blood test alone cannot rule out
+    all cancers.
+</div>
+
+<hr>
+
+<h2>9. Cancer Treatment</h2>
+
+<p>
+Cancer treatment depends on the type of cancer, its location, stage,
+biological features and the person's overall health and preferences.
+A specialist team plans treatment for each individual.
+</p>
+
+<h3>A. Surgery</h3>
+<p>
+Surgery removes cancerous tissue when appropriate. It may be used
+alone or alongside other treatments.
+</p>
+
+<h3>B. Chemotherapy</h3>
+<p>
+Chemotherapy uses medicines to destroy cancer cells or slow their growth.
+It may also affect some healthy cells.
+</p>
+
+<h3>C. Radiation Therapy</h3>
+<p>
+Radiation therapy uses carefully planned high-energy radiation
+to damage cancer cells and control their growth.
+</p>
+
+<h3>D. Immunotherapy</h3>
+<p>
+Immunotherapy helps the immune system recognise or attack cancer cells.
+It is suitable for certain cancer types and situations.
+</p>
+
+<h3>E. Targeted Therapy</h3>
+<p>
+Targeted therapy uses medicines that act on specific features of
+cancer cells that help them grow or survive.
+</p>
+
+<h3>F. Hormone Therapy</h3>
+<p>
+Hormone therapy blocks or changes hormone activity to treat certain
+hormone-sensitive cancers, including some breast and prostate cancers.
+</p>
+
+<h3>G. Stem Cell Transplant</h3>
+<p>
+Stem cell transplantation may be used for selected blood cancers
+and other conditions. It helps restore blood-forming cells after
+intensive treatment.
+</p>
+
+<p>
+Some people receive more than one type of treatment. Supportive and
+palliative care can also help manage symptoms and improve quality
+of life at different stages of illness.
+</p>
+
+<hr>
+
+<h2>10. When to See a Doctor</h2>
+
+<p>
+Arrange a medical appointment if you notice:
+</p>
+
+<ul>
+    <li>A new lump or swelling that does not go away.</li>
+    <li>Unexplained weight loss.</li>
+    <li>Unusual bleeding or bruising.</li>
+    <li>A persistent cough or hoarse voice.</li>
+    <li>Changes in bowel or bladder habits that continue.</li>
+    <li>A mole that changes in size, shape or colour.</li>
+    <li>A sore or wound that does not heal.</li>
+    <li>Unexplained pain, tiredness, fever or night sweats that persist.</li>
+</ul>
+
+<p>
+Seek urgent medical care for severe or rapidly worsening symptoms,
+such as serious breathing difficulty, heavy bleeding, fainting
+or sudden severe pain.
+</p>
+
+<div class="note">
+    <strong>Remember:</strong>
+    Most of these symptoms can have causes other than cancer.
+    Do not panic or try to diagnose yourself. A qualified healthcare
+    professional can assess the symptoms and decide whether tests
+    are needed.
+</div>
+
+<hr>
+
+<h2>11. Medical Sources and References</h2>
+
+<p>
+The following trusted organisations provide further information
+about cancer, symptoms, risk factors, prevention and early detection.
+Select a link to visit the original source.
+</p>
+
+<ul class="reference-list">
+
+    <li>
+        <strong>World Health Organization (WHO) – Cancer Fact Sheet</strong><br>
+        General information about cancer, risk factors, prevention,
+        early detection and treatment.<br>
+        <a href="https://www.who.int/news-room/fact-sheets/detail/cancer"
+           target="_blank" rel="noopener noreferrer">
+            https://www.who.int/news-room/fact-sheets/detail/cancer
+        </a>
+    </li>
+
+    <li>
+        <strong>National Cancer Institute (NCI) – Symptoms of Cancer</strong><br>
+        Information about possible cancer symptoms and when to seek
+        medical advice.<br>
+        <a href="https://www.cancer.gov/about-cancer/diagnosis-staging/symptoms"
+           target="_blank" rel="noopener noreferrer">
+            https://www.cancer.gov/about-cancer/diagnosis-staging/symptoms
+        </a>
+    </li>
+
+    <li>
+        <strong>National Cancer Institute (NCI) – Cancer Fact Sheets</strong><br>
+        Educational resources about cancer types, diagnosis,
+        treatment and prevention.<br>
+        <a href="https://www.cancer.gov/publications/fact-sheets"
+           target="_blank" rel="noopener noreferrer">
+            https://www.cancer.gov/publications/fact-sheets
+        </a>
+    </li>
+
+    <li>
+        <strong>National Health Service (NHS) – Cancer</strong><br>
+        Information about common symptoms and cancer-related concerns.<br>
+        <a href="https://www.nhs.uk/conditions/cancer/"
+           target="_blank" rel="noopener noreferrer">
+            https://www.nhs.uk/conditions/cancer/
+        </a>
+    </li>
+
+    <li>
+        <strong>National Institute for Health and Care Excellence (NICE) – Suspected Cancer</strong><br>
+        Public information about recognising symptoms and medical referral.<br>
+        <a href="https://www.nice.org.uk/guidance/ng12/informationforpublic"
+           target="_blank" rel="noopener noreferrer">
+            https://www.nice.org.uk/guidance/ng12/informationforpublic
+        </a>
+    </li>
+
+    <li>
+        <strong>ICMR – National Centre for Disease Informatics and Research</strong><br>
+        Information about cancer registration and cancer data in India.<br>
+        <a href="https://pbcr.ncdirindia.org/pbcr_2.0/index.aspx"
+           target="_blank" rel="noopener noreferrer">
+            https://pbcr.ncdirindia.org/pbcr_2.0/index.aspx
+        </a>
+    </li>
+
+    <li>
+        <strong>National Institute of Cancer Prevention and Research – Cancer India</strong><br>
+        Cancer factsheets and awareness information relevant to India.<br>
+        <a href="https://cancerindia.org.in/cancer-factsheet/"
+           target="_blank" rel="noopener noreferrer">
+            https://cancerindia.org.in/cancer-factsheet/
+        </a>
+    </li>
+
+    <li>
+        <strong>WHO – Human Papillomavirus (HPV) and Cancer</strong><br>
+        Information about HPV infection, vaccination and HPV-related cancers.<br>
+        <a href="https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer"
+           target="_blank" rel="noopener noreferrer">
+            https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer
+        </a>
+    </li>
+
+</ul>
+
+<hr>
+
+<h2>12. Medical Disclaimer</h2>
+
+<div class="note">
+    <strong>Medical Disclaimer:</strong>
+    This page is provided by SAATHI AI for educational and awareness
+    purposes only. It is not a substitute for professional medical
+    advice, diagnosis or treatment.
+
+    <br><br>
+
+    Cancer symptoms and treatment needs vary between individuals.
+    Many symptoms described on this page can also be caused by
+    non-cancerous conditions.
+
+    <br><br>
+
+    Always consult a qualified healthcare professional for medical
+    concerns. Do not self-diagnose or start, stop or change treatment
+    based only on information from this website.
+</div>
+
+<p>
+<strong>SAATHI AI – Because Your Health Matters. 💜</strong>
+</p>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    const previousValue = voiceSelect.value;
+
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const list = englishVoices.length ? englishVoices : voices;
+
+    list.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voices.indexOf(voice);
+        option.textContent = `${voice.name} (${voice.lang})`;
+        voiceSelect.appendChild(option);
+    });
+
+    if (previousValue !== "" && voices[Number(previousValue)]) {
+        voiceSelect.value = previousValue;
+    } else {
+        const preferred = list.find(voice =>
+            /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+            .test(voice.name)
+        );
+
+        if (preferred) {
+            voiceSelect.value = String(voices.indexOf(preferred));
+        }
+    }
+}
+
+if (synth) {
+    populateVoices();
+    synth.onvoiceschanged = populateVoices;
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
+    }
+
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
+        }
+    }
+
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
+
+    textNodes.forEach(textNode => {
+        const fragment = document.createDocumentFragment();
+        const tokens = textNode.nodeValue.split(/(\s+)/);
+
+        tokens.forEach(token => {
+            if (!token) return;
+
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
+
+                fullTextToSpeak += token;
+                offset += token.length;
+
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+    });
+
+    container.dataset.highlightPrepared = "true";
+}
+
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
+        currentHighlight = null;
+    }
+}
+
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
+        return;
+    }
+
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
+        synth.resume();
+        return;
+    }
+
+    synth.cancel();
+    clearHighlight();
+
+    if (!fullTextToSpeak.trim()) {
+        alert("No text found to read.");
+        return;
+    }
+
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    utterance.lang = "en-US";
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking && !synth.paused) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+/* PREPARE PAGE */
+window.addEventListener("DOMContentLoaded", () => {
+    prepareWordsForHighlighting();
+});
+</script>
+
+</body>
+</html>
