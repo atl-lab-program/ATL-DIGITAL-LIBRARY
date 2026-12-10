@@ -1,0 +1,1460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SAATHI AI complete women's health guide covering menstrual health, PCOS, pregnancy, menopause, breast health, prevention and wellness.">
+<title>Women's Health | Complete Guide - SAATHI AI</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+
+<style>
+:root {
+    --purple: #7850a8;
+    --purple-dark: #553477;
+    --purple-light: #f3eaff;
+    --pink: #e66b91;
+    --ink: #26334a;
+    --muted: #59677d;
+    --line: #e7e2ef;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px 18px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.75;
+    color: var(--ink);
+
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+a {
+    color: #70449e;
+}
+
+.site-nav {
+    max-width: 1200px;
+    margin: 0 auto 22px;
+    padding: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    background: rgba(255,255,255,.94);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(50,35,75,.08);
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: var(--purple-dark);
+    font-weight: 650;
+    padding: 8px 12px;
+    border-radius: 9px;
+    transition: .2s;
+}
+
+.site-nav a:hover {
+    background: var(--purple-light);
+    transform: translateY(-2px);
+}
+
+.audio-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    box-shadow: 0 7px 24px rgba(40,35,70,.1);
+}
+
+.audio-bar strong {
+    color: var(--purple-dark);
+}
+
+.audio-bar button {
+    border: 0;
+    border-radius: 9px;
+    padding: 9px 14px;
+    background: linear-gradient(135deg, #8b5db6, #d47eae);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.audio-bar button.secondary {
+    background: #526582;
+}
+
+.audio-bar button:hover {
+    filter: brightness(1.08);
+}
+
+.audio-bar select {
+    max-width: 190px;
+    padding: 8px;
+    border: 1px solid #d9d2e3;
+    border-radius: 8px;
+    background: white;
+}
+
+#readable-content {
+    max-width: 1200px;
+    margin: auto;
+    padding: clamp(22px, 4vw, 55px);
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 18px 55px rgba(43,35,70,.12);
+}
+
+.hero {
+    text-align: center;
+    padding: 25px 10px 35px;
+    border-bottom: 1px solid var(--line);
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 7px 15px;
+    border-radius: 30px;
+    background: var(--purple-light);
+    color: var(--purple-dark);
+    font-size: .9rem;
+    font-weight: bold;
+}
+
+h1 {
+    color: var(--purple-dark);
+    font-size: clamp(2.1rem, 5vw, 3.6rem);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 1.08rem;
+}
+
+h2 {
+    color: var(--purple-dark);
+    margin-top: 2.3em;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #eadcf8;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #80529e;
+    margin-top: 1.5em;
+}
+
+p, li {
+    color: var(--muted);
+}
+
+li {
+    margin: 7px 0;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li::marker {
+    color: var(--pink);
+}
+
+.section-card {
+    margin: 20px 0;
+    padding: 20px;
+    background: #fbf8ff;
+    border: 1px solid #eee4f7;
+    border-radius: 15px;
+}
+
+.info-box {
+    padding: 18px 20px;
+    margin: 22px 0;
+    background: #f5efff;
+    border-left: 5px solid #9565c0;
+    border-radius: 0 13px 13px 0;
+}
+
+.warning {
+    padding: 19px 20px;
+    margin: 22px 0;
+    background: #fff0f1;
+    border-left: 5px solid #dc536a;
+    border-radius: 0 13px 13px 0;
+}
+
+.warning h3 {
+    color: #a52d48;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    color: var(--purple-dark);
+    background: #f1e9fa;
+}
+
+tr:nth-child(even) {
+    background: #fcfaff;
+}
+
+.toc {
+    padding: 22px;
+    background: #faf6ff;
+    border: 1px solid #eadcf8;
+    border-radius: 16px;
+}
+
+.toc a {
+    text-decoration: none;
+}
+
+.toc a:hover {
+    text-decoration: underline;
+}
+
+.toc li {
+    margin: 6px 0;
+}
+
+.spoken-word {
+    border-radius: 3px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe477;
+    color: #222;
+    box-shadow: 0 0 0 3px #ffe477;
+}
+
+.references a {
+    overflow-wrap: anywhere;
+}
+
+footer {
+    max-width: 1200px;
+    margin: 22px auto 0;
+    padding: 20px;
+    text-align: center;
+    color: #44365b;
+}
+
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
+    }
+
+    #readable-content {
+        padding: 20px 15px;
+        border-radius: 17px;
+    }
+
+    .audio-bar {
+        position: static;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        min-width: 160px;
+    }
+
+    h1 {
+        font-size: 2.1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="site-nav" aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute &amp; Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+    <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+    <button type="button" class="secondary" onclick="pauseAudio()">⏸ Pause</button>
+    <button type="button" class="secondary" onclick="stopAudio()">⏹ Stop</button>
+
+    <label for="voiceSelect">Voice:</label>
+    <select id="voiceSelect"></select>
+
+    <label for="rate">Speed:</label>
+    <select id="rate" onchange="changeSpeed()">
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+    </select>
+</div>
+
+<main id="readable-content">
+
+<header class="hero">
+    <span class="hero-label">SAATHI AI HEALTH EDUCATION</span>
+    <h1>Women's Health</h1>
+    <p>
+        A comprehensive guide to women's health across every stage
+        of life — including menstrual health, reproductive health,
+        pregnancy, hormonal conditions, menopause, preventive care
+        and emotional wellbeing.
+    </p>
+</header>
+
+<div class="info-box">
+    <strong>Why Women's Health Matters:</strong>
+    Women's health includes physical, reproductive, hormonal and
+    mental wellbeing. Health needs can change throughout life.
+    Understanding the body, recognizing unusual symptoms and
+    receiving appropriate preventive care can support long-term health.
+</div>
+
+<section class="toc">
+    <h2>Contents</h2>
+    <ol>
+        <li><a href="#life-stages">Women's Health Across Life Stages</a></li>
+        <li><a href="#menstrual">Menstrual Health</a></li>
+        <li><a href="#pcos">PCOS and PCOD</a></li>
+        <li><a href="#endo">Endometriosis</a></li>
+        <li><a href="#reproductive">Reproductive and Sexual Health</a></li>
+        <li><a href="#pregnancy">Pregnancy and Prenatal Care</a></li>
+        <li><a href="#postpartum">Postpartum Health</a></li>
+        <li><a href="#breast">Breast Health</a></li>
+        <li><a href="#cervical">Cervical Health</a></li>
+        <li><a href="#menopause">Menopause</a></li>
+        <li><a href="#hormones">Hormonal Health</a></li>
+        <li><a href="#bone">Bone Health</a></li>
+        <li><a href="#heart">Heart Health</a></li>
+        <li><a href="#mental">Mental Health</a></li>
+        <li><a href="#nutrition">Nutrition and Exercise</a></li>
+        <li><a href="#screening">Health Tests and Screening</a></li>
+        <li><a href="#prevention">Prevention and Healthy Habits</a></li>
+        <li><a href="#emergency">Warning Signs and Emergencies</a></li>
+        <li><a href="#faq">Frequently Asked Questions</a></li>
+        <li><a href="#references">Medical References</a></li>
+    </ol>
+</section>
+
+<section id="life-stages">
+<h2>1. Women's Health Across Life Stages</h2>
+
+<p>
+Women's health needs change with age, hormones, lifestyle,
+family history and individual circumstances. Healthcare should
+be appropriate to each person's needs rather than based only on age.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Life Stage</th>
+<th>Approximate Age</th>
+<th>Important Health Topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Childhood</td>
+<td>Before puberty</td>
+<td>Growth, nutrition, vaccination and general development.</td>
+</tr>
+<tr>
+<td>Adolescence</td>
+<td>Approximately 10–19 years</td>
+<td>Puberty, menstruation, emotional wellbeing and education.</td>
+</tr>
+<tr>
+<td>Reproductive Years</td>
+<td>Varies by individual</td>
+<td>Menstrual health, contraception, fertility and pregnancy.</td>
+</tr>
+<tr>
+<td>Midlife</td>
+<td>Often 40–60 years</td>
+<td>Hormonal changes, perimenopause and preventive screening.</td>
+</tr>
+<tr>
+<td>Later Life</td>
+<td>Often 60 years and older</td>
+<td>Bone health, heart health, mobility and ongoing screening.</td>
+</tr>
+</tbody>
+</table>
+
+<div class="info-box">
+    These ages are approximate. Puberty, reproductive changes and
+    menopause occur at different times for different people.
+</div>
+</section>
+
+<section id="menstrual">
+<h2>2. Menstrual Health</h2>
+
+<p>
+Menstruation is the monthly shedding of the uterine lining when
+pregnancy does not occur. The menstrual cycle is controlled by
+hormones and involves changes in the ovaries and uterus.
+</p>
+
+<h3>Understanding the Menstrual Cycle</h3>
+
+<ol>
+<li><strong>Menstruation:</strong> The uterine lining is shed.</li>
+<li><strong>Follicular Phase:</strong> A follicle develops in the ovary.</li>
+<li><strong>Ovulation:</strong> An egg is released from an ovary.</li>
+<li><strong>Luteal Phase:</strong> Hormones prepare the uterine lining.</li>
+</ol>
+
+<p>
+A typical adult menstrual cycle often lasts approximately 21–35 days,
+although patterns vary, particularly during adolescence and the years
+approaching menopause.
+</p>
+
+<h3>Common Menstrual Symptoms</h3>
+
+<ul>
+<li>Lower abdominal cramps.</li>
+<li>Bloating and breast tenderness.</li>
+<li>Mood changes.</li>
+<li>Headaches.</li>
+<li>Changes in appetite.</li>
+<li>Fatigue.</li>
+</ul>
+
+<h3>Menstrual Problems</h3>
+
+<ul>
+<li><strong>Heavy menstrual bleeding:</strong> Bleeding that is unusually
+heavy, prolonged or interferes with daily life.</li>
+<li><strong>Irregular periods:</strong> Menstrual cycles that vary
+significantly or occur unpredictably.</li>
+<li><strong>Absent periods:</strong> Missing periods may have several
+causes, including pregnancy, stress, hormonal changes or illness.</li>
+<li><strong>Severe menstrual pain:</strong> Pain that disrupts normal
+activities deserves medical evaluation.</li>
+</ul>
+
+<div class="info-box">
+    Keeping a menstrual diary can help track cycle dates, bleeding,
+    pain, symptoms and changes over time.
+</div>
+</section>
+
+<section id="pcos">
+<h2>3. PCOS and PCOD</h2>
+
+<p>
+Polycystic ovary syndrome (PCOS) is a common hormonal and metabolic
+condition that can affect menstrual cycles, ovulation, skin, hair
+growth and insulin regulation.
+</p>
+
+<h3>Possible Symptoms</h3>
+<ul>
+<li>Irregular or absent menstrual periods.</li>
+<li>Acne or oily skin.</li>
+<li>Excess facial or body hair.</li>
+<li>Thinning scalp hair.</li>
+<li>Difficulty with ovulation or fertility.</li>
+<li>Insulin resistance in some individuals.</li>
+</ul>
+
+<h3>How Is PCOS Diagnosed?</h3>
+<p>
+A clinician considers symptoms, medical history, examination
+and appropriate tests. Diagnosis commonly involves a combination
+of ovulatory dysfunction, signs or laboratory evidence of
+androgen excess, and polycystic ovarian appearance on ultrasound,
+after other possible causes have been considered. Not everyone
+needs an ultrasound for diagnosis.
+</p>
+
+<h3>Management</h3>
+<ul>
+<li>Regular physical activity.</li>
+<li>Balanced nutrition.</li>
+<li>Appropriate management of metabolic risk factors.</li>
+<li>Medicines to manage specific symptoms when indicated.</li>
+<li>Individualized fertility support when pregnancy is desired.</li>
+</ul>
+
+<div class="info-box">
+    PCOS is manageable. Treatment is individualized, and not everyone
+    with PCOS has the same symptoms or health needs.
+</div>
+</section>
+
+<section id="endo">
+<h2>4. Endometriosis</h2>
+
+<p>
+Endometriosis is a condition in which tissue similar to the lining
+of the uterus grows outside the uterus. It may cause inflammation,
+pain and sometimes fertility difficulties.
+</p>
+
+<h3>Possible Symptoms</h3>
+<ul>
+<li>Severe menstrual cramps.</li>
+<li>Chronic pelvic pain.</li>
+<li>Pain during or after sexual activity.</li>
+<li>Pain during bowel movements or urination, particularly around periods.</li>
+<li>Difficulty becoming pregnant in some individuals.</li>
+</ul>
+
+<h3>Diagnosis and Treatment</h3>
+<p>
+Assessment may include a medical history, pelvic examination,
+ultrasound or other imaging. Treatment depends on symptoms and
+individual goals and may include pain management, hormonal
+medicines or surgery.
+</p>
+
+<div class="warning">
+    Severe period pain should not automatically be dismissed as normal.
+    Persistent or worsening pelvic pain deserves medical assessment.
+</div>
+</section>
+
+<section id="reproductive">
+<h2>5. Reproductive and Sexual Health</h2>
+
+<p>
+Reproductive health includes the wellbeing of the reproductive
+system and the ability to make informed decisions about fertility,
+pregnancy and contraception.
+</p>
+
+<h3>Contraception</h3>
+<p>
+Different contraceptive methods are available. The best choice
+depends on personal preferences, health history, effectiveness,
+convenience and future pregnancy plans.
+</p>
+
+<ul>
+<li>Condoms.</li>
+<li>Oral contraceptive pills.</li>
+<li>Intrauterine devices (IUDs).</li>
+<li>Implants and injections.</li>
+<li>Other clinician-guided methods.</li>
+</ul>
+
+<p>
+Condoms also reduce the risk of many sexually transmitted infections.
+Most other contraceptive methods do not provide STI protection.
+</p>
+
+<h3>Sexually Transmitted Infections</h3>
+<p>
+STIs can sometimes cause unusual discharge, sores, pelvic pain,
+pain during urination or no symptoms at all. Testing and treatment
+depend on the infection and exposure history.
+</p>
+
+<h3>Fertility</h3>
+<p>
+Fertility can be influenced by age, ovulation, reproductive
+conditions, sperm health and other factors. Anyone concerned
+about fertility can discuss an appropriate evaluation with
+a healthcare professional.
+</p>
+</section>
+
+<section id="pregnancy">
+<h2>6. Pregnancy and Prenatal Care</h2>
+
+<p>
+Pregnancy involves changes in the body as a baby develops.
+Prenatal care helps monitor the health of the pregnant person
+and the developing baby.
+</p>
+
+<h3>Important Aspects of Prenatal Care</h3>
+<ul>
+<li>Early confirmation of pregnancy and assessment of health history.</li>
+<li>Regular antenatal appointments.</li>
+<li>Blood pressure and appropriate blood and urine tests.</li>
+<li>Ultrasound examinations when recommended.</li>
+<li>Nutrition and appropriate physical activity advice.</li>
+<li>Review of medicines, vaccinations and supplements.</li>
+<li>Screening for conditions such as gestational diabetes when appropriate.</li>
+</ul>
+
+<h3>Nutrition During Pregnancy</h3>
+<ul>
+<li>Eat a varied, balanced diet.</li>
+<li>Follow medical advice about folic acid and iron.</li>
+<li>Choose safe, properly prepared foods.</li>
+<li>Stay hydrated.</li>
+<li>Avoid alcohol during pregnancy.</li>
+<li>Discuss caffeine intake and supplements with a clinician.</li>
+</ul>
+
+<div class="warning">
+    Pregnancy warning signs can include heavy bleeding, severe
+    abdominal pain, severe headache with visual changes, seizures,
+    chest pain, difficulty breathing, fever or reduced fetal movement
+    after a regular movement pattern has been established.
+    Seek urgent medical assessment for concerning symptoms.
+</div>
+</section>
+
+<section id="postpartum">
+<h2>7. Postpartum Health</h2>
+
+<p>
+The postpartum period begins after childbirth. Recovery includes
+physical healing, hormonal changes, emotional adjustment and
+adaptation to caring for a newborn.
+</p>
+
+<h3>Physical Recovery</h3>
+<ul>
+<li>Recovery from vaginal birth or caesarean delivery.</li>
+<li>Management of bleeding and discomfort.</li>
+<li>Breastfeeding support when desired.</li>
+<li>Rest, hydration and appropriate nutrition.</li>
+<li>Follow-up appointments and recovery guidance.</li>
+</ul>
+
+<h3>Emotional Health</h3>
+<p>
+Some people experience temporary mood changes after childbirth.
+Persistent sadness, severe anxiety, inability to function or
+distressing thoughts may indicate a postpartum mental health
+condition and deserve prompt professional support.
+</p>
+
+<div class="warning">
+    Heavy bleeding, fever, severe headache, chest pain, difficulty
+    breathing, severe abdominal pain or thoughts of harming oneself
+    or the baby require urgent help.
+</div>
+</section>
+
+<section id="breast">
+<h2>8. Breast Health</h2>
+
+<p>
+Breast health includes awareness of normal changes and recognition
+of symptoms that may need medical assessment.
+</p>
+
+<h3>Possible Breast Changes</h3>
+<ul>
+<li>Changes in breast size or shape.</li>
+<li>Breast tenderness or pain.</li>
+<li>New lumps or thickening.</li>
+<li>Nipple discharge.</li>
+<li>Changes in nipple appearance.</li>
+<li>Skin dimpling or persistent redness.</li>
+</ul>
+
+<h3>Breast Cancer Awareness</h3>
+<p>
+Breast cancer occurs when abnormal breast cells grow uncontrollably.
+Risk factors include increasing age, certain inherited genetic
+changes, family history and other factors.
+</p>
+
+<p>
+A new breast lump does not necessarily mean cancer, but it should
+be evaluated. Screening recommendations vary by age, risk and
+national guidelines. Discuss an appropriate screening plan with
+a healthcare professional.
+</p>
+
+<div class="info-box">
+    Become familiar with what is normal for your breasts. Report
+    a new lump or persistent change rather than waiting for it
+    to disappear.
+</div>
+</section>
+
+<section id="cervical">
+<h2>9. Cervical Health</h2>
+
+<p>
+The cervix is the lower part of the uterus that connects to the vagina.
+Cervical health is important for reproductive wellbeing.
+</p>
+
+<h3>HPV and Cervical Cancer</h3>
+<p>
+Persistent infection with certain high-risk types of human
+papillomavirus (HPV) can cause cervical cell changes and,
+over time, cervical cancer.
+</p>
+
+<h3>Prevention</h3>
+<ul>
+<li>HPV vaccination according to local recommendations.</li>
+<li>Cervical screening according to age and national guidelines.</li>
+<li>Follow-up of abnormal screening results.</li>
+<li>Medical assessment of unusual bleeding or persistent symptoms.</li>
+</ul>
+
+<p>
+Screening may use an HPV test, a Pap test or another method
+depending on local guidelines and individual circumstances.
+</p>
+</section>
+
+<section id="menopause">
+<h2>10. Menopause and Perimenopause</h2>
+
+<p>
+Menopause is the stage of life when menstrual periods permanently
+stop because ovarian hormone production declines. It is generally
+confirmed after 12 consecutive months without a menstrual period,
+when there is no other explanation.
+</p>
+
+<p>
+Perimenopause is the transition leading up to menopause. During
+this time, periods may become irregular and symptoms can change.
+</p>
+
+<h3>Common Symptoms</h3>
+<ul>
+<li>Hot flashes and night sweats.</li>
+<li>Changes in menstrual patterns.</li>
+<li>Sleep difficulties.</li>
+<li>Mood changes.</li>
+<li>Vaginal dryness or discomfort.</li>
+<li>Changes in sexual desire.</li>
+<li>Changes in bone density over time.</li>
+</ul>
+
+<h3>Managing Menopause</h3>
+<ul>
+<li>Regular physical activity.</li>
+<li>Calcium-rich foods and adequate vitamin D.</li>
+<li>Sleep routines and stress management.</li>
+<li>Discussion of symptom treatments with a clinician.</li>
+<li>Assessment of bone and cardiovascular health when appropriate.</li>
+</ul>
+
+<div class="info-box">
+    Any bleeding after menopause should be assessed by a healthcare
+    professional, even if it occurs only once.
+</div>
+</section>
+
+<section id="hormones">
+<h2>11. Hormonal Health</h2>
+
+<p>
+Hormones are chemical messengers that influence many body functions,
+including menstruation, metabolism, fertility, mood and bone health.
+</p>
+
+<p>
+Important hormones in women's health include:
+</p>
+
+<ul>
+<li><strong>Estrogen:</strong> Supports reproductive health, bone health
+and several other body functions.</li>
+<li><strong>Progesterone:</strong> Helps regulate the menstrual cycle
+and supports pregnancy.</li>
+<li><strong>Follicle-stimulating hormone (FSH):</strong> Helps regulate
+ovarian follicle development.</li>
+<li><strong>Luteinizing hormone (LH):</strong> Plays a role in ovulation.</li>
+<li><strong>Prolactin:</strong> Helps regulate breast milk production.</li>
+<li><strong>Thyroid hormones:</strong> Influence metabolism and energy use.</li>
+<li><strong>Insulin:</strong> Regulates blood glucose levels.</li>
+</ul>
+
+<p>
+Hormonal symptoms can have many possible causes. Testing should be
+chosen according to the symptoms and clinical assessment rather
+than ordering every hormone test routinely.
+</p>
+</section>
+
+<section id="bone">
+<h2>12. Bone Health</h2>
+
+<p>
+Bone health is important throughout life. Bone density can decline
+with age, and the reduction in estrogen after menopause can
+accelerate bone loss in some people.
+</p>
+
+<h3>Supporting Healthy Bones</h3>
+<ul>
+<li>Consume calcium-rich foods.</li>
+<li>Maintain appropriate vitamin D levels.</li>
+<li>Perform suitable weight-bearing and resistance exercise.</li>
+<li>Avoid smoking.</li>
+<li>Limit alcohol consumption.</li>
+<li>Discuss bone-density testing when age and risk factors indicate it.</li>
+</ul>
+
+<p>
+Osteoporosis is a condition in which bones become weak and more
+likely to fracture. It may develop without noticeable symptoms
+until a fracture occurs.
+</p>
+</section>
+
+<section id="heart">
+<h2>13. Heart Health</h2>
+
+<p>
+Heart disease is an important health concern for women. Risk can
+be influenced by blood pressure, cholesterol, diabetes, smoking,
+physical activity, family history and pregnancy-related conditions.
+</p>
+
+<h3>Heart Attack Symptoms in Women</h3>
+<ul>
+<li>Chest discomfort, pressure or pain.</li>
+<li>Pain or discomfort in the arm, back, neck, jaw or stomach.</li>
+<li>Shortness of breath.</li>
+<li>Nausea or vomiting.</li>
+<li>Unusual fatigue or lightheadedness.</li>
+</ul>
+
+<div class="warning">
+    Heart attack symptoms can vary. Do not ignore new chest discomfort,
+    breathlessness or other concerning symptoms. Seek emergency
+    medical assistance immediately.
+</div>
+
+<h3>Prevention</h3>
+<ul>
+<li>Monitor blood pressure.</li>
+<li>Manage cholesterol and blood glucose.</li>
+<li>Stay physically active.</li>
+<li>Eat a balanced diet.</li>
+<li>Avoid smoking.</li>
+<li>Attend appropriate preventive health appointments.</li>
+</ul>
+</section>
+
+<section id="mental">
+<h2>14. Mental Health and Emotional Wellbeing</h2>
+
+<p>
+Mental health is an essential part of overall health. Hormonal
+transitions, stress, relationships, pregnancy, childbirth,
+menopause and life circumstances may influence emotional wellbeing.
+</p>
+
+<h3>Conditions That May Affect Women</h3>
+<ul>
+<li>Depression.</li>
+<li>Anxiety disorders.</li>
+<li>Premenstrual dysphoric disorder (PMDD).</li>
+<li>Perinatal and postpartum depression.</li>
+<li>Stress-related conditions.</li>
+<li>Eating disorders.</li>
+</ul>
+
+<h3>Supporting Mental Wellbeing</h3>
+<ul>
+<li>Maintain regular sleep habits.</li>
+<li>Stay connected with supportive people.</li>
+<li>Engage in enjoyable activities.</li>
+<li>Practice relaxation and stress-management techniques.</li>
+<li>Seek professional support when symptoms persist or interfere
+with everyday life.</li>
+</ul>
+
+<div class="warning">
+    If someone is at immediate risk of harming themselves or another
+    person, seek emergency help and stay with them if it is safe to do so.
+</div>
+</section>
+
+<section id="nutrition">
+<h2>15. Nutrition and Physical Activity</h2>
+
+<h3>Important Nutrients</h3>
+
+<table>
+<thead>
+<tr>
+<th>Nutrient</th>
+<th>Why It Matters</th>
+<th>Food Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Iron</td>
+<td>Supports haemoglobin and oxygen transport.</td>
+<td>Lentils, beans, leafy vegetables and meat.</td>
+</tr>
+<tr>
+<td>Calcium</td>
+<td>Supports bones and teeth.</td>
+<td>Milk, curd, fortified foods and calcium-set tofu.</td>
+</tr>
+<tr>
+<td>Vitamin D</td>
+<td>Helps the body absorb calcium.</td>
+<td>Fortified foods, eggs and selected fish.</td>
+</tr>
+<tr>
+<td>Folate</td>
+<td>Important for cell growth and early fetal development.</td>
+<td>Leafy vegetables, legumes and fortified foods.</td>
+</tr>
+<tr>
+<td>Vitamin B12</td>
+<td>Supports nerves and red blood cell production.</td>
+<td>Dairy, eggs, meat and fortified foods.</td>
+</tr>
+<tr>
+<td>Protein</td>
+<td>Supports muscles and tissue repair.</td>
+<td>Dal, beans, dairy, eggs, tofu, fish and meat.</td>
+</tr>
+</tbody>
+</table>
+
+<h3>Healthy Activity Habits</h3>
+<ul>
+<li>Choose regular movement that suits your ability and health.</li>
+<li>Include muscle-strengthening activity when appropriate.</li>
+<li>Break up long periods of sitting.</li>
+<li>Drink enough water.</li>
+<li>Prioritize adequate sleep.</li>
+<li>Avoid extreme diets and unprescribed supplements.</li>
+</ul>
+</section>
+
+<section id="screening">
+<h2>16. Health Tests and Preventive Screening</h2>
+
+<p>
+Preventive care can identify certain health problems before
+symptoms appear. The tests needed depend on age, health history,
+family history, pregnancy status and local guidelines.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Test or Screening</th>
+<th>Purpose</th>
+<th>When It May Be Considered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blood pressure</td>
+<td>Detects hypertension.</td>
+<td>Routine preventive care.</td>
+</tr>
+<tr>
+<td>Blood glucose or HbA1c</td>
+<td>Checks for diabetes or prediabetes.</td>
+<td>Based on age and risk factors.</td>
+</tr>
+<tr>
+<td>Lipid profile</td>
+<td>Assesses cholesterol and cardiovascular risk.</td>
+<td>According to age and risk.</td>
+</tr>
+<tr>
+<td>Cervical screening</td>
+<td>Looks for HPV or cervical cell changes.</td>
+<td>According to local age-based guidelines.</td>
+</tr>
+<tr>
+<td>Breast screening</td>
+<td>Assesses for signs of breast cancer.</td>
+<td>According to age and individual risk.</td>
+</tr>
+<tr>
+<td>Bone-density test</td>
+<td>Evaluates osteoporosis risk.</td>
+<td>According to age and risk factors.</td>
+</tr>
+<tr>
+<td>Complete blood count</td>
+<td>Can help identify anaemia and other blood abnormalities.</td>
+<td>When clinically appropriate.</td>
+</tr>
+</tbody>
+</table>
+
+<div class="info-box">
+    Screening intervals and eligibility differ between countries
+    and medical organizations. Ask a qualified healthcare professional
+    which tests are appropriate rather than following a universal
+    testing schedule.
+</div>
+</section>
+
+<section id="prevention">
+<h2>17. Prevention and Healthy Habits</h2>
+
+<ul>
+<li>Attend routine health check-ups.</li>
+<li>Keep recommended vaccinations up to date.</li>
+<li>Follow appropriate cervical and breast screening advice.</li>
+<li>Practice safer sex and seek STI testing when appropriate.</li>
+<li>Maintain a balanced diet.</li>
+<li>Stay physically active.</li>
+<li>Avoid tobacco and smoking.</li>
+<li>Limit alcohol consumption.</li>
+<li>Prioritize sleep and emotional wellbeing.</li>
+<li>Discuss persistent or unusual symptoms with a clinician.</li>
+</ul>
+</section>
+
+<section id="emergency">
+<h2>18. Warning Signs and Medical Emergencies</h2>
+
+<p>
+Some symptoms need urgent medical evaluation rather than a
+routine appointment.
+</p>
+
+<div class="warning">
+<h3>Seek emergency medical assistance for:</h3>
+<ul>
+<li>Severe chest pain or difficulty breathing.</li>
+<li>Sudden weakness, facial drooping or difficulty speaking.</li>
+<li>Severe or uncontrolled vaginal bleeding.</li>
+<li>Severe abdominal or pelvic pain, especially with possible pregnancy.</li>
+<li>Fainting, seizures or sudden confusion.</li>
+<li>Severe headache with visual changes during pregnancy or after childbirth.</li>
+<li>Heavy bleeding or severe pain during pregnancy.</li>
+<li>Signs of severe infection, such as fever with serious illness.</li>
+</ul>
+<p>
+In India, call <strong>112</strong> for emergency assistance.
+</p>
+</div>
+
+</section>
+
+<section id="faq">
+<h2>19. Frequently Asked Questions</h2>
+
+<h3>1. Are irregular periods always a sign of disease?</h3>
+<p>
+No. Cycles can vary due to age, puberty, stress, pregnancy,
+hormonal changes and other factors. Persistent or unusual changes
+should be discussed with a healthcare professional.
+</p>
+
+<h3>2. Is PCOS the same as PCOD?</h3>
+<p>
+The term PCOS is the widely used medical name for polycystic
+ovary syndrome. PCOD is commonly used informally in some regions.
+A healthcare professional can clarify the diagnosis and its
+implications.
+</p>
+
+<h3>3. Can someone with PCOS become pregnant?</h3>
+<p>
+Yes. Many people with PCOS become pregnant, sometimes with
+medical support. Treatment depends on individual circumstances.
+</p>
+
+<h3>4. Is severe period pain normal?</h3>
+<p>
+Some cramps are common, but severe pain that affects daily
+activities should not be dismissed. Conditions such as
+endometriosis may need investigation.
+</p>
+
+<h3>5. At what age does menopause occur?</h3>
+<p>
+Natural menopause commonly occurs between 45 and 55 years,
+but timing varies. Menopause before age 45, particularly
+before age 40, deserves medical assessment.
+</p>
+
+<h3>6. Does every breast lump mean cancer?</h3>
+<p>
+No. Many breast lumps are benign. However, every new or
+concerning lump should be evaluated by a healthcare professional.
+</p>
+
+<h3>7. Can women develop heart disease?</h3>
+<p>
+Yes. Heart disease affects women as well as men. Risk factors
+and symptoms can vary, so prevention and timely assessment
+are important.
+</p>
+
+<h3>8. Is mental health part of women's health?</h3>
+<p>
+Absolutely. Mental and physical health are closely connected.
+Emotional difficulties deserve care and support just like
+physical health concerns.
+</p>
+</section>
+
+<section id="references" class="references">
+<h2>20. Reliable Medical References</h2>
+
+<p>
+The following organizations provide trustworthy health information.
+</p>
+
+<ul>
+<li>
+<strong>World Health Organization (WHO):</strong>
+<a href="https://www.who.int/health-topics/women-s-health"
+target="_blank" rel="noopener noreferrer">
+Women's Health
+</a>
+</li>
+
+<li>
+<strong>National Health Mission, India:</strong>
+<a href="https://nhm.gov.in/"
+target="_blank" rel="noopener noreferrer">
+National Health Mission
+</a>
+</li>
+
+<li>
+<strong>Ministry of Health and Family Welfare, India:</strong>
+<a href="https://mohfw.gov.in/"
+target="_blank" rel="noopener noreferrer">
+Official Health Information
+</a>
+</li>
+
+<li>
+<strong>World Health Organization:</strong>
+<a href="https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome"
+target="_blank" rel="noopener noreferrer">
+Polycystic Ovary Syndrome
+</a>
+</li>
+
+<li>
+<strong>Office on Women's Health:</strong>
+<a href="https://womenshealth.gov/"
+target="_blank" rel="noopener noreferrer">
+Women's Health Information
+</a>
+</li>
+
+<li>
+<strong>National Cancer Institute:</strong>
+<a href="https://www.cancer.gov/types/breast"
+target="_blank" rel="noopener noreferrer">
+Breast Cancer Information
+</a>
+</li>
+
+<li>
+<strong>National Cancer Institute:</strong>
+<a href="https://www.cancer.gov/types/cervical"
+target="_blank" rel="noopener noreferrer">
+Cervical Cancer Information
+</a>
+</li>
+
+<li>
+<strong>National Institute of Child Health and Human Development:</strong>
+<a href="https://www.nichd.nih.gov/health/topics"
+target="_blank" rel="noopener noreferrer">
+Women's and Reproductive Health Topics
+</a>
+</li>
+</ul>
+</section>
+
+<div class="warning">
+    <strong>Medical Disclaimer:</strong>
+    This page is intended for general health education only.
+    It does not provide a personal diagnosis or replace a consultation
+    with a qualified healthcare professional. Medical recommendations
+    vary according to individual circumstances. Always seek appropriate
+    professional advice for personal health concerns.
+</div>
+
+</main>
+
+<footer>
+    <strong>SAATHI AI</strong>
+    <p>Knowledge, Awareness and Healthier Living.</p>
+    <p>Women's Health Education Page</p>
+</footer>
+
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let voices = [];
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(voice =>
+        voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const availableVoices = englishVoices.length
+        ? englishVoices
+        : voices;
+
+    availableVoices.forEach(voice => {
+        const option = document.createElement("option");
+        option.value = voices.indexOf(voice);
+        option.textContent = `${voice.name} (${voice.lang})`;
+        voiceSelect.appendChild(option);
+    });
+
+    const preferred = availableVoices.find(voice =>
+        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i.test(voice.name)
+    );
+
+    if (preferred) {
+        voiceSelect.value = String(voices.indexOf(preferred));
+    }
+}
+
+if (synth) {
+    populateVoices();
+    synth.onvoiceschanged = populateVoices;
+}
+
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container || container.dataset.highlightPrepared === "true") {
+        return;
+    }
+
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
+        }
+    }
+
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
+
+    textNodes.forEach(textNode => {
+        const fragment = document.createDocumentFragment();
+        const tokens = textNode.nodeValue.split(/(\s+)/);
+
+        tokens.forEach(token => {
+            if (!token) return;
+
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(document.createTextNode(token));
+                fullTextToSpeak += token;
+                offset += token.length;
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+    });
+
+    container.dataset.highlightPrepared = "true";
+}
+
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
+        currentHighlight = null;
+    }
+}
+
+function playAudio() {
+    if (!synth) {
+        alert("Text-to-speech is not supported in your browser.");
+        return;
+    }
+
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
+        synth.resume();
+        return;
+    }
+
+    synth.cancel();
+    clearHighlight();
+
+    if (!fullTextToSpeak.trim()) return;
+
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
+
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(word =>
+            event.charIndex >= word.start &&
+            event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
+            clearHighlight();
+
+            currentHighlight = match.element;
+            currentHighlight.classList.add("active-highlight");
+
+            currentHighlight.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+    };
+
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
+
+    synth.speak(utterance);
+}
+
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
+        synth.pause();
+    }
+}
+
+function stopAudio() {
+    if (synth) {
+        synth.cancel();
+    }
+
+    clearHighlight();
+}
+
+function changeSpeed() {
+    if (synth && synth.speaking) {
+        stopAudio();
+        playAudio();
+    }
+}
+
+window.addEventListener("beforeunload", () => {
+    if (synth) synth.cancel();
+});
+
+window.addEventListener("DOMContentLoaded", () => {
+    prepareWordsForHighlighting();
+});
+</script>
+
+</body>
+</html>

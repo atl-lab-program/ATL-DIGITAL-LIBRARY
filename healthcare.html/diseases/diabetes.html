@@ -1,148 +1,438 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Comprehensive Guide to Diabetes &amp; Complications</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 20px;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diabetes | Complete Guide - Saathi AI</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+<style>
+:root {
+    --ink: #18243a;
+    --muted: #53647c;
+    --red: #d83b52;
+    --red-dark: #a91f3a;
+    --line: #e4eaf2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 1180px;
+    margin: auto;
+    padding: 30px 22px;
+
+    /* PURPLE, BLUE AND PINK GRADIENT */
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+    background: white;
+    padding: clamp(22px, 4vw, 52px);
+    border: 1px solid #e8edf4;
+    border-radius: 26px;
+    box-shadow: 0 18px 60px rgba(29,47,78,.09);
+    animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 18px 0;
+    animation: fadeUp .7s ease both;
+}
+
+h2 {
+    color: var(--red-dark);
+    margin-top: 2.4em;
+    font-size: 1.65rem;
+}
+
+h3 {
+    color: #354d70;
+    margin-top: 1.7em;
+}
+
+p {
+    color: var(--muted);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.12);
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background .2s, transform .2s;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+    transform: translateY(-2px);
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+    position: sticky;
+    top: 12px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(14px);
+    border: 1px solid #e4eaf2;
+    padding: 13px 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(29,47,78,.08);
+    z-index: 100;
+    animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+    color: var(--ink);
+}
+
+.audio-bar button {
+    background: linear-gradient(135deg, var(--red), #f16a7d);
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .2s, box-shadow .2s;
+    box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+    background: #354d70;
+    box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+    background: #243852;
+}
+
+.audio-bar select {
+    padding: 8px;
+    border-radius: 9px;
+    border: 1px solid #d7e0eb;
+    background: white;
+    color: var(--ink);
+    max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+    border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+    background: #ffe47a;
+    color: #172238;
+    box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 22px 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #f0f5fb;
+    color: #253c59;
+}
+
+tr:last-child td {
+    border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+    border-right: 0;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #fff8fa;
+}
+
+li {
+    margin: 4px 0;
+}
+
+a {
+    color: #a91f3a;
+}
+
+a:hover {
+    color: #d83b52;
+}
+
+/* MEDICAL DISCLAIMER */
+.note {
+    background: linear-gradient(135deg, #fff6e5, #fff0f2);
+    border-left: 5px solid #f0a33a;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 0 14px 14px 0;
+    color: #674c2c;
+}
+
+.note p {
+    color: #674c2c;
+    margin-bottom: 0;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
     }
-    h1, h2, h3 {
-      color: #b71c1c;
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    body {
+        padding: 12px;
     }
 
-    /* Audio Controls Styling */
+    #readable-content {
+        padding: 20px 16px;
+        border-radius: 18px;
+    }
+
     .audio-bar {
-      position: sticky;
-      top: 10px;
-      background: #f8f9fa;
-      border: 1px solid #ddd;
-      padding: 12px 16px;
-      border-radius: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-      z-index: 100;
+        position: static;
     }
-    .audio-bar button {
-      background-color: #b71c1c;
-      color: white;
-      border: none;
-      padding: 8px 14px;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 14px;
-      font-weight: bold;
+
+    h1 {
+        font-size: 2rem;
     }
-    .audio-bar button:hover {
-      background-color: #8e0000;
-    }
-    .audio-bar button.secondary {
-      background-color: #555;
-    }
-    .audio-bar button.secondary:hover {
-      background-color: #333;
-    }
-    .audio-bar select {
-      padding: 7px;
-      border-radius: 5px;
-      border: 1px solid #ccc;
-      max-width: 200px;
-    }
-    /* Highlight Styling for Active Word */
-    .spoken-word {
-      border-radius: 3px;
-      transition: background-color 0.1s ease;
-    }
-    .spoken-word.active-highlight {
-      background-color: #ffeb3b;
-      color: #000;
-      box-shadow: 0 0 0 2px #ffeb3b;
-    }
+
     table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
+        min-width: 650px;
     }
-    th, td {
-      border: 1px solid #ccc;
-      padding: 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background-color: #f4f4f4;
-    }
-    ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .note {
-      background-color: #fff3cd;
-      border-left: 4px solid #ffc107;
-      padding: 12px;
-      margin: 20px 0;
-    }
-  </style>
+}
+</style>
 </head>
+
 <body>
 
-  <!-- Audio Reader Control Bar -->
-  <div class="audio-bar">
-    <span><strong>Listen to Page:</strong></span>
-    <button onclick="playAudio()">▶ Read Aloud</button>
-    <button class="secondary" onclick="pauseAudio()">⏸ Pause</button>
-    <button class="secondary" onclick="stopAudio()">⏹ Stop</button>
-    
+<!-- NAVIGATION -->
+<nav class="site-nav">
+    <a href="./index.html">Home</a>
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+    <strong>Listen to Page:</strong>
+
+    <button type="button" onclick="playAudio()">
+        ▶ Read Aloud
+    </button>
+
+    <button type="button" class="secondary" onclick="pauseAudio()">
+        ⏸ Pause
+    </button>
+
+    <button type="button" class="secondary" onclick="stopAudio()">
+        ⏹ Stop
+    </button>
+
     <label for="voiceSelect">Voice:</label>
     <select id="voiceSelect"></select>
 
     <label for="rate">Speed:</label>
     <select id="rate" onchange="changeSpeed()">
-      <option value="0.8">0.8x</option>
-      <option value="1" selected>1.0x (Normal)</option>
-      <option value="1.25">1.25x</option>
-      <option value="1.5">1.5x</option>
+        <option value="0.8">0.8x</option>
+        <option value="1" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
     </select>
-  </div>
+</div>
 
-  <main id="readable-content">
+<!-- MAIN CONTENT -->
+<main id="readable-content">
+
     <h1>Diabetes: Categories, Symptoms &amp; Age of Onset</h1>
-    <p>Diabetes mellitus is a chronic metabolic condition characterized by consistently high blood sugar (glucose) levels. It occurs when the body either does not produce enough insulin—a hormone made by the pancreas that lets glucose enter cells for energy—or cannot effectively use the insulin it produces.</p>
 
-    <h2>Main Types Of Diabetes</h2>
-    <p><strong>• Type 1 Diabetes:</strong> An autoimmune reaction where the body mistakenly attacks and destroys insulin-producing beta cells in the pancreas. It usually develops in children, teens, or young adults, though it can appear at any age. People with Type 1 diabetes must take insulin every day to survive.</p>
-    <p><strong>• Type 2 Diabetes:</strong> The most common form (accounting for roughly 90–95% of cases). The body becomes resistant to insulin, and over time, the pancreas cannot make enough insulin to keep blood sugar at normal levels. It is strongly linked to genetics, excess body weight, and physical inactivity, and is increasingly seen in younger adults as well as older populations.</p>
-    <p><strong>• Gestational Diabetes:</strong> Develops during pregnancy in women who did not previously have diabetes. Hormonal changes block insulin's action. While it usually resolves after childbirth, both the mother and child face a higher risk of developing Type 2 diabetes later in life.</p>
-    <p><strong>• Prediabetes:</strong> A warning stage where blood sugar levels are higher than normal, but not yet high enough for a Type 2 diabetes diagnosis. Lifestyle changes at this stage can often prevent or delay progression.</p>
+    <p>
+        Diabetes mellitus is a chronic metabolic condition characterized
+        by consistently high blood sugar (glucose) levels. It occurs when
+        the body either does not produce enough insulin—a hormone made by
+        the pancreas that lets glucose enter cells for energy—or cannot
+        effectively use the insulin it produces.
+    </p>
+
     <hr>
 
-    <h2><strong>Common Symptoms</strong></h2>
-    <p>Symptoms often develop rapidly in Type 1 diabetes, whereas in Type 2 they may appear gradually or go unnoticed for years:</p>
-    <p>• Increased thirst (polydipsia) and frequent urination (polyuria)</p>
-    <p>• Unexplained weight loss (more common in Type 1)</p>
-    <p>• Increased hunger (polyphagia)</p>
-    <p>• Persistent fatigue and weakness</p>
-    <p>• Blurred vision</p>
-    <p>• Slow-healing cuts, sores, or frequent infections (such as skin or yeast infections)</p>
-    <p>• Tingling, numbness, or pain in the hands or feet (more common in Type 2)</p>
+    <h2>Main Types Of Diabetes</h2>
 
-    <h2><strong>Diagnosis &amp; Key Blood Tests</strong></h2>
+    <p>
+        <strong>• Type 1 Diabetes:</strong>
+        An autoimmune reaction where the body mistakenly attacks and
+        destroys insulin-producing beta cells in the pancreas. It usually
+        develops in children, teens, or young adults, though it can appear
+        at any age. People with Type 1 diabetes must take insulin every
+        day to survive.
+    </p>
+
+    <p>
+        <strong>• Type 2 Diabetes:</strong>
+        The most common form (accounting for roughly 90–95% of cases).
+        The body becomes resistant to insulin, and over time, the pancreas
+        cannot make enough insulin to keep blood sugar at normal levels.
+        It is strongly linked to genetics, excess body weight, and
+        physical inactivity, and is increasingly seen in younger adults
+        as well as older populations.
+    </p>
+
+    <p>
+        <strong>• Gestational Diabetes:</strong>
+        Develops during pregnancy in women who did not previously have
+        diabetes. Hormonal changes block insulin's action. While it
+        usually resolves after childbirth, both the mother and child
+        face a higher risk of developing Type 2 diabetes later in life.
+    </p>
+
+    <p>
+        <strong>• Prediabetes:</strong>
+        A warning stage where blood sugar levels are higher than normal,
+        but not yet high enough for a Type 2 diabetes diagnosis.
+        Lifestyle changes at this stage can often prevent or delay
+        progression.
+    </p>
+
+    <hr>
+
+    <h2>Common Symptoms</h2>
+
+    <p>
+        Symptoms often develop rapidly in Type 1 diabetes, whereas in
+        Type 2 they may appear gradually or go unnoticed for years:
+    </p>
+
+    <ul>
+        <li>Increased thirst (polydipsia) and frequent urination (polyuria)</li>
+        <li>Unexplained weight loss (more common in Type 1)</li>
+        <li>Increased hunger (polyphagia)</li>
+        <li>Persistent fatigue and weakness</li>
+        <li>Blurred vision</li>
+        <li>Slow-healing cuts, sores, or frequent infections (such as skin or yeast infections)</li>
+        <li>Tingling, numbness, or pain in the hands or feet (more common in Type 2)</li>
+    </ul>
+
+    <hr>
+
+    <h2>Diagnosis &amp; Key Blood Tests</h2>
+
+    <p>
+        Diabetes is diagnosed using blood tests. The following are
+        commonly used diagnostic thresholds for non-pregnant adults.
+        A healthcare professional may need to repeat a test to confirm
+        the diagnosis if there are no clear symptoms.
+    </p>
+
+    <div class="table-wrapper">
     <table>
       <thead>
         <tr>
           <th>Test</th>
           <th>Normal</th>
-          <th>Pre Diabetes</th>
+          <th>Prediabetes</th>
           <th>Diabetes</th>
         </tr>
       </thead>
@@ -160,214 +450,382 @@
           <td>126 mg/dL or higher</td>
         </tr>
         <tr>
-          <td>Oral Glucose Tolerance Test (2-hr)</td>
+          <td>Oral Glucose Tolerance Test (2-hour)</td>
           <td>Below 140 mg/dL</td>
           <td>140 – 199 mg/dL</td>
           <td>200 mg/dL or higher</td>
         </tr>
       </tbody>
     </table>
+    </div>
+
+    <p>
+        These thresholds are general diagnostic guidelines. Pregnancy,
+        certain medical conditions and laboratory methods can affect
+        which tests are appropriate.
+    </p>
 
     <hr>
 
     <h2>Potential Long-Term Complications</h2>
-    <p>If blood sugar remains elevated over many years, it can damage blood vessels and nerves throughout the body, leading to:</p>
+
+    <p>
+        If blood sugar remains elevated over many years, it can damage
+        blood vessels and nerves throughout the body, leading to:
+    </p>
+
     <ul>
-      <li><strong>Cardiovascular disease:</strong> Increased risk of heart attack, stroke, and high blood pressure.</li>
-      <li><strong>Neuropathy (Nerve damage):</strong> Numbness, tingling, or burning pain, typically starting in the toes and feet.</li>
-      <li><strong>Nephropathy (Kidney damage):</strong> Can progress to chronic kidney disease or kidney failure.</li>
-      <li><strong>Retinopathy (Eye damage):</strong> Damage to blood vessels in the retina that can lead to vision loss or blindness.</li>
-      <li><strong>Foot complications:</strong> Poor circulation combined with nerve damage increases the risk of ulcers and serious infections.</li>
+      <li>
+        <strong>Cardiovascular disease:</strong>
+        Increased risk of heart attack, stroke, and high blood pressure.
+      </li>
+      <li>
+        <strong>Neuropathy (Nerve damage):</strong>
+        Numbness, tingling, or burning pain, typically starting in the
+        toes and feet.
+      </li>
+      <li>
+        <strong>Nephropathy (Kidney damage):</strong>
+        Can progress to chronic kidney disease or kidney failure.
+      </li>
+      <li>
+        <strong>Retinopathy (Eye damage):</strong>
+        Damage to blood vessels in the retina that can lead to vision
+        loss or blindness.
+      </li>
+      <li>
+        <strong>Foot complications:</strong>
+        Poor circulation combined with nerve damage increases the risk
+        of ulcers and serious infections.
+      </li>
     </ul>
-  </main>
 
-  <script>
-    const synth = window.speechSynthesis;
-    let utterance;
-    let wordMap = [];
-    let fullTextToSpeak = "";
-    let currentHighlight = null;
-    let voices = [];
+    <hr>
 
-    function populateVoices() {
-      if (!synth) return;
-      voices = synth.getVoices();
-      const voiceSelect = document.getElementById('voiceSelect');
-      voiceSelect.innerHTML = '';
+    <h2>Prevention &amp; Everyday Management</h2>
 
-      const englishVoices = voices.filter(v => v.lang.startsWith('en'));
-      const voicesToList = englishVoices.length > 0 ? englishVoices : voices;
+    <p>
+        Type 1 diabetes cannot currently be prevented through lifestyle
+        changes. However, healthy habits can help reduce the risk of
+        Type 2 diabetes and support people living with any type of
+        diabetes.
+    </p>
 
-      voicesToList.forEach((voice) => {
-        const option = document.createElement('option');
+    <ul>
+        <li>Choose balanced meals with vegetables, fibre-rich foods and appropriate portions.</li>
+        <li>Be physically active regularly, according to your abilities.</li>
+        <li>Attend recommended blood glucose and HbA1c check-ups.</li>
+        <li>Take prescribed medicines and insulin as directed.</li>
+        <li>Check your feet regularly and seek care for wounds or infections.</li>
+        <li>Attend recommended eye and kidney examinations.</li>
+        <li>Avoid smoking and seek support to stop if needed.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Warning Signs That Need Urgent Medical Attention</h2>
+
+    <p>
+        Diabetes can sometimes cause serious emergencies. Seek urgent
+        medical care if someone with diabetes experiences:
+    </p>
+
+    <ul>
+        <li>Vomiting, abdominal pain, deep or rapid breathing, or fruity-smelling breath.</li>
+        <li>Severe dehydration, extreme weakness or unusual drowsiness.</li>
+        <li>Confusion, seizures or unconsciousness.</li>
+        <li>Very low blood sugar with inability to swallow safely.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Primary Reference Sources</h2>
+
+    <ul>
+        <li>
+            <strong>World Health Organization (WHO):</strong>
+            <a href="https://www.who.int/health-topics/diabetes"
+               target="_blank" rel="noopener noreferrer">
+                WHO Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>International Diabetes Federation (IDF):</strong>
+            <a href="https://idf.org/"
+               target="_blank" rel="noopener noreferrer">
+                IDF Official Website
+            </a>
+        </li>
+
+        <li>
+            <strong>American Diabetes Association (ADA):</strong>
+            <a href="https://diabetes.org/"
+               target="_blank" rel="noopener noreferrer">
+                ADA Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK):</strong>
+            <a href="https://www.niddk.nih.gov/health-information/diabetes"
+               target="_blank" rel="noopener noreferrer">
+                NIDDK Diabetes Information
+            </a>
+        </li>
+
+        <li>
+            <strong>Ministry of Health and Family Welfare, India:</strong>
+            <a href="https://mohfw.gov.in/"
+               target="_blank" rel="noopener noreferrer">
+                MoHFW Official Website
+            </a>
+        </li>
+    </ul>
+
+    <hr>
+
+    <div class="note">
+        <strong>Medical Disclaimer:</strong>
+        <p>
+            This page is for educational purposes only. It does not
+            replace professional medical advice, diagnosis or treatment.
+            Blood glucose results must be interpreted by a qualified
+            healthcare professional. Never start, stop or change insulin
+            or other diabetes medicines without medical guidance.
+            Seek emergency care for signs of diabetic ketoacidosis,
+            severe hypoglycaemia or other serious complications.
+        </p>
+    </div>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+/* LOAD AVAILABLE VOICES */
+function populateVoices() {
+    if (!synth) return;
+
+    voices = synth.getVoices();
+
+    const voiceSelect = document.getElementById("voiceSelect");
+    voiceSelect.innerHTML = "";
+
+    const englishVoices = voices.filter(
+        voice => voice.lang.toLowerCase().startsWith("en")
+    );
+
+    const list = englishVoices.length ? englishVoices : voices;
+
+    list.forEach(voice => {
+        const option = document.createElement("option");
         option.value = voices.indexOf(voice);
         option.textContent = `${voice.name} (${voice.lang})`;
-
-        const nameLower = voice.name.toLowerCase();
-        if (
-          nameLower.includes('female') || 
-          nameLower.includes('woman') || 
-          nameLower.includes('samantha') || 
-          nameLower.includes('victoria') || 
-          nameLower.includes('aria') || 
-          nameLower.includes('jenny') || 
-          nameLower.includes('zira') ||
-          nameLower.includes('karen') ||
-          nameLower.includes('tessa')
-        ) {
-          option.selected = true;
-        }
-
         voiceSelect.appendChild(option);
-      });
-    }
+    });
 
-    if (synth) {
-      populateVoices();
-      if (synth.onvoiceschanged !== undefined) {
+    const preferred = list.find(voice =>
+        /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i
+        .test(voice.name)
+    );
+
+    if (preferred) {
+        voiceSelect.value = String(voices.indexOf(preferred));
+    }
+}
+
+if (synth) {
+    populateVoices();
+
+    if (typeof synth.onvoiceschanged !== "undefined") {
         synth.onvoiceschanged = populateVoices;
-      }
+    }
+}
+
+/* PREPARE WORDS FOR HIGHLIGHTING */
+function prepareWordsForHighlighting() {
+    const container = document.getElementById("readable-content");
+
+    if (!container ||
+        container.dataset.highlightPrepared === "true") {
+        return;
     }
 
-    function prepareWordsForHighlighting() {
-      const container = document.getElementById('readable-content');
-      if (!container) return;
-      
-      const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
-      const textNodes = [];
-      let node;
+    const walker = document.createTreeWalker(
+        container,
+        NodeFilter.SHOW_TEXT
+    );
 
-      while ((node = walker.nextNode())) {
-        if (node.nodeValue.trim().length > 0) {
-          textNodes.push(node);
+    const textNodes = [];
+    let node;
+
+    while ((node = walker.nextNode())) {
+        if (node.nodeValue.trim()) {
+            textNodes.push(node);
         }
-      }
+    }
 
-      let charIndex = 0;
+    let offset = 0;
+    wordMap = [];
+    fullTextToSpeak = "";
 
-      textNodes.forEach((textNode) => {
+    textNodes.forEach(textNode => {
         const fragment = document.createDocumentFragment();
         const tokens = textNode.nodeValue.split(/(\s+)/);
 
-        tokens.forEach((token) => {
-          if (token.trim().length > 0) {
-            const span = document.createElement('span');
-            span.textContent = token;
-            span.className = 'spoken-word';
-            fragment.appendChild(span);
+        tokens.forEach(token => {
+            if (!token) return;
 
-            wordMap.push({
-              start: charIndex,
-              end: charIndex + token.length,
-              element: span
-            });
+            if (/^\s+$/.test(token)) {
+                fragment.appendChild(
+                    document.createTextNode(token)
+                );
 
-            fullTextToSpeak += token;
-            charIndex += token.length;
-          } else if (token.length > 0) {
-            fragment.appendChild(document.createTextNode(token));
-            fullTextToSpeak += " ";
-            charIndex += 1;
-          }
+                fullTextToSpeak += token;
+                offset += token.length;
+
+            } else {
+                const span = document.createElement("span");
+
+                span.textContent = token;
+                span.className = "spoken-word";
+
+                fragment.appendChild(span);
+
+                wordMap.push({
+                    start: offset,
+                    end: offset + token.length,
+                    element: span
+                });
+
+                fullTextToSpeak += token;
+                offset += token.length;
+            }
         });
 
-        fullTextToSpeak += " ";
-        charIndex += 1;
-
         textNode.parentNode.replaceChild(fragment, textNode);
-      });
-    }
+    });
 
-    window.addEventListener('DOMContentLoaded', prepareWordsForHighlighting);
+    container.dataset.highlightPrepared = "true";
+}
 
-    function clearHighlight() {
-      if (currentHighlight) {
-        currentHighlight.classList.remove('active-highlight');
+/* CLEAR ACTIVE WORD */
+function clearHighlight() {
+    if (currentHighlight) {
+        currentHighlight.classList.remove("active-highlight");
         currentHighlight = null;
-      }
     }
+}
 
-    function playAudio() {
-      if (!synth) {
+/* PLAY AUDIO */
+function playAudio() {
+    if (!synth) {
         alert("Text-to-speech is not supported in your browser.");
         return;
-      }
+    }
 
-      if (synth.paused) {
+    prepareWordsForHighlighting();
+
+    if (synth.paused) {
         synth.resume();
         return;
-      }
+    }
 
-      synth.cancel();
-      clearHighlight();
+    synth.cancel();
+    clearHighlight();
 
-      if (!fullTextToSpeak) {
+    if (!fullTextToSpeak.trim()) {
         alert("No text found to read.");
         return;
-      }
+    }
 
-      utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
-      utterance.rate = parseFloat(document.getElementById('rate').value) || 1;
-      utterance.lang = 'en-US';
+    utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
 
-      const voiceSelect = document.getElementById('voiceSelect');
-      const selectedVoiceIndex = voiceSelect.value;
-      if (selectedVoiceIndex !== "" && voices[selectedVoiceIndex]) {
-        utterance.voice = voices[selectedVoiceIndex];
-      }
+    utterance.rate =
+        Number(document.getElementById("rate").value) || 1;
 
-      utterance.onboundary = function(event) {
-        if (event.name === 'word') {
-          const idx = event.charIndex;
-          const match = wordMap.find(w => idx >= w.start && idx < w.end);
+    utterance.lang = "en-US";
 
-          if (match && match.element !== currentHighlight) {
+    const selectedVoice =
+        document.getElementById("voiceSelect").value;
+
+    if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+        utterance.voice = voices[Number(selectedVoice)];
+        utterance.lang = utterance.voice.lang;
+    }
+
+    utterance.onboundary = event => {
+        if (event.name !== "word") return;
+
+        const match = wordMap.find(
+            word =>
+                event.charIndex >= word.start &&
+                event.charIndex < word.end
+        );
+
+        if (match && match.element !== currentHighlight) {
             clearHighlight();
+
             currentHighlight = match.element;
-            currentHighlight.classList.add('active-highlight');
+            currentHighlight.classList.add("active-highlight");
 
             currentHighlight.scrollIntoView({
-              behavior: 'smooth',
-              block: 'center'
+                behavior: "smooth",
+                block: "center"
             });
-          }
         }
-      };
+    };
 
-      utterance.onend = clearHighlight;
-      utterance.onerror = function(event) {
-        console.error("Speech synthesis error:", event);
-        clearHighlight();
-      };
+    utterance.onend = clearHighlight;
+    utterance.onerror = clearHighlight;
 
-      setTimeout(() => {
-        synth.speak(utterance);
-      }, 50);
-    }
+    synth.speak(utterance);
+}
 
-    function pauseAudio() {
-      if (synth && synth.speaking && !synth.paused) {
+/* PAUSE AUDIO */
+function pauseAudio() {
+    if (synth && synth.speaking && !synth.paused) {
         synth.pause();
-      }
     }
+}
 
-    function stopAudio() {
-      if (synth) {
+/* STOP AUDIO */
+function stopAudio() {
+    if (synth) {
         synth.cancel();
-        clearHighlight();
-      }
     }
 
-    function changeSpeed() {
-      if (synth && synth.speaking) {
+    clearHighlight();
+}
+
+/* CHANGE READING SPEED */
+function changeSpeed() {
+    if (synth && synth.speaking) {
         stopAudio();
         playAudio();
-      }
     }
+}
 
-    window.onbeforeunload = function() {
-      if (synth) synth.cancel();
-    };
-  </script>
+/* STOP AUDIO WHEN LEAVING PAGE */
+window.addEventListener("beforeunload", () => {
+    if (synth) {
+        synth.cancel();
+    }
+});
+
+/* PREPARE TEXT WHEN PAGE LOADS */
+window.addEventListener(
+    "DOMContentLoaded",
+    prepareWordsForHighlighting
+);
+</script>
+
 </body>
 </html>

@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heart Diseases | Complete Guide - Saathi AI</title>
+
+<link rel="icon" type="image/png" href="./Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+<style>
+:root {
+  --ink: #18243a;
+  --muted: #53647c;
+  --red: #d83b52;
+  --red-dark: #a91f3a;
+  --line: #e4eaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  max-width: 1180px;
+  margin: auto;
+  padding: 30px 22px;
+    background: linear-gradient(
+        180deg,
+        #d9b8ff 0%,
+        #94bbec 50%,
+        #ffd9d9 100%
+    );
+    background-attachment: fixed;
+}
+
+/* NAVIGATION */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 22px;
+  padding: 14px;
+  background: rgba(255,255,255,.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 22px rgba(29,47,78,.06);
+}
+
+.site-nav a {
+  color: #a91f3a;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background .2s, transform .2s;
+}
+
+.site-nav a:hover {
+  background: #fff0f2;
+  transform: translateY(-2px);
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+  position: sticky;
+  top: 12px;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid #e4eaf2;
+  padding: 13px 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 25px rgba(29,47,78,.08);
+  z-index: 100;
+}
+
+.audio-bar strong {
+  color: var(--ink);
+}
+
+.audio-bar button {
+  background: linear-gradient(135deg, var(--red), #f16a7d);
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+  background: #354d70;
+  box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+  background: #243852;
+}
+
+.audio-bar select {
+  padding: 8px;
+  border-radius: 9px;
+  border: 1px solid #d7e0eb;
+  background: white;
+  color: var(--ink);
+  max-width: 220px;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+  background: white;
+  padding: clamp(22px, 4vw, 52px);
+  border: 1px solid #e8edf4;
+  border-radius: 26px;
+  box-shadow: 0 18px 60px rgba(29,47,78,.09);
+  animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  margin: 18px 0;
+}
+
+h1::before {
+  content: "♥ ";
+  color: var(--red);
+}
+
+h2 {
+  color: var(--red-dark);
+  margin-top: 2.4em;
+  font-size: 1.65rem;
+}
+
+h3 {
+  color: #354d70;
+  margin-top: 1.7em;
+}
+
+p {
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 40px 0;
+}
+
+/* TABLE DESIGN */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0;
+  border-radius: 16px;
+}
+
+table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  padding: 15px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f0f5fb;
+  color: #253c59;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+  border-right: 0;
+}
+
+tbody tr {
+  transition: background .2s;
+}
+
+tbody tr:hover {
+  background: #fff8fa;
+}
+
+td ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+main > ul {
+  padding-left: 24px;
+}
+
+main > ul li::marker {
+  color: var(--red);
+}
+
+/* MEDICAL DISCLAIMER */
+.note {
+  background: linear-gradient(135deg, #fff6e5, #fff0f2);
+  border-left: 5px solid #f0a33a;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+  color: #674c2c;
+}
+
+.emergency-note {
+  background: #fff0f0;
+  border-left: 5px solid #c62828;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+  color: #7f1d1d;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+  border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+  background: #ffe47a;
+  color: #172238;
+  box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+  body {
+    padding: 12px;
+  }
+
+  #readable-content {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  .audio-bar {
+    position: static;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="site-nav">
+  <a href="./index.html">Home</a>
+  <a href="./cillnesses.html">Acute & Chronic</a>
+  <a href="./diabetes.html">Diabetes</a>
+  <a href="./heart-diseases.html">Heart Diseases</a>
+  <a href="./kdiseases.html">Kidney Diseases</a>
+  <a href="./stroke.html">Stroke</a>
+  <a href="./mwellness.html">Mental Wellness</a>
+  <a href="./womens-health.html">Women's Health</a>
+  <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+  <strong>Listen to Page:</strong>
+
+  <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+
+  <button type="button" class="secondary" onclick="pauseAudio()">
+    ⏸ Pause
+  </button>
+
+  <button type="button" class="secondary" onclick="stopAudio()">
+    ⏹ Stop
+  </button>
+
+  <label for="voiceSelect">Voice:</label>
+  <select id="voiceSelect"></select>
+
+  <label for="rate">Speed:</label>
+  <select id="rate" onchange="changeSpeed()">
+    <option value="0.8">0.8x</option>
+    <option value="1" selected>1.0x (Normal)</option>
+    <option value="1.25">1.25x</option>
+    <option value="1.5">1.5x</option>
+  </select>
+</div>
+
+<!-- MAIN CONTENT -->
+<main id="readable-content">
+
+<h1>Heart Diseases: Categories, Symptoms & Age of Onset</h1>
+
+<p>
+Because "heart disease" is an umbrella term encompassing many
+structural, electrical, vascular, and inflammatory conditions,
+medical organizations categorize them into major clinical groups.
+</p>
+
+<h2>Major Categories of Heart Disease</h2>
+
+<div class="table-wrapper">
+<table>
+<thead>
+<tr>
+<th>Heart Disease Category</th>
+<th>Specific Conditions Included</th>
+<th>Common Symptoms</th>
+<th>Typical Age of Onset</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>
+<strong>1. Coronary Artery Disease (CAD)</strong><br>
+<em>(Blockage or narrowing of arteries supplying the heart)</em>
+</td>
+
+<td>
+<ul>
+<li>Atherosclerosis (plaque buildup)</li>
+<li>Angina</li>
+<li>Myocardial infarction (heart attack)</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Chest pain, pressure, tightness, or squeezing</li>
+<li>Pain radiating to neck, jaw, back, stomach, or arms</li>
+<li>Shortness of breath</li>
+<li>Cold sweats, nausea, or lightheadedness</li>
+<li>Unusual fatigue</li>
+</ul>
+</td>
+
+<td>
+<strong>Risk increases with age</strong><br>
+Often becomes more common in midlife and later adulthood,
+but may occur earlier.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>2. Heart Arrhythmias</strong><br>
+<em>(Electrical system malfunctions causing irregular heartbeats)</em>
+</td>
+
+<td>
+<ul>
+<li>Atrial Fibrillation (AFib)</li>
+<li>Supraventricular Tachycardia (SVT)</li>
+<li>Ventricular Tachycardia / Fibrillation</li>
+<li>Bradycardia (slow heart rate)</li>
+<li>Long QT Syndrome</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Fluttering, racing, or pounding in the chest (palpitations)</li>
+<li>Slow or skipped heartbeats</li>
+<li>Dizziness or lightheadedness</li>
+<li>Fainting or near-fainting</li>
+<li>Shortness of breath and chest discomfort</li>
+</ul>
+</td>
+
+<td>
+<strong>Any age</strong>, depending on type:<br>
+Inherited/SVT: childhood to adulthood;
+AFib and some age-related arrhythmias become
+more common in older adults.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>3. Heart Failure</strong><br>
+<em>(Heart muscle becomes too weak or stiff to pump blood efficiently)</em>
+</td>
+
+<td>
+<ul>
+<li>Systolic Heart Failure (HFrEF)</li>
+<li>Diastolic Heart Failure (HFpEF)</li>
+<li>Left-sided or right-sided heart failure</li>
+<li>Congestive Heart Failure (CHF)</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Shortness of breath during activity or when lying flat</li>
+<li>Waking up breathless at night</li>
+<li>Swelling (edema) in feet, ankles, legs, or abdomen</li>
+<li>Persistent cough</li>
+<li>Rapid weight gain due to fluid retention and fatigue</li>
+</ul>
+</td>
+
+<td>
+<strong>More common in older adults</strong><br>
+It can develop at any age, depending on the underlying cause.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>4. Heart Valve Disease</strong><br>
+<em>(Valves narrow, leak, or fail to close properly)</em>
+</td>
+
+<td>
+<ul>
+<li>Aortic Stenosis</li>
+<li>Mitral Valve Prolapse (MVP)</li>
+<li>Mitral Regurgitation</li>
+<li>Tricuspid or Pulmonary Valve Disease</li>
+<li>Rheumatic Heart Disease</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Heart murmur</li>
+<li>Shortness of breath, especially with exertion</li>
+<li>Swollen ankles and feet</li>
+<li>Fatigue and weakness</li>
+<li>Dizziness or fainting</li>
+<li>Irregular heartbeat</li>
+</ul>
+</td>
+
+<td>
+<strong>Any age</strong><br>
+Congenital cases may present early;
+degenerative valve disease is more common in older adults.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>5. Cardiomyopathy</strong><br>
+<em>(Diseases of the heart muscle—thickening, stiffening, or enlargement)</em>
+</td>
+
+<td>
+<ul>
+<li>Dilated Cardiomyopathy</li>
+<li>Hypertrophic Cardiomyopathy (HCM)</li>
+<li>Restrictive Cardiomyopathy</li>
+<li>Arrhythmogenic Right Ventricular Cardiomyopathy</li>
+<li>Takotsubo Syndrome</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Breathlessness at rest or with exertion</li>
+<li>Swelling in legs, ankles, and feet</li>
+<li>Abdominal bloating due to fluid</li>
+<li>Fainting during exercise</li>
+<li>Chest pressure and rapid or fluttering heartbeats</li>
+</ul>
+</td>
+
+<td>
+<strong>Any age</strong><br>
+Some inherited forms are identified in teens or young adults;
+other types develop later.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>6. Congenital Heart Defects</strong><br>
+<em>(Structural abnormalities present at birth)</em>
+</td>
+
+<td>
+<ul>
+<li>Atrial or Ventricular Septal Defects</li>
+<li>Tetralogy of Fallot</li>
+<li>Coarctation of the Aorta</li>
+<li>Patent Ductus Arteriosus (PDA)</li>
+<li>Hypoplastic Left Heart Syndrome</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>In infants: bluish skin or lips (cyanosis), rapid breathing, poor feeding, slow weight gain</li>
+<li>In older children/adults: tiring easily, shortness of breath, swelling</li>
+</ul>
+</td>
+
+<td>
+<strong>Present at birth</strong><br>
+Some defects are diagnosed in infancy;
+milder ones may not be detected until adulthood.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>7. Carditis (Heart Inflammation or Infection)</strong><br>
+<em>(Inflammation involving heart tissues, sometimes associated with infection)</em>
+</td>
+
+<td>
+<ul>
+<li>Pericarditis (outer sac inflammation)</li>
+<li>Myocarditis (heart muscle inflammation)</li>
+<li>Endocarditis (inner lining or valve infection)</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Chest pain</li>
+<li>Fever or chills, especially with infection</li>
+<li>Flu-like aches and fatigue</li>
+<li>Shortness of breath and rapid heartbeat</li>
+<li>Sometimes a new heart murmur</li>
+</ul>
+</td>
+
+<td>
+<strong>Any age</strong><br>
+Onset varies with cause and individual risk factors.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>8. Vascular and Aortic Conditions</strong><br>
+<em>(Conditions affecting major blood vessels connected to the heart or circulation)</em>
+</td>
+
+<td>
+<ul>
+<li>Thoracic or Abdominal Aortic Aneurysm</li>
+<li>Aortic Dissection</li>
+<li>Pulmonary Hypertension</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Sudden severe tearing or ripping pain in chest or upper back (aortic dissection)</li>
+<li>Sometimes hoarseness, difficulty swallowing, or cough</li>
+<li>Shortness of breath, fatigue, or dizziness (may occur with pulmonary hypertension)</li>
+</ul>
+</td>
+
+<td>
+<strong>Varies by condition</strong><br>
+Some aortic diseases are more common in older adults;
+inherited conditions can cause earlier onset.
+</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2>Specific & Rare Heart Conditions</h2>
+
+<p>
+Cardiology includes many less common named conditions,
+including genetic disorders, specialized coronary conditions,
+and complex congenital defects.
+</p>
+
+<h3>1. Rare Electrical & Genetic Syndromes (Channelopathies)</h3>
+
+<ul>
+<li><strong>Brugada Syndrome:</strong> A condition that can predispose to dangerous heart rhythms.</li>
+<li><strong>Wolff-Parkinson-White (WPW) Syndrome:</strong> An extra electrical pathway that can cause episodes of rapid heartbeat.</li>
+<li><strong>Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT):</strong> An inherited rhythm disorder that may be triggered by exercise or emotional stress.</li>
+<li><strong>Sick Sinus Syndrome:</strong> Dysfunction of the heart's natural pacemaker, causing abnormal heart rates.</li>
+</ul>
+
+<h3>2. Rare Structural & Tumor Conditions</h3>
+
+<ul>
+<li><strong>Cardiac Tumors (e.g., Atrial Myxoma):</strong> Growths inside or involving the heart; many are rare.</li>
+<li><strong>Constrictive Pericarditis:</strong> Scarring or thickening of the sac around the heart that can restrict filling.</li>
+<li><strong>Cardiac Amyloidosis:</strong> Protein deposits in the heart that can make it stiff.</li>
+<li><strong>Cardiac Sarcoidosis:</strong> Inflammatory disease that can affect the heart and its electrical system.</li>
+<li><strong>Left Ventricular Non-compaction:</strong> A condition involving prominent trabeculations in the heart muscle.</li>
+</ul>
+
+<h3>3. Specialized Coronary & Microvascular Conditions</h3>
+
+<ul>
+<li><strong>Coronary Microvascular Disease:</strong> Disease affecting small blood vessels supplying the heart.</li>
+<li><strong>Prinzmetal's (Variant) Angina:</strong> Episodes of chest pain caused by coronary artery spasm.</li>
+<li><strong>Spontaneous Coronary Artery Dissection (SCAD):</strong> A tear within the wall of a coronary artery.</li>
+<li><strong>Kawasaki Disease:</strong> An inflammatory illness in children that can affect coronary arteries.</li>
+</ul>
+
+<h3>4. Specific Complex Congenital Defects</h3>
+
+<ul>
+<li><strong>Transposition of the Great Arteries (TGA):</strong> The two main arteries leaving the heart are connected in an abnormal arrangement.</li>
+<li><strong>Ebstein's Anomaly:</strong> A congenital abnormality of the tricuspid valve.</li>
+<li><strong>Truncus Arteriosus:</strong> A congenital defect in which one main arterial trunk leaves the heart.</li>
+<li><strong>Eisenmenger Syndrome:</strong> A complication of certain congenital heart defects that leads to high pressure in lung blood vessels and altered blood flow.</li>
+</ul>
+
+<hr>
+
+<h2>Medical Sources & References</h2>
+
+<ul>
+<li>Mayo Clinic: Heart Disease – Symptoms and Causes</li>
+<li>Cleveland Clinic: Cardiovascular Disease & Heart Disease Overview</li>
+<li>American Heart Association: Heart Disease and Stroke Statistics</li>
+<li>British Heart Foundation: Heart disease information</li>
+<li>World Health Organization and Indian Council of Medical Research: Cardiovascular disease information</li>
+<li>National Heart, Lung, and Blood Institute: Heart conditions information</li>
+</ul>
+
+<div class="emergency-note">
+<strong>Important: When to Seek Emergency Help</strong>
+<p>
+Sudden chest pressure or pain, especially if it spreads to the arm,
+jaw, back, or stomach, or occurs with sweating, nausea, or breathlessness,
+may be a sign of a heart attack. Severe shortness of breath, collapse,
+or fainting also requires urgent medical attention.
+</p>
+<p>
+Call India's emergency number 112 or seek emergency medical care.
+Do not wait for symptoms to go away.
+</p>
+</div>
+
+<div class="note">
+<strong>Medical Disclaimer:</strong>
+This page is for educational purposes only and is not a substitute
+for professional medical advice, diagnosis, or treatment. Many heart
+conditions can develop without noticeable symptoms. Symptoms and
+age of onset vary between individuals. Consult a qualified healthcare
+professional for personal medical concerns.
+</div>
+
+</main>
+
+<!-- TEXT TO SPEECH SCRIPT -->
+<script>
+const synth = window.speechSynthesis;
+
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+function populateVoices() {
+  if (!synth) return;
+
+  voices = synth.getVoices();
+
+  const voiceSelect = document.getElementById("voiceSelect");
+  voiceSelect.innerHTML = "";
+
+  const englishVoices = voices.filter(
+    voice => voice.lang.toLowerCase().startsWith("en")
+  );
+
+  const list = englishVoices.length ? englishVoices : voices;
+
+  list.forEach(voice => {
+    const option = document.createElement("option");
+    option.value = voices.indexOf(voice);
+    option.textContent = `${voice.name} (${voice.lang})`;
+    voiceSelect.appendChild(option);
+  });
+
+  const preferred = list.find(voice =>
+    /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i.test(voice.name)
+  );
+
+  if (preferred) {
+    voiceSelect.value = String(voices.indexOf(preferred));
+  }
+}
+
+if (synth) {
+  populateVoices();
+
+  if (typeof synth.onvoiceschanged !== "undefined") {
+    synth.onvoiceschanged = populateVoices;
+  }
+}
+
+function prepareWordsForHighlighting() {
+  const container = document.getElementById("readable-content");
+
+  if (!container || container.dataset.highlightPrepared === "true") {
+    return;
+  }
+
+  const walker = document.createTreeWalker(
+    container,
+    NodeFilter.SHOW_TEXT
+  );
+
+  const textNodes = [];
+  let node;
+
+  while ((node = walker.nextNode())) {
+    if (node.nodeValue.trim()) {
+      textNodes.push(node);
+    }
+  }
+
+  let offset = 0;
+  wordMap = [];
+  fullTextToSpeak = "";
+
+  textNodes.forEach(textNode => {
+    const fragment = document.createDocumentFragment();
+    const tokens = textNode.nodeValue.split(/(\s+)/);
+
+    tokens.forEach(token => {
+      if (!token) return;
+
+      if (/^\s+$/.test(token)) {
+        fragment.appendChild(document.createTextNode(token));
+        fullTextToSpeak += token;
+        offset += token.length;
+      } else {
+        const span = document.createElement("span");
+        span.textContent = token;
+        span.className = "spoken-word";
+
+        fragment.appendChild(span);
+
+        wordMap.push({
+          start: offset,
+          end: offset + token.length,
+          element: span
+        });
+
+        fullTextToSpeak += token;
+        offset += token.length;
+      }
+    });
+
+    textNode.parentNode.replaceChild(fragment, textNode);
+  });
+
+  container.dataset.highlightPrepared = "true";
+}
+
+function clearHighlight() {
+  if (currentHighlight) {
+    currentHighlight.classList.remove("active-highlight");
+    currentHighlight = null;
+  }
+}
+
+function playAudio() {
+  if (!synth) {
+    alert("Text-to-speech is not supported in your browser.");
+    return;
+  }
+
+  prepareWordsForHighlighting();
+
+  if (synth.paused) {
+    synth.resume();
+    return;
+  }
+
+  synth.cancel();
+  clearHighlight();
+
+  if (!fullTextToSpeak.trim()) {
+    alert("No text found to read.");
+    return;
+  }
+
+  utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+
+  utterance.rate =
+    Number(document.getElementById("rate").value) || 1;
+
+  utterance.lang = "en-US";
+
+  const selectedVoice =
+    document.getElementById("voiceSelect").value;
+
+  if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+    utterance.voice = voices[Number(selectedVoice)];
+    utterance.lang = utterance.voice.lang;
+  }
+
+  utterance.onboundary = event => {
+    if (event.name !== "word") return;
+
+    const match = wordMap.find(
+      word =>
+        event.charIndex >= word.start &&
+        event.charIndex < word.end
+    );
+
+    if (match && match.element !== currentHighlight) {
+      clearHighlight();
+
+      currentHighlight = match.element;
+      currentHighlight.classList.add("active-highlight");
+
+      currentHighlight.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }
+  };
+
+  utterance.onend = clearHighlight;
+  utterance.onerror = clearHighlight;
+
+  synth.speak(utterance);
+}
+
+function pauseAudio() {
+  if (synth && synth.speaking && !synth.paused) {
+    synth.pause();
+  }
+}
+
+function stopAudio() {
+  if (synth) {
+    synth.cancel();
+  }
+
+  clearHighlight();
+}
+
+function changeSpeed() {
+  if (synth && synth.speaking) {
+    stopAudio();
+    playAudio();
+  }
+}
+
+window.addEventListener("beforeunload", () => {
+  if (synth) {
+    synth.cancel();
+  }
+});
+
+window.addEventListener("DOMContentLoaded", () => {
+  prepareWordsForHighlighting();
+});
+</script>
+
+</body>
+</html>

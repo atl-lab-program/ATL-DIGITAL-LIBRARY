@@ -1,0 +1,923 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thyroid Disorders | Complete Guide</title>
+
+<link rel="icon" type="image/png" href="/Favicon.png/plus.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<style>
+:root {
+  --ink: #18243a;
+  --muted: #53647c;
+  --red: #d83b52;
+  --red-dark: #a91f3a;
+  --line: #e4eaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  max-width: 1180px;
+  margin: auto;
+  padding: 30px 22px;
+
+  /* SAATHI AI PURPLE-BLUE-PINK GRADIENT */
+  background: linear-gradient(
+    180deg,
+    #d9b8ff 0%,
+    #94bbec 50%,
+    #ffd9d9 100%
+  );
+  background-attachment: fixed;
+}
+
+/* MAIN CONTENT CARD */
+#readable-content {
+  background: white;
+  padding: clamp(22px, 4vw, 52px);
+  border: 1px solid #e8edf4;
+  border-radius: 26px;
+  box-shadow: 0 18px 60px rgba(29,47,78,.09);
+  animation: fadeUp .7s ease both;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: clamp(2rem,4vw,3.2rem);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  margin: 18px 0;
+  animation: fadeUp .7s ease both;
+}
+
+h2 {
+  color: var(--red-dark);
+  margin-top: 2.4em;
+  font-size: 1.65rem;
+}
+
+h3 {
+  color: #354d70;
+  margin-top: 1.7em;
+}
+
+p {
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 40px 0;
+}
+
+/* NAVIGATION */
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 22px;
+    padding: 14px;
+    background: rgba(255,255,255,.95);
+    border-radius: 15px;
+}
+
+.site-nav a {
+    color: #a91f3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.site-nav a:hover {
+    background: #fff0f2;
+}
+
+/* AUDIO TOOLBAR */
+.audio-bar {
+  position: sticky;
+  top: 12px;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid #e4eaf2;
+  padding: 13px 16px;
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 25px rgba(29,47,78,.08);
+  z-index: 100;
+  animation: fadeUp .5s ease both;
+}
+
+.audio-bar strong {
+  color: var(--ink);
+}
+
+.audio-bar button {
+  background: linear-gradient(135deg, var(--red), #f16a7d);
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 5px 12px rgba(216,59,82,.18);
+}
+
+.audio-bar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(216,59,82,.28);
+}
+
+.audio-bar button.secondary {
+  background: #354d70;
+  box-shadow: none;
+}
+
+.audio-bar button.secondary:hover {
+  background: #243852;
+}
+
+.audio-bar select {
+  padding: 8px;
+  border-radius: 9px;
+  border: 1px solid #d7e0eb;
+  background: white;
+  color: var(--ink);
+  max-width: 220px;
+}
+
+/* WORD HIGHLIGHT */
+.spoken-word {
+  border-radius: 4px;
+}
+
+.spoken-word.active-highlight {
+  background: #ffe47a;
+  color: #172238;
+  box-shadow: 0 0 0 3px #ffe47a;
+}
+
+/* TABLE DESIGN */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 22px 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(29,47,78,.04);
+}
+
+th, td {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  padding: 15px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #f0f5fb;
+  color: #253c59;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+th:last-child, td:last-child {
+  border-right: 0;
+}
+
+tbody tr {
+  transition: background .2s;
+}
+
+tbody tr:hover {
+  background: #fff8fa;
+}
+
+td ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+}
+
+/* MEDICAL DISCLAIMER */
+.note {
+  background: linear-gradient(135deg, #fff6e5, #fff0f2);
+  border-left: 5px solid #f0a33a;
+  padding: 18px 20px;
+  margin: 25px 0;
+  border-radius: 0 14px 14px 0;
+  color: #674c2c;
+}
+
+main > ul {
+  padding-left: 24px;
+}
+
+main > ul li::marker {
+  color: var(--red);
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+  body {
+    padding: 12px;
+  }
+
+  #readable-content {
+    padding: 20px 16px;
+    border-radius: 18px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th, td {
+    min-width: 190px;
+    padding: 10px;
+  }
+
+  .audio-bar {
+    position: static;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+  <!-- NAVIGATION -->
+<nav class="site-nav">
+    <a href="./cillnesses.html">Acute & Chronic</a>
+    <a href="./diabetes.html">Diabetes</a>
+    <a href="./heart-diseases.html">Heart Diseases</a>
+    <a href="./kdiseases.html">Kidney Diseases</a>
+    <a href="./stroke.html">Stroke</a>
+    <a href="./mwellness.html">Mental Wellness</a>
+    <a href="./womens-health.html">Women's Health</a>
+    <a href="./menshealth.html">Men's Health</a>
+</nav>
+
+<!-- AUDIO CONTROLS -->
+<div class="audio-bar">
+  <strong>Listen to Page:</strong>
+
+  <button type="button" onclick="playAudio()">▶ Read Aloud</button>
+
+  <button type="button" class="secondary" onclick="pauseAudio()">
+    ⏸ Pause
+  </button>
+
+  <button type="button" class="secondary" onclick="stopAudio()">
+    ⏹ Stop
+  </button>
+
+  <label for="voiceSelect">Voice:</label>
+  <select id="voiceSelect"></select>
+
+  <label for="rate">Speed:</label>
+  <select id="rate" onchange="changeSpeed()">
+    <option value="0.8">0.8x</option>
+    <option value="1" selected>1.0x (Normal)</option>
+    <option value="1.25">1.25x</option>
+    <option value="1.5">1.5x</option>
+  </select>
+</div>
+
+<main id="readable-content">
+
+<h1>Thyroid Disorders: Types, Symptoms &amp; Management</h1>
+
+<p>
+The thyroid is a small, butterfly-shaped gland located at the front
+of the neck. It produces two important hormones, thyroxine (T4) and
+triiodothyronine (T3). These hormones help regulate how the body uses
+energy and influence functions such as heart rate, body temperature,
+digestion and growth.
+</p>
+
+<p>
+Thyroid disorders occur when the gland produces too much or too little
+hormone, becomes inflamed, or develops nodules or other abnormalities.
+</p>
+
+<div class="note">
+<strong>Important:</strong> Symptoms can overlap with other medical
+conditions. This information is for educational purposes and cannot
+replace professional medical advice or diagnosis.
+</div>
+
+<hr>
+
+<h2>1. Major Types of Thyroid Disorders</h2>
+
+<h3>Hypothyroidism (Underactive Thyroid)</h3>
+
+<p>
+Hypothyroidism occurs when the thyroid gland does not produce enough
+thyroid hormones. This causes many body processes to slow down.
+One common cause is Hashimoto's disease, an autoimmune condition
+in which the immune system mistakenly attacks the thyroid gland.
+</p>
+
+<p><strong>Common symptoms include:</strong></p>
+<ul>
+<li>Persistent tiredness and low energy</li>
+<li>Increased sensitivity to cold</li>
+<li>Constipation</li>
+<li>Dry skin and thinning hair</li>
+<li>Muscle aches or weakness</li>
+<li>Slower heart rate</li>
+<li>Difficulty concentrating</li>
+<li>Changes in menstrual periods in some people</li>
+</ul>
+
+<h3>Hyperthyroidism (Overactive Thyroid)</h3>
+
+<p>
+Hyperthyroidism occurs when the thyroid gland produces more hormones
+than the body needs. Graves' disease, an autoimmune condition, is a
+common cause. Overactive thyroid nodules and thyroid inflammation
+can also cause it.
+</p>
+
+<p><strong>Common symptoms include:</strong></p>
+<ul>
+<li>Rapid or irregular heartbeat</li>
+<li>Excessive sweating and heat sensitivity</li>
+<li>Shaky hands or tremors</li>
+<li>Nervousness and irritability</li>
+<li>Difficulty sleeping</li>
+<li>Muscle weakness</li>
+<li>More frequent bowel movements</li>
+<li>Unintentional weight changes</li>
+</ul>
+
+<h3>Thyroiditis (Inflammation of the Thyroid)</h3>
+
+<p>
+Thyroiditis refers to inflammation of the thyroid gland. Depending
+on its cause, it may cause stored thyroid hormones to leak into
+the bloodstream, temporarily producing symptoms of hyperthyroidism.
+Some people later develop hypothyroidism. Certain types resolve
+over time, while others may cause lasting thyroid problems.
+</p>
+
+<h3>Goitre (Enlarged Thyroid)</h3>
+
+<p>
+A goitre is an enlargement of the thyroid gland. It can occur when
+thyroid hormone levels are high, low or normal. Possible causes
+include autoimmune conditions, iodine imbalance and thyroid nodules.
+A large goitre may cause visible neck swelling or difficulty
+swallowing or breathing.
+</p>
+
+<h3>Thyroid Nodules</h3>
+
+<p>
+Thyroid nodules are lumps that develop within the thyroid gland.
+They are common and most are non-cancerous. Many do not cause
+symptoms and are discovered during a physical examination or
+imaging scan. Some nodules produce extra thyroid hormones.
+</p>
+
+<h3>Thyroid Cancer</h3>
+
+<p>
+Thyroid cancer occurs when abnormal cells grow uncontrollably
+within the thyroid gland. Possible signs include a lump in the
+neck, persistent hoarseness or difficulty swallowing. Some people
+have no noticeable symptoms. A thyroid lump does not automatically
+mean cancer and needs proper medical assessment.
+</p>
+
+<hr>
+
+<h2>2. Comparison of Common Thyroid Disorders</h2>
+
+<table>
+<thead>
+<tr>
+<th>Disorder</th>
+<th>What Happens?</th>
+<th>Common Causes</th>
+<th>Possible Symptoms</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><strong>Hypothyroidism</strong></td>
+<td>Too little thyroid hormone is produced.</td>
+<td>Hashimoto's disease, thyroiditis and certain treatments.</td>
+<td>Fatigue, cold sensitivity, constipation and dry skin.</td>
+</tr>
+
+<tr>
+<td><strong>Hyperthyroidism</strong></td>
+<td>Too much thyroid hormone is produced.</td>
+<td>Graves' disease, overactive nodules and thyroiditis.</td>
+<td>Rapid heartbeat, sweating, tremors and sleep difficulties.</td>
+</tr>
+
+<tr>
+<td><strong>Thyroiditis</strong></td>
+<td>The thyroid gland becomes inflamed.</td>
+<td>Autoimmune processes, infections and certain medicines.</td>
+<td>Neck tenderness and temporary hormone changes.</td>
+</tr>
+
+<tr>
+<td><strong>Goitre</strong></td>
+<td>The thyroid gland becomes enlarged.</td>
+<td>Autoimmune disease, iodine imbalance and nodules.</td>
+<td>Swelling at the front of the neck.</td>
+</tr>
+
+<tr>
+<td><strong>Thyroid Nodules</strong></td>
+<td>Lumps develop within the thyroid gland.</td>
+<td>Changes in thyroid tissue; often no clear cause.</td>
+<td>Often no symptoms; sometimes a neck lump.</td>
+</tr>
+
+<tr>
+<td><strong>Thyroid Cancer</strong></td>
+<td>Abnormal thyroid cells grow uncontrollably.</td>
+<td>Several risk factors; sometimes no identifiable cause.</td>
+<td>Neck lump, persistent hoarseness or swallowing difficulty.</td>
+</tr>
+</tbody>
+</table>
+
+<hr>
+
+<h2>3. Causes and Risk Factors</h2>
+
+<p>Thyroid disorders can develop due to several factors:</p>
+
+<ul>
+<li>
+<strong>Autoimmune conditions:</strong>
+Hashimoto's disease can cause hypothyroidism, while Graves'
+disease can cause hyperthyroidism.
+</li>
+
+<li>
+<strong>Iodine imbalance:</strong>
+The thyroid needs iodine to produce hormones. Both too little
+and too much iodine can affect its functioning.
+</li>
+
+<li>
+<strong>Inflammation:</strong>
+Thyroiditis can affect the release and production of hormones.
+</li>
+
+<li>
+<strong>Family history:</strong>
+Some thyroid conditions are more common in people with close
+relatives who have thyroid disease.
+</li>
+
+<li>
+<strong>Medicines and medical treatments:</strong>
+Certain medicines, radiation treatment and thyroid surgery
+can affect thyroid function.
+</li>
+
+<li>
+<strong>Age and sex:</strong>
+Some thyroid disorders are more common in women and older
+adults, but they can occur at any age.
+</li>
+</ul>
+
+<hr>
+
+<h2>4. Diagnosis of Thyroid Disorders</h2>
+
+<p>
+Doctors consider symptoms, medical history and physical examination.
+They may recommend blood tests or imaging to understand how the
+thyroid is functioning.
+</p>
+
+<ul>
+<li>
+<strong>TSH Test:</strong>
+Measures thyroid-stimulating hormone, which helps regulate
+the thyroid gland.
+</li>
+
+<li>
+<strong>Free T4 Test:</strong>
+Measures the amount of unbound thyroxine in the blood.
+</li>
+
+<li>
+<strong>T3 Test:</strong>
+May help investigate suspected hyperthyroidism.
+</li>
+
+<li>
+<strong>Thyroid Antibody Tests:</strong>
+Help identify autoimmune thyroid conditions such as
+Hashimoto's disease and Graves' disease.
+</li>
+
+<li>
+<strong>Ultrasound:</strong>
+Uses sound waves to examine the size and structure of
+the thyroid and identify nodules.
+</li>
+
+<li>
+<strong>Additional Tests:</strong>
+Depending on the findings, doctors may recommend further
+imaging or a biopsy of a thyroid nodule.
+</li>
+</ul>
+
+<div class="note">
+<strong>Understanding TSH:</strong>
+In many cases, high TSH can indicate an underactive thyroid,
+while low TSH can indicate an overactive thyroid. However,
+results must be interpreted alongside other tests and
+the person's medical situation.
+</div>
+
+<hr>
+
+<h2>5. Treatment and Management</h2>
+
+<p>
+Treatment depends on the specific disorder, its cause, severity
+and the person's medical condition.
+</p>
+
+<ul>
+<li>
+<strong>Hypothyroidism:</strong>
+Often treated with thyroid hormone replacement medicine,
+commonly levothyroxine.
+</li>
+
+<li>
+<strong>Hyperthyroidism:</strong>
+Treatment may include antithyroid medicines, radioactive
+iodine therapy or surgery. Some medicines can also help
+control symptoms such as a rapid heartbeat.
+</li>
+
+<li>
+<strong>Thyroiditis:</strong>
+Treatment depends on the type and symptoms. Some forms
+improve over time, while others require medical treatment.
+</li>
+
+<li>
+<strong>Goitre and Nodules:</strong>
+Some only require monitoring. Others may need additional
+tests, medication or a procedure.
+</li>
+
+<li>
+<strong>Thyroid Cancer:</strong>
+Treatment may involve surgery and other specialist
+treatments depending on the type and stage.
+</li>
+</ul>
+
+<p>
+Thyroid medicines and iodine supplements should only be used
+under appropriate medical guidance. Treatment should not be
+started, stopped or changed without professional advice.
+</p>
+
+<hr>
+
+<h2>6. When Should Someone Seek Medical Advice?</h2>
+
+<p>
+Persistent unexplained changes in energy, heartbeat, temperature
+tolerance or bowel habits should be discussed with a healthcare
+professional. A new or growing neck lump, persistent hoarseness
+or difficulty swallowing also needs medical assessment.
+</p>
+
+<p>
+Difficulty breathing, severe chest pain, fainting or a very rapid
+or irregular heartbeat accompanied by severe illness requires
+urgent medical attention.
+</p>
+
+<hr>
+
+<h2>7. Important Facts to Remember</h2>
+
+<ul>
+<li>The thyroid is a hormone-producing gland located in the neck.</li>
+<li>Its hormones influence energy use and many body functions.</li>
+<li>Hypothyroidism means too little thyroid hormone.</li>
+<li>Hyperthyroidism means too much thyroid hormone.</li>
+<li>Hashimoto's and Graves' diseases are autoimmune conditions.</li>
+<li>TSH and T4 blood tests help evaluate thyroid function.</li>
+<li>Many thyroid disorders can be managed with appropriate care.</li>
+<li>Symptoms alone cannot confirm a thyroid disorder.</li>
+</ul>
+
+<hr>
+
+<h2>8. Reliable Medical References</h2>
+
+<p>
+<strong>• National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK):</strong>
+<a href="https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+target="_blank" rel="noopener noreferrer">
+Hypothyroidism
+</a>
+</p>
+
+<p>
+<strong>• NIDDK:</strong>
+<a href="https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+target="_blank" rel="noopener noreferrer">
+Hyperthyroidism
+</a>
+</p>
+
+<p>
+<strong>• NIDDK:</strong>
+<a href="https://www.niddk.nih.gov/health-information/diagnostic-tests/thyroid"
+target="_blank" rel="noopener noreferrer">
+Thyroid Tests
+</a>
+</p>
+
+<p>
+<strong>• MedlinePlus:</strong>
+<a href="https://medlineplus.gov/thyroiddiseases.html"
+target="_blank" rel="noopener noreferrer">
+Thyroid Diseases
+</a>
+</p>
+
+<p>
+<strong>• American Thyroid Association:</strong>
+<a href="https://www.thyroid.org/thyroid-information/"
+target="_blank" rel="noopener noreferrer">
+Thyroid Information
+</a>
+</p>
+
+</main>
+
+<script>
+const synth = window.speechSynthesis;
+let utterance = null;
+let wordMap = [];
+let fullTextToSpeak = "";
+let currentHighlight = null;
+let voices = [];
+
+function populateVoices() {
+  if (!synth) return;
+
+  voices = synth.getVoices();
+
+  const voiceSelect = document.getElementById("voiceSelect");
+  voiceSelect.innerHTML = "";
+
+  const englishVoices = voices.filter(
+    voice => voice.lang.toLowerCase().startsWith("en")
+  );
+
+  const list = englishVoices.length ? englishVoices : voices;
+
+  list.forEach(voice => {
+    const option = document.createElement("option");
+    option.value = voices.indexOf(voice);
+    option.textContent = `${voice.name} (${voice.lang})`;
+    voiceSelect.appendChild(option);
+  });
+
+  const preferred = list.find(voice =>
+    /female|woman|samantha|victoria|aria|jenny|zira|karen|tessa/i.test(voice.name)
+  );
+
+  if (preferred) {
+    voiceSelect.value = String(voices.indexOf(preferred));
+  }
+}
+
+if (synth) {
+  populateVoices();
+
+  if (typeof synth.onvoiceschanged !== "undefined") {
+    synth.onvoiceschanged = populateVoices;
+  }
+}
+
+function prepareWordsForHighlighting() {
+  const container = document.getElementById("readable-content");
+
+  if (!container || container.dataset.highlightPrepared === "true") return;
+
+  const walker = document.createTreeWalker(
+    container,
+    NodeFilter.SHOW_TEXT
+  );
+
+  const textNodes = [];
+  let node;
+
+  while ((node = walker.nextNode())) {
+    if (node.nodeValue.trim()) textNodes.push(node);
+  }
+
+  let offset = 0;
+  wordMap = [];
+  fullTextToSpeak = "";
+
+  textNodes.forEach(textNode => {
+    const fragment = document.createDocumentFragment();
+    const tokens = textNode.nodeValue.split(/(\s+)/);
+
+    tokens.forEach(token => {
+      if (!token) return;
+
+      if (/^\s+$/.test(token)) {
+        fragment.appendChild(document.createTextNode(token));
+        fullTextToSpeak += token;
+        offset += token.length;
+      } else {
+        const span = document.createElement("span");
+        span.textContent = token;
+        span.className = "spoken-word";
+        fragment.appendChild(span);
+
+        wordMap.push({
+          start: offset,
+          end: offset + token.length,
+          element: span
+        });
+
+        fullTextToSpeak += token;
+        offset += token.length;
+      }
+    });
+
+    textNode.parentNode.replaceChild(fragment, textNode);
+  });
+
+  container.dataset.highlightPrepared = "true";
+}
+
+function clearHighlight() {
+  if (currentHighlight) {
+    currentHighlight.classList.remove("active-highlight");
+    currentHighlight = null;
+  }
+}
+
+function playAudio() {
+  if (!synth) {
+    alert("Text-to-speech is not supported in your browser.");
+    return;
+  }
+
+  prepareWordsForHighlighting();
+
+  if (synth.paused) {
+    synth.resume();
+    return;
+  }
+
+  synth.cancel();
+  clearHighlight();
+
+  if (!fullTextToSpeak.trim()) {
+    alert("No text found to read.");
+    return;
+  }
+
+  utterance = new SpeechSynthesisUtterance(fullTextToSpeak);
+  utterance.rate = Number(document.getElementById("rate").value) || 1;
+  utterance.lang = "en-US";
+
+  const selectedVoice = document.getElementById("voiceSelect").value;
+
+  if (selectedVoice !== "" && voices[Number(selectedVoice)]) {
+    utterance.voice = voices[Number(selectedVoice)];
+    utterance.lang = utterance.voice.lang;
+  }
+
+  utterance.onboundary = event => {
+    if (event.name !== "word") return;
+
+    const match = wordMap.find(
+      word => event.charIndex >= word.start && event.charIndex < word.end
+    );
+
+    if (match && match.element !== currentHighlight) {
+      clearHighlight();
+      currentHighlight = match.element;
+      currentHighlight.classList.add("active-highlight");
+
+      currentHighlight.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }
+  };
+
+  utterance.onend = clearHighlight;
+  utterance.onerror = clearHighlight;
+
+  synth.speak(utterance);
+}
+
+function pauseAudio() {
+  if (synth && synth.speaking && !synth.paused) {
+    synth.pause();
+  }
+}
+
+function stopAudio() {
+  if (synth) synth.cancel();
+  clearHighlight();
+}
+
+function changeSpeed() {
+  if (synth && synth.speaking) {
+    stopAudio();
+    playAudio();
+  }
+}
+
+window.addEventListener("beforeunload", () => {
+  if (synth) synth.cancel();
+});
+
+window.addEventListener("DOMContentLoaded", prepareWordsForHighlighting);
+</script>
+
+</body>
+</html>
